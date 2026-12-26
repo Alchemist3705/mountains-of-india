@@ -40,7 +40,13 @@
     34.3
    ]
   ],
-  "summary": "India’s northernmost range, and among the most heavily glaciated outside the polar regions. The Siachen Glacier runs between its Saltoro and Siachen groups."
+  "summary": "India’s northernmost range, and among the most heavily glaciated outside the polar regions. The Siachen Glacier runs between its Saltoro and Siachen groups.",
+  "facts": [
+   "Siachen, about 76 km long, is the longest glacier in the Karakoram.",
+   "The name is Turkic and means “black gravel”.",
+   "Its glaciers feed the Nubra and Shyok, which flow to the Indus.",
+   "Khardung La is the usual road from Leh into the Nubra valley."
+  ]
  },
  {
   "slug": "western-himalaya",
@@ -87,7 +93,13 @@
     30.2
    ]
   ],
-  "summary": "The Himalaya from Kashmir to the Nepal border. Garhwal and Kumaon hold Nanda Devi, the highest peak entirely inside India, and the sources of the Ganga."
+  "summary": "The Himalaya from Kashmir to the Nepal border. Garhwal and Kumaon hold Nanda Devi, the highest peak entirely inside India, and the sources of the Ganga.",
+  "facts": [
+   "The Himalaya rose when the Indian plate pushed into Asia, a process that began about 50 million years ago. It is still rising.",
+   "The Ganga and Yamuna both begin in the glaciers of Garhwal.",
+   "India’s main climbing schools are here, at Uttarkashi and Manali.",
+   "Main climbing seasons fall before and after the monsoon. Ladakh, in the rain shadow, is best in midsummer."
+  ]
  },
  {
   "slug": "eastern-himalaya",
@@ -130,7 +142,13 @@
     29.1
    ]
   ],
-  "summary": "It begins at Kangchenjunga in Sikkim and continues, beyond Bhutan, through Arunachal Pradesh. Heavy monsoon rain keeps its lower slopes in dense forest."
+  "summary": "It begins at Kangchenjunga in Sikkim and continues, beyond Bhutan, through Arunachal Pradesh. Heavy monsoon rain keeps its lower slopes in dense forest.",
+  "facts": [
+   "It is wetter than the west, so the snow line and the forest line are different on each side.",
+   "The Teesta begins in north Sikkim. The Brahmaputra cuts through the range at its eastern end.",
+   "The Himalayan Mountaineering Institute in Darjeeling opened in 1954, the year after Everest was climbed.",
+   "Clear views are most likely from October to December."
+  ]
  },
  {
   "slug": "patkai",
@@ -173,7 +191,13 @@
     22.63
    ]
   ],
-  "summary": "Parallel forested ridges along the Myanmar border, much lower than the Himalaya but steep and deeply cut by rivers."
+  "summary": "Parallel forested ridges along the Myanmar border, much lower than the Himalaya but steep and deeply cut by rivers.",
+  "facts": [
+   "The hills form the divide between India and Myanmar.",
+   "Pangsau Pass carried the wartime Ledo Road to Myanmar and China.",
+   "Most places here need an inner line permit for visitors from other Indian states.",
+   "The best walking is in the dry months, October to April."
+  ]
  },
  {
   "slug": "khasi",
@@ -208,7 +232,13 @@
     25.4
    ]
   ],
-  "summary": "A high plateau edge that catches the monsoon directly. Mawsynram and Cherrapunji on its southern side are among the wettest places on Earth."
+  "summary": "A high plateau edge that catches the monsoon directly. Mawsynram and Cherrapunji on its southern side are among the wettest places on Earth.",
+  "facts": [
+   "Mawsynram receives close to 12 m of rain in an average year.",
+   "Living bridges, trained from the roots of fig trees, cross many streams.",
+   "Limestone on the southern edge holds some of the longest caves in India.",
+   "The three parts are named after the Garo, Khasi and Jaintia people."
+  ]
  },
  {
   "slug": "aravalli",
@@ -247,7 +277,13 @@
     28.41
    ]
   ],
-  "summary": "One of the oldest fold ranges in the world, worn down to low ridges. It runs from Gujarat to Delhi and rises highest at Mount Abu."
+  "summary": "One of the oldest fold ranges in the world, worn down to low ridges. It runs from Gujarat to Delhi and rises highest at Mount Abu.",
+  "facts": [
+   "It runs for about 670 km, from Gujarat to Delhi.",
+   "Its rocks are more than a billion years old, far older than the Himalaya.",
+   "The range slows the spread of the Thar Desert to the east.",
+   "Copper, zinc and marble have been mined here since ancient times."
+  ]
  },
  {
   "slug": "vindhya",
@@ -286,7 +322,13 @@
     24.5
    ]
   ],
-  "summary": "A long broken scarp north of the Narmada, traditionally the line between north India and the Deccan."
+  "summary": "A long broken scarp north of the Narmada, traditionally the line between north India and the Deccan.",
+  "facts": [
+   "It runs for about 1,200 km but is not one range. It is a broken line of ridges, hills and plateau edges.",
+   "Rivers on the north side, such as the Chambal, Betwa and Ken, flow to the Yamuna.",
+   "The Narmada and Son drain the south side.",
+   "In legend the range bowed to the sage Agastya and never rose again."
+  ]
  },
  {
   "slug": "satpura",
@@ -325,7 +367,13 @@
     22.3
    ]
   ],
-  "summary": "A block of forested hills between the Narmada and the Tapti. Its highest point stands above the hill station of Pachmarhi."
+  "summary": "A block of forested hills between the Narmada and the Tapti. Its highest point stands above the hill station of Pachmarhi.",
+  "facts": [
+   "It lies between two rivers that flow west, the Narmada and the Tapti.",
+   "Satpura and Pench are among its tiger reserves.",
+   "The name is often read as “seven folds”.",
+   "Pachmarhi, at about 1,070 m, is the main hill station."
+  ]
  },
  {
   "slug": "western-ghats",
@@ -376,7 +424,13 @@
     8.6
    ]
   ],
-  "summary": "A wall of hills about 1,600 km long beside the Arabian Sea, and a UNESCO World Heritage site for its plant and animal life."
+  "summary": "A wall of hills about 1,600 km long beside the Arabian Sea, and a UNESCO World Heritage site for its plant and animal life.",
+  "facts": [
+   "The range catches the south-west monsoon, so the west side is green and the east side is dry.",
+   "The Godavari, Krishna and Kaveri all begin here and flow east across India.",
+   "The Palakkad Gap is the largest break in the range.",
+   "UNESCO listed 39 sites here in 2012."
+  ]
  },
  {
   "slug": "eastern-ghats",
@@ -419,6 +473,12 @@
     13.8
    ]
   ],
-  "summary": "A broken line of hills down the east side of the peninsula, cut through by the Mahanadi, Godavari and Krishna rivers."
+  "summary": "A broken line of hills down the east side of the peninsula, cut through by the Mahanadi, Godavari and Krishna rivers.",
+  "facts": [
+   "They are older and lower than the Western Ghats, and large rivers cut them into separate blocks.",
+   "Araku valley, in the north, is known for coffee and a scenic railway.",
+   "Sources disagree on the highest point. Arma Konda and Jindhagada are both named.",
+   "The Nallamala Hills hold one of India’s largest tiger reserves."
+  ]
  }
 ]

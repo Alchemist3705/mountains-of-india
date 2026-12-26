@@ -8,11 +8,13 @@ export type Peak = {
 };
 export type Range = {
   slug: string; name: string; where: string; label: [number, number];
-  view: { center: [number, number]; span: number }; crest: [number, number][]; summary: string;
+  view: { center: [number, number]; span: number }; crest: [number, number][]; summary: string; facts: string[];
 };
 
 export const peaks = peaksJson as Peak[];
 export const ranges = rangesJson as unknown as Range[];
+/** Readers report mistakes here. */
+export const FIX = 'https://github.com/Alchemist3705/mountains-of-india/issues/new';
 export const metres = (n: number) => n.toLocaleString('en-IN') + ' m';
 export const peaksIn = (range: string) => peaks.filter(p => p.range === range).sort((a, b) => b.height - a.height);
 /** Folder the site is served from, such as /mountains-of-india on GitHub Pages. */

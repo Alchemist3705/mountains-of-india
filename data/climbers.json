@@ -88,8 +88,9 @@
  {
   "name": "Hukam Singh",
   "years": "",
-  "text": "Led the first ascent of Rimo I in 1988 with Yoshio Ogata.",
+  "text": "ITBP officer who led the first ascent of Shivling in 1974. The Rimo I climb of 1988 was led by Hukam Singh and Yoshio Ogata.",
   "peaks": [
+   "shivling",
    "rimo-i"
   ]
  },
@@ -98,6 +99,7 @@
   "years": "1948–1982",
   "text": "English climber known for small, light teams on hard faces.",
   "peaks": [
+   "changabang",
    "dunagiri",
    "kangchenjunga"
   ]
@@ -125,6 +127,58 @@
   "text": "Japanese climber who made the first ascent of Kamet’s south-east face with Kazuya Hiraide.",
   "peaks": [
    "kamet"
+  ]
+ },
+ {
+  "name": "C. R. Cooke",
+  "years": "",
+  "text": "English engineer who climbed Kabru North alone in November 1935, a solo height record for 18 years.",
+  "peaks": [
+   "kabru-north"
+  ]
+ },
+ {
+  "name": "Tenzing Norgay",
+  "years": "1914–1986",
+  "text": "First on Everest with Edmund Hillary in 1953. Two years earlier he had climbed Nanda Devi East.",
+  "peaks": [
+   "nanda-devi-east"
+  ]
+ },
+ {
+  "name": "Chris Bonington",
+  "years": "born 1934",
+  "text": "English expedition leader on the first ascents of Changabang and Panchchuli V.",
+  "peaks": [
+   "changabang",
+   "panchchuli-ii"
+  ]
+ },
+ {
+  "name": "Peter Boardman",
+  "years": "1950–1982",
+  "text": "English climber and writer. His book The Shining Mountain tells the story of Changabang’s west wall.",
+  "peaks": [
+   "changabang",
+   "kangchenjunga"
+  ]
+ },
+ {
+  "name": "Martin Moran",
+  "years": "1955–2019",
+  "text": "British guide who made many climbs in Garhwal and Kumaon. He died with seven others near Nanda Devi East.",
+  "peaks": [
+   "bhagirathi-i",
+   "nanda-kot",
+   "nanda-devi-east"
+  ]
+ },
+ {
+  "name": "Basanta Singha Roy",
+  "years": "",
+  "text": "Climber from Krishnanagar in West Bengal who made the first Indian ascent of Thalay Sagar.",
+  "peaks": [
+   "thalay-sagar"
   ]
  }
 ]

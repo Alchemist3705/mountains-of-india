@@ -124,7 +124,8 @@
     "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
  },
  "kamet": {
   "status": "ask",
@@ -249,7 +250,8 @@
     "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
  },
  "kangchenjunga": {
   "status": "closed",
@@ -370,7 +372,8 @@
     "url": "https://en.wikipedia.org/wiki/Kangchenjunga"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "season": "April to May, October"
  },
  "trisul-i": {
   "status": "open",
@@ -475,7 +478,8 @@
     "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
  },
  "satopanth": {
   "status": "open",
@@ -552,7 +556,8 @@
     "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
  },
  "nun": {
   "status": "open",
@@ -663,7 +668,8 @@
     "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "season": "July to September"
  },
  "chaukhamba-i": {
   "status": "open",
@@ -739,7 +745,8 @@
     "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
  },
  "dunagiri": {
   "status": "open",
@@ -824,7 +831,8 @@
     "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
  },
  "kedarnath": {
   "status": "open",
@@ -901,7 +909,8 @@
     "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
  },
  "panchchuli-ii": {
   "status": "open",
@@ -978,7 +987,8 @@
     "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
  },
  "saser-kangri-i": {
   "status": "restricted",
@@ -1063,7 +1073,8 @@
     "url": "https://en.wikipedia.org/wiki/Saser_Kangri"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "season": "July to September"
  },
  "mamostong-kangri": {
   "status": "restricted",
@@ -1134,7 +1145,8 @@
     "url": "https://en.wikipedia.org/wiki/Mamostong_Kangri"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "season": "July to September"
  },
  "rimo-i": {
   "status": "restricted",
@@ -1205,7 +1217,8 @@
     "url": "https://en.wikipedia.org/wiki/Rimo_I"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "season": "July to September"
  },
  "saltoro-kangri": {
   "status": "restricted",
@@ -1255,7 +1268,8 @@
     "url": "https://en.wikipedia.org/wiki/Saltoro_Kangri"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "season": "July to September"
  },
  "pauhunri": {
   "status": "restricted",
@@ -1290,6 +1304,1877 @@
     "url": "https://en.wikipedia.org/wiki/Pauhunri"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "season": "April to May, October"
+ },
+ "nanda-devi-east": {
+  "status": "open",
+  "statusText": "On the government list of peaks open to foreign teams. A permit through the Indian Mountaineering Foundation (IMF) and a liaison officer are still required. Teams climb from the east, outside the closed Nanda Devi Sanctuary.",
+  "name": "Also called Sunanda Devi, the sister of Nanda Devi.",
+  "routes": [
+   {
+    "name": "South ridge",
+    "kind": "ridge",
+    "bearing": 170,
+    "km": 2.4,
+    "first": "1939",
+    "note": "The line of the first ascent, from Longstaff Col at 5,910 m. Long, exposed and mostly on snow and ice.",
+    "standard": true
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Munsiyari",
+    30.067,
+    80.238
+   ],
+   "stops": [
+    [
+     "Haldwani",
+     29.218,
+     79.513
+    ],
+    [
+     "Almora",
+     29.597,
+     79.659
+    ],
+    [
+     "Munsiyari",
+     30.067,
+     80.238
+    ]
+   ],
+   "legs": [
+    "Road from Haldwani or Kathgodam by Almora to Munsiyari",
+    "On foot up the Gori Ganga valley by Milam or Martoli and the Lawan valley",
+    "Up to base camp below Longstaff Col. The valley is near the border, so ask about the inner line permit."
+   ]
+  },
+  "history": [
+   {
+    "date": "1905",
+    "text": "Tom Longstaff reaches the col that now carries his name.",
+    "kind": "explore"
+   },
+   {
+    "date": "1939-07-02",
+    "text": "Jakub Bujak and Janusz Klarner of Poland make the first ascent.",
+    "kind": "climb"
+   },
+   {
+    "date": "1951",
+    "text": "Roger Duplat and Gilbert Vignes disappear while trying to cross from the main summit to the east summit.",
+    "kind": "loss"
+   },
+   {
+    "date": "1951",
+    "text": "Tenzing Norgay and Louis Dubost climb the east summit while searching for them.",
+    "kind": "climb"
+   },
+   {
+    "date": "2019-06",
+    "text": "Eight climbers, led by Martin Moran, die in an avalanche on a smaller summit nearby.",
+    "kind": "loss"
+   }
+  ],
+  "trivia": [
+   "Tenzing Norgay later called it a harder climb than Everest."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nanda Devi",
+    "url": "https://en.wikipedia.org/wiki/Nanda_Devi"
+   },
+   {
+    "title": "Immigration and Foreigners Order, 2025 (list of open peaks)",
+    "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
+ },
+ "kun": {
+  "status": "open",
+  "statusText": "On the government list of peaks open to foreign teams. A permit through the Indian Mountaineering Foundation (IMF) and a liaison officer are still required.",
+  "name": null,
+  "routes": [
+   {
+    "name": "North-east ridge",
+    "kind": "ridge",
+    "bearing": 45,
+    "km": 2.6,
+    "first": "1913",
+    "note": "The line of the first ascent by Mario Piacenza’s Italian team.",
+    "standard": true
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Panikhar",
+    34.12,
+    75.95
+   ],
+   "stops": [
+    [
+     "Leh",
+     34.164,
+     77.585
+    ],
+    [
+     "Kargil",
+     34.557,
+     76.126
+    ],
+    [
+     "Sankoo",
+     34.29,
+     75.96
+    ],
+    [
+     "Panikhar",
+     34.12,
+     75.95
+    ]
+   ],
+   "legs": [
+    "Road from Leh or Srinagar to Kargil",
+    "Road up the Suru valley to Panikhar and Gulmatongas",
+    "On foot to base camp. This is the approach named on the open list."
+   ]
+  },
+  "history": [
+   {
+    "date": "1906",
+    "text": "Fanny Bullock Workman and William Hunter Workman explore the massif and climb Pinnacle Peak.",
+    "kind": "explore"
+   },
+   {
+    "date": "1913",
+    "text": "Mario Piacenza’s Italian team makes the first ascent.",
+    "kind": "climb"
+   },
+   {
+    "date": "1971",
+    "text": "An Indian Army team makes the second ascent, 58 years later.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "Kun is snow and ice, while Nun beside it shows more dark rock."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nun Kun",
+    "url": "https://en.wikipedia.org/wiki/Nun_Kun"
+   },
+   {
+    "title": "Immigration and Foreigners Order, 2025 (list of open peaks)",
+    "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "July to September"
+ },
+ "shivling": {
+  "status": "check",
+  "statusText": "A permit through the Indian Mountaineering Foundation (IMF) is needed. We have not yet checked whether this peak is on the 2025 list of peaks open to foreign teams, so ask the IMF. Gangotri National Park needs its own permit.",
+  "name": "Named after the Shiva linga. Early European visitors called it Matterhorn Peak.",
+  "routes": [
+   {
+    "name": "West ridge",
+    "kind": "ridge",
+    "bearing": 285,
+    "km": 1.7,
+    "first": "1974",
+    "note": "The line of the first ascent and the usual route. It has the gentlest angle on the mountain but still needs serious mixed climbing.",
+    "standard": true
+   },
+   {
+    "name": "North pillar",
+    "kind": "ridge",
+    "bearing": 5,
+    "km": 1.4,
+    "first": "1993",
+    "note": "Climbed by Hans Kammerlander and Christoph Hainz.",
+    "standard": false
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Gaumukh",
+    30.926,
+    79.081
+   ],
+   "stops": [
+    [
+     "Rishikesh",
+     30.103,
+     78.294
+    ],
+    [
+     "Uttarkashi",
+     30.727,
+     78.445
+    ],
+    [
+     "Gangotri",
+     30.994,
+     78.941
+    ],
+    [
+     "Gaumukh",
+     30.926,
+     79.081
+    ]
+   ],
+   "legs": [
+    "Road from Rishikesh by Uttarkashi to Gangotri",
+    "On foot to Gaumukh, the snout of the Gangotri Glacier",
+    "Up to the meadow of Tapovan, right below the mountain. Gangotri National Park needs its own permit."
+   ]
+  },
+  "history": [
+   {
+    "date": "1974-06-03",
+    "text": "An ITBP team led by Hukam Singh makes the first ascent, by the west ridge.",
+    "kind": "climb"
+   },
+   {
+    "date": "1993",
+    "text": "Hans Kammerlander and Christoph Hainz climb the north pillar.",
+    "kind": "climb"
+   },
+   {
+    "date": "2012",
+    "text": "Valery Rozov makes the first wingsuit jump from the mountain, from about 6,420 m.",
+    "kind": "event"
+   },
+   {
+    "date": "2024-09",
+    "text": "An Indian team led by Sunny Sharma tries the west face and turns back from 5,800 m.",
+    "kind": "explore"
+   }
+  ],
+  "trivia": [
+   "At least ten other routes have been climbed, on every main ridge and most faces.",
+   "The north-east summit is slightly higher than the south-west one."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Shivling",
+    "url": "https://en.wikipedia.org/wiki/Shivling_(Garhwal_Himalaya)"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
+ },
+ "changabang": {
+  "status": "check",
+  "statusText": "The south side lies in the closed Nanda Devi Sanctuary. Teams climb the north side from the Bagini Glacier. A permit through the Indian Mountaineering Foundation (IMF) is needed. We have not yet checked whether this peak is on the 2025 list of peaks open to foreign teams, so ask the IMF.",
+  "name": "Often translated as “shining mountain”.",
+  "routes": [
+   {
+    "name": "South-east face and east ridge",
+    "kind": "ridge",
+    "bearing": 95,
+    "km": 1.5,
+    "first": "1974",
+    "note": "The line of the first ascent and the easiest way up, on snow and ice.",
+    "standard": false
+   },
+   {
+    "name": "West wall",
+    "kind": "face",
+    "bearing": 270,
+    "km": 1.3,
+    "first": "1976",
+    "note": "Peter Boardman and Joe Tasker spent 25 days on it as a team of two.",
+    "standard": false
+   },
+   {
+    "name": "South face",
+    "kind": "face",
+    "bearing": 180,
+    "km": 1.3,
+    "first": "1978",
+    "note": "Climbed by Wojciech Kurtyka, Krzysztof Żurek, Alex MacIntyre and John Porter.",
+    "standard": false
+   },
+   {
+    "name": "North face",
+    "kind": "face",
+    "bearing": 5,
+    "km": 1.4,
+    "first": "1997",
+    "note": "A 1,600 m face climbed by Andy Cave and Brendan Murphy, with Mick Fowler and Steve Sustad.",
+    "standard": false
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Jumma",
+    30.6,
+    79.8
+   ],
+   "stops": [
+    [
+     "Rishikesh",
+     30.103,
+     78.294
+    ],
+    [
+     "Joshimath",
+     30.555,
+     79.565
+    ],
+    [
+     "Jumma",
+     30.6,
+     79.8
+    ]
+   ],
+   "legs": [
+    "Road from Rishikesh to Joshimath",
+    "Road up the Dhauliganga valley to Jumma",
+    "On foot by Dronagiri village to the Bagini Glacier, for the north side"
+   ]
+  },
+  "history": [
+   {
+    "date": "1974-06-04",
+    "text": "Balwant Sandhu and Chris Bonington lead an Indian and British team to the first ascent.",
+    "kind": "climb"
+   },
+   {
+    "date": "1976-10-15",
+    "text": "Peter Boardman and Joe Tasker reach the top by the west wall.",
+    "kind": "climb"
+   },
+   {
+    "date": "1978-09-27",
+    "text": "A Polish and British team climbs the south face.",
+    "kind": "climb"
+   },
+   {
+    "date": "1997",
+    "text": "The north face is climbed. Brendan Murphy is killed by an avalanche on the way down.",
+    "kind": "loss"
+   },
+   {
+    "date": "2006-10",
+    "text": "Andrés Delgado and Alfonso de la Parra are lost in a storm while descending.",
+    "kind": "loss"
+   },
+   {
+    "date": "2022-05",
+    "text": "Matthew Scholes, Kim Ladiges and Daniel Joll make the second climb of the west wall.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "Boardman’s book about the west wall, The Shining Mountain, won a literary prize in 1979."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Changabang",
+    "url": "https://en.wikipedia.org/wiki/Changabang"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
+ },
+ "thalay-sagar": {
+  "status": "check",
+  "statusText": "A permit through the Indian Mountaineering Foundation (IMF) is needed. We have not yet checked whether this peak is on the 2025 list of peaks open to foreign teams, so ask the IMF. Gangotri National Park needs its own permit.",
+  "name": null,
+  "routes": [
+   {
+    "name": "North-west couloir and ridge",
+    "kind": "ridge",
+    "bearing": 315,
+    "km": 1.6,
+    "first": "1979",
+    "note": "The line of the first ascent and the easiest route, though it is technical all the way.",
+    "standard": true
+   },
+   {
+    "name": "North face",
+    "kind": "face",
+    "bearing": 5,
+    "km": 1.3,
+    "first": "Date to be checked",
+    "note": "About 1,400 m of climbing through a loose band of shale near the top. Andrew Lindblade and Athol Whimp’s direct line won a Piolet d’Or.",
+    "standard": false
+   },
+   {
+    "name": "South-east ridge",
+    "kind": "ridge",
+    "bearing": 130,
+    "km": 1.3,
+    "first": "Date to be checked",
+    "note": "A Dutch team of three reached the ridge by the north-east face in an 11-day push.",
+    "standard": false
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Gangotri",
+    30.994,
+    78.941
+   ],
+   "stops": [
+    [
+     "Rishikesh",
+     30.103,
+     78.294
+    ],
+    [
+     "Uttarkashi",
+     30.727,
+     78.445
+    ],
+    [
+     "Gangotri",
+     30.994,
+     78.941
+    ]
+   ],
+   "legs": [
+    "Road from Rishikesh by Uttarkashi to Gangotri",
+    "On foot up the Kedar Ganga valley to the lake of Kedartal, at the base of the mountain. Gangotri National Park needs its own permit."
+   ]
+  },
+  "history": [
+   {
+    "date": "1979-06-24",
+    "text": "Roy Kligfield, John Thackray and Pete Thexton make the first ascent.",
+    "kind": "climb"
+   },
+   {
+    "date": "1999",
+    "text": "Andrew Lindblade and Athol Whimp receive a Piolet d’Or for the direct north face.",
+    "kind": "event"
+   },
+   {
+    "date": "2008",
+    "text": "Basanta Singha Roy makes the first Indian ascent, with three Sherpas.",
+    "kind": "climb"
+   },
+   {
+    "date": "2012-07-22",
+    "text": "Tusi Das of Kolkata becomes the first woman on the summit.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "It is the second-highest peak on the south side of the Gangotri Glacier, after Kedarnath."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Thalay Sagar",
+    "url": "https://en.wikipedia.org/wiki/Thalay_Sagar"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
+ },
+ "bhagirathi-i": {
+  "status": "check",
+  "statusText": "A permit through the Indian Mountaineering Foundation (IMF) is needed. We have not yet checked whether this peak is on the 2025 list of peaks open to foreign teams, so ask the IMF. Gangotri National Park needs its own permit.",
+  "name": "Named after King Bhagiratha, who is said to have brought the Ganga down to Earth.",
+  "routes": [
+   {
+    "name": "South-east ridge",
+    "kind": "ridge",
+    "bearing": 135,
+    "km": 2.2,
+    "first": "1980",
+    "note": "The line of the first ascent by a Japanese team, which fixed about 2,000 m of rope.",
+    "standard": true
+   },
+   {
+    "name": "West ridge",
+    "kind": "ridge",
+    "bearing": 270,
+    "km": 2.0,
+    "first": "1983",
+    "note": "Climbed by Martin Moran and Charlie Heard.",
+    "standard": false
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Gaumukh",
+    30.926,
+    79.081
+   ],
+   "stops": [
+    [
+     "Rishikesh",
+     30.103,
+     78.294
+    ],
+    [
+     "Uttarkashi",
+     30.727,
+     78.445
+    ],
+    [
+     "Gangotri",
+     30.994,
+     78.941
+    ],
+    [
+     "Gaumukh",
+     30.926,
+     79.081
+    ]
+   ],
+   "legs": [
+    "Road from Rishikesh by Uttarkashi to Gangotri",
+    "On foot to Gaumukh, the snout of the Gangotri Glacier",
+    "On to Nandanvan, below the Bhagirathi peaks. Gangotri National Park needs its own permit."
+   ]
+  },
+  "history": [
+   {
+    "date": "1980",
+    "text": "A Japanese team makes the first ascent.",
+    "kind": "climb"
+   },
+   {
+    "date": "1983-08-21",
+    "text": "Martin Moran and Charlie Heard reach the top by the west ridge. Heard dies in a fall while descending the next day.",
+    "kind": "loss"
+   }
+  ],
+  "trivia": [
+   "The three Bhagirathi peaks were first climbed in 1933, 1933 and 1980. The highest came last."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bhagirathi Massif",
+    "url": "https://en.wikipedia.org/wiki/Bhagirathi_Massif"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
+ },
+ "bhagirathi-iii": {
+  "status": "check",
+  "statusText": "A permit through the Indian Mountaineering Foundation (IMF) is needed. We have not yet checked whether this peak is on the 2025 list of peaks open to foreign teams, so ask the IMF. Gangotri National Park needs its own permit.",
+  "name": "Named after King Bhagiratha, who is said to have brought the Ganga down to Earth.",
+  "routes": [
+   {
+    "name": "West face",
+    "kind": "face",
+    "bearing": 270,
+    "km": 1.3,
+    "first": "1990",
+    "note": "An overhanging wall climbed by Janez Jeglič and Silvo Karo.",
+    "standard": false
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Gaumukh",
+    30.926,
+    79.081
+   ],
+   "stops": [
+    [
+     "Rishikesh",
+     30.103,
+     78.294
+    ],
+    [
+     "Uttarkashi",
+     30.727,
+     78.445
+    ],
+    [
+     "Gangotri",
+     30.994,
+     78.941
+    ],
+    [
+     "Gaumukh",
+     30.926,
+     79.081
+    ]
+   ],
+   "legs": [
+    "Road from Rishikesh by Uttarkashi to Gangotri",
+    "On foot to Gaumukh, the snout of the Gangotri Glacier",
+    "On to Tapovan or Nandanvan. Gangotri National Park needs its own permit."
+   ]
+  },
+  "history": [
+   {
+    "date": "1933",
+    "text": "Colin Kirkus and Charles Warren make the first ascent in light, alpine style.",
+    "kind": "climb"
+   },
+   {
+    "date": "1990-09-07",
+    "text": "Janez Jeglič and Silvo Karo climb the west face.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "Bhagirathi II, 6,512 m, stands between this peak and the glacier snout. It was also first climbed in 1933."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bhagirathi Massif",
+    "url": "https://en.wikipedia.org/wiki/Bhagirathi_Massif"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
+ },
+ "nanda-kot": {
+  "status": "check",
+  "statusText": "A permit through the Indian Mountaineering Foundation (IMF) is needed. We have not yet checked whether this peak is on the 2025 list of peaks open to foreign teams, so ask the IMF.",
+  "name": "“Nanda’s fortress”, after a form of the goddess Parvati.",
+  "routes": [
+   {
+    "name": "North-east side, from the Lawan Glacier",
+    "kind": "ridge",
+    "bearing": 50,
+    "km": 2.8,
+    "first": "1936",
+    "note": "The Lawan valley is the easiest way to the mountain and the side tried first.",
+    "standard": true
+   },
+   {
+    "name": "South face",
+    "kind": "face",
+    "bearing": 180,
+    "km": 2.0,
+    "first": "1995",
+    "note": "A direct climb by Martin Moran’s British team.",
+    "standard": false
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Loharkhet",
+    30.05,
+    79.95
+   ],
+   "stops": [
+    [
+     "Haldwani",
+     29.218,
+     79.513
+    ],
+    [
+     "Almora",
+     29.597,
+     79.659
+    ],
+    [
+     "Loharkhet",
+     30.05,
+     79.95
+    ]
+   ],
+   "legs": [
+    "Road from Haldwani or Kathgodam by Almora to Loharkhet",
+    "On foot over Dhakuri Pass to Khati and Dwali, for the south side",
+    "The north-east side is reached from Munsiyari by the Lawan valley"
+   ]
+  },
+  "history": [
+   {
+    "date": "1905",
+    "text": "Tom Longstaff makes the first attempt, by the Lawan valley.",
+    "kind": "explore"
+   },
+   {
+    "date": "1936",
+    "text": "A Japanese team led by Yaichi Hotta makes the first ascent, the first big Himalayan climb by a team from Japan.",
+    "kind": "climb"
+   },
+   {
+    "date": "1967",
+    "text": "A nuclear-powered listening device is placed high on the mountain, after an earlier one was lost on Nanda Devi.",
+    "kind": "event"
+   },
+   {
+    "date": "1995",
+    "text": "Martin Moran leads a new climb of the south face.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "It stands about 15 km south-east of Nanda Devi."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nanda Kot",
+    "url": "https://en.wikipedia.org/wiki/Nanda_Kot"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
+ },
+ "stok-kangri": {
+  "status": "check",
+  "statusText": "Operators in Ladakh closed the peak from 2020 to 2023 to let the area recover from too many visitors. We could not confirm its status today. Ask the IMF office in Leh before you travel.",
+  "name": null,
+  "routes": [
+   {
+    "name": "Usual route from Stok",
+    "kind": "ridge",
+    "bearing": 60,
+    "km": 2.4,
+    "first": "1951",
+    "note": "No technical climbing from July to September, but a long summit day of 8 to 14 hours at high altitude. It becomes technical in winter.",
+    "standard": true
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Stok",
+    34.07,
+    77.53
+   ],
+   "stops": [
+    [
+     "Leh",
+     34.164,
+     77.585
+    ],
+    [
+     "Stok",
+     34.07,
+     77.53
+    ]
+   ],
+   "legs": [
+    "Fly or drive to Leh and spend several days getting used to the height",
+    "Road to Stok village, about 15 km from Leh",
+    "Two days on foot up the Stok valley to base camp at 4,969 m"
+   ]
+  },
+  "history": [
+   {
+    "date": "1951",
+    "text": "First recorded ascent.",
+    "kind": "climb"
+   },
+   {
+    "date": "2002-03",
+    "text": "Ross Cooper leads the first official winter ascent.",
+    "kind": "climb"
+   },
+   {
+    "date": "2010",
+    "text": "Floods in Ladakh destroy grazing land in the Stok valley.",
+    "kind": "event"
+   },
+   {
+    "date": "2020",
+    "text": "The peak is closed to visitors for the first of four seasons.",
+    "kind": "event"
+   }
+  ],
+  "trivia": [
+   "Its difficulty is often underestimated. Most problems come from climbing too high too fast."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Stok Kangri",
+    "url": "https://en.wikipedia.org/wiki/Stok_Kangri"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "July to September"
+ },
+ "deo-tibba": {
+  "status": "check",
+  "statusText": "A permit through the Indian Mountaineering Foundation (IMF) is needed. We have not yet checked whether this peak is on the 2025 list of peaks open to foreign teams, so ask the IMF.",
+  "name": "“Hill of the gods”.",
+  "routes": [
+   {
+    "name": "From the Duhangan Col",
+    "kind": "ridge",
+    "bearing": 50,
+    "km": 1.4,
+    "first": "1952",
+    "note": "The line of the first ascent, from the col between Deo Tibba and Indrasan. Records call it the north-west ridge. Expect crevasses, steep ice and falling rock.",
+    "standard": true
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Jagatsukh",
+    32.2,
+    77.2
+   ],
+   "stops": [
+    [
+     "Kullu",
+     31.958,
+     77.109
+    ],
+    [
+     "Manali",
+     32.243,
+     77.189
+    ],
+    [
+     "Jagatsukh",
+     32.2,
+     77.2
+    ]
+   ],
+   "legs": [
+    "Road from Kullu to Manali",
+    "Road to Jagatsukh village",
+    "On foot up the side valley to base camp"
+   ]
+  },
+  "history": [
+   {
+    "date": "1952",
+    "text": "Jan de V. Graaff, Clare Graaff and Pasang Dawa Lama make the first ascent.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "The summit is a wide snow plateau, not a point.",
+   "Teams often combine it with Indrasan, 6,221 m, a much harder peak beside it."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Deo Tibba",
+    "url": "https://en.wikipedia.org/wiki/Deo_Tibba"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
+ },
+ "kolahoi": {
+  "status": "check",
+  "statusText": "A permit through the Indian Mountaineering Foundation (IMF) is needed. We have not yet checked whether this peak is on the 2025 list of peaks open to foreign teams, so ask the IMF. Check local security advice for the area as well.",
+  "name": "Known locally as Gashe-braer. Accounts differ on the meaning.",
+  "routes": [
+   {
+    "name": "South face",
+    "kind": "face",
+    "bearing": 180,
+    "km": 1.0,
+    "first": "Date to be checked",
+    "note": "The easiest route on the mountain.",
+    "standard": true
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Aru",
+    34.09,
+    75.264
+   ],
+   "stops": [
+    [
+     "Srinagar",
+     34.084,
+     74.797
+    ],
+    [
+     "Pahalgam",
+     34.016,
+     75.315
+    ],
+    [
+     "Aru",
+     34.09,
+     75.264
+    ]
+   ],
+   "legs": [
+    "Road from Srinagar to Pahalgam and Aru village",
+    "About 21 km on foot up the Lidder valley to the Kolahoi Glacier"
+   ]
+  },
+  "history": [
+   {
+    "date": "1912",
+    "text": "A British medical team led by Dr Ernest Neve makes the first ascent.",
+    "kind": "climb"
+   },
+   {
+    "date": "2018-09-07",
+    "text": "Rockfall kills two climbers on the way down from the summit.",
+    "kind": "loss"
+   }
+  ],
+  "trivia": [
+   "The Kolahoi Glacier feeds the Lidder River. It shrank from 13.57 to 10.69 square kilometres between 1963 and 2005."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kolahoi Peak",
+    "url": "https://en.wikipedia.org/wiki/Kolahoi_Peak"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "June to September"
+ },
+ "siniolchu": {
+  "status": "restricted",
+  "statusText": "In a restricted part of Sikkim. The state treats Kangchenjunga and several peaks near it as sacred, and some are closed. Ask the IMF and the Sikkim government before you plan anything.",
+  "name": null,
+  "routes": [
+   {
+    "name": "From the Zemu Glacier",
+    "kind": "ridge",
+    "bearing": 340,
+    "km": 2.8,
+    "first": "1936",
+    "note": "The north side, above the Zemu Glacier, was the way to the first ascent.",
+    "standard": true
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Lachen",
+    27.717,
+    88.557
+   ],
+   "stops": [
+    [
+     "Siliguri",
+     26.717,
+     88.43
+    ],
+    [
+     "Gangtok",
+     27.331,
+     88.614
+    ],
+    [
+     "Lachen",
+     27.717,
+     88.557
+    ]
+   ],
+   "legs": [
+    "Road from Siliguri to Gangtok, then north to Lachen",
+    "On foot up the Zemu Glacier towards Green Lake. The area needs special permits."
+   ]
+  },
+  "history": [
+   {
+    "date": "1899",
+    "text": "Douglas Freshfield travels around Kangchenjunga and praises Siniolchu above all other snow peaks. Vittorio Sella’s photographs make it famous.",
+    "kind": "explore"
+   },
+   {
+    "date": "1936",
+    "text": "Karl Wien and Adi Göttner of Germany make the first ascent.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "Sonam Gyatso and Sonam Wangyal, both Everest climbers, are credited with a later ascent."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Siniolchu",
+    "url": "https://en.wikipedia.org/wiki/Siniolchu"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "April to May, October"
+ },
+ "teram-kangri-i": {
+  "status": "restricted",
+  "statusText": "Above the Siachen Glacier, in a military area near disputed borders. It is not open for ordinary climbing.",
+  "name": "From a Yarkandi legend of a lost town. Tom Longstaff named it in 1909.",
+  "routes": [
+   {
+    "name": "East ridge",
+    "kind": "ridge",
+    "bearing": 90,
+    "km": 2.0,
+    "first": "1975",
+    "note": "The first team climbed Teram Kangri II by its south-west ridge, then followed the ridge to the main summit.",
+    "standard": true
+   }
+  ],
+  "access": null,
+  "history": [
+   {
+    "date": "1909",
+    "text": "Tom Longstaff explores the Siachen Glacier and names the group.",
+    "kind": "explore"
+   },
+   {
+    "date": "1975-08-12",
+    "text": "A Japanese team makes the first ascent.",
+    "kind": "climb"
+   },
+   {
+    "date": "1978",
+    "text": "An Indian Army team led by Colonel Narendra Kumar climbs Teram Kangri II.",
+    "kind": "climb"
+   },
+   {
+    "date": "1992",
+    "text": "A team coming through India makes the second ascent.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "The 1978 expedition is often described as India’s first step in its claim to the Siachen Glacier."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Teram Kangri",
+    "url": "https://en.wikipedia.org/wiki/Teram_Kangri"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "July to September"
+ },
+ "jongsong-peak": {
+  "status": "restricted",
+  "statusText": "In a restricted part of Sikkim. The state treats Kangchenjunga and several peaks near it as sacred, and some are closed. Ask the IMF and the Sikkim government before you plan anything.",
+  "name": null,
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Lachen",
+    27.717,
+    88.557
+   ],
+   "stops": [
+    [
+     "Siliguri",
+     26.717,
+     88.43
+    ],
+    [
+     "Gangtok",
+     27.331,
+     88.614
+    ],
+    [
+     "Lachen",
+     27.717,
+     88.557
+    ]
+   ],
+   "legs": [
+    "Road from Siliguri to Gangtok, then north to Lachen and Thangu",
+    "On foot to the Jongsong Glacier. This is a border area and needs special permits."
+   ]
+  },
+  "history": [
+   {
+    "date": "1930-06-02",
+    "text": "Hermann Hoerlin and Erwin Schneider make the first ascent on Günter Dyhrenfurth’s international expedition.",
+    "kind": "climb"
+   },
+   {
+    "date": "2012-09-30",
+    "text": "A Kolkata team led by Pradeep Sahoo climbs the east summit, called Domo, by a new route.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "It was the highest summit climbed until Kamet in 1931, by the record as it was known then.",
+   "India, Nepal and China meet at the top."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jongsong Peak",
+    "url": "https://en.wikipedia.org/wiki/Jongsong_Peak"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "April to May, October"
+ },
+ "kabru-north": {
+  "status": "restricted",
+  "statusText": "In a restricted part of Sikkim. The state treats Kangchenjunga and several peaks near it as sacred, and some are closed. Ask the IMF and the Sikkim government before you plan anything.",
+  "name": null,
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Yuksom",
+    27.375,
+    88.222
+   ],
+   "stops": [
+    [
+     "Siliguri",
+     26.717,
+     88.43
+    ],
+    [
+     "Pelling",
+     27.3,
+     88.24
+    ],
+    [
+     "Yuksom",
+     27.375,
+     88.222
+    ]
+   ],
+   "legs": [
+    "Road from Siliguri to Yuksom in west Sikkim",
+    "On foot into Khangchendzonga National Park, which needs its own permit"
+   ]
+  },
+  "history": [
+   {
+    "date": "1883-10-08",
+    "text": "William Graham, Emil Boss and Ulrich Kaufmann say they came within about 10 m of a Kabru summit. Many doubted them, but a study in 2009 found it possible.",
+    "kind": "explore"
+   },
+   {
+    "date": "1907-10-20",
+    "text": "Carl Rubenson and Monrad Aas of Norway turn back about 50 m below the top.",
+    "kind": "explore"
+   },
+   {
+    "date": "1935-11-18",
+    "text": "C. R. Cooke climbs Kabru North, 7,338 m, alone and without bottled oxygen.",
+    "kind": "climb"
+   },
+   {
+    "date": "1994-05-12",
+    "text": "An Indian Army team led by Major A. Abbey makes the first ascent of the highest Kabru summit, and of Kabru South.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "Cooke’s climb stayed the highest solo ascent until 1953.",
+   "Kabru South is the southernmost 7,000 m peak in the world.",
+   "The name Kabru North is used for more than one summit. This page is about the highest, 7,412 m."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kabru",
+    "url": "https://en.wikipedia.org/wiki/Kabru"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "April to May, October"
+ },
+ "kangto": {
+  "status": "restricted",
+  "statusText": "On the border between Arunachal Pradesh and Tibet. Indian visitors need an inner line permit for Arunachal, and foreigners need a protected area permit. Ask the IMF before you plan anything.",
+  "name": "Also called Kanggardo Rize.",
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Seppa",
+    27.36,
+    93.04
+   ],
+   "stops": [
+    [
+     "Guwahati",
+     26.144,
+     91.736
+    ],
+    [
+     "Bomdila",
+     27.265,
+     92.424
+    ],
+    [
+     "Seppa",
+     27.36,
+     93.04
+    ]
+   ],
+   "legs": [
+    "Road from Guwahati into western Arunachal Pradesh",
+    "On foot through roadless forest up the Pachuk river. Few teams have reached the base from the Indian side."
+   ]
+  },
+  "history": [
+   {
+    "date": "2017-10-21",
+    "text": "An ITBP and IMF team sets up a base camp on the Pachuk river, at about 3,020 m, after earlier attempts to reach the mountain failed.",
+    "kind": "explore"
+   }
+  ],
+  "trivia": [
+   "The Pachuk, a main branch of the Kameng river, starts here.",
+   "We are still looking for a reliable record of its first ascent."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kangto",
+    "url": "https://en.wikipedia.org/wiki/Kangto"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "April to May, October"
+ },
+ "reo-purgyil": {
+  "status": "ask",
+  "statusText": "Close to the border with Tibet. Indian teams book through the Indian Mountaineering Foundation (IMF). Foreigners need prior central government permission.",
+  "name": null,
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Nako",
+    31.88,
+    78.63
+   ],
+   "stops": [
+    [
+     "Shimla",
+     31.105,
+     77.173
+    ],
+    [
+     "Reckong Peo",
+     31.54,
+     78.27
+    ],
+    [
+     "Nako",
+     31.88,
+     78.63
+    ]
+   ],
+   "legs": [
+    "Road from Shimla by Reckong Peo to Nako, on the highway to Spiti",
+    "On foot from Nako village, which has a lake and an old Buddhist monastery"
+   ]
+  },
+  "history": [
+   {
+    "date": "1933",
+    "text": "Marco Pallis climbs nearby Leo Pargial.",
+    "kind": "climb"
+   },
+   {
+    "date": "1971",
+    "text": "First recorded ascent of Reo Purgyil.",
+    "kind": "climb"
+   },
+   {
+    "date": "2020",
+    "text": "A 12-member ITBP team led by Kuldeep Singh climbs the mountain.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "Leo Pargial, about 2 km to the north, is only slightly lower."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Reo Purgyil",
+    "url": "https://en.wikipedia.org/wiki/Reo_Purgyil"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "May to June, September to October"
+ },
+ "sandakphu": {
+  "status": "trek",
+  "statusText": "A trek through Singalila National Park, which has an entry fee. Guides are usually arranged at Manebhanjan. Carry photo ID, as the trail touches Nepal.",
+  "name": "From Lepcha, often read as “the height of the poisonous plant”. Wild aconite grows here.",
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Manebhanjan",
+    26.988,
+    88.12
+   ],
+   "stops": [
+    [
+     "Siliguri",
+     26.717,
+     88.43
+    ],
+    [
+     "Darjeeling",
+     27.041,
+     88.266
+    ],
+    [
+     "Manebhanjan",
+     26.988,
+     88.12
+    ]
+   ],
+   "legs": [
+    "Road from Siliguri by Darjeeling to Manebhanjan, 28 km from Darjeeling",
+    "Day 1: Manebhanjan to Meghma, 2,600 m, and on to Tonglu or Tumling",
+    "Day 2: to Gairibans, then up to Sandakphu",
+    "A further day: 21 km along the ridge to Phalut",
+    "Return the same way, or go down by Gurdum to Sirikhola and Rimbick"
+   ]
+  },
+  "history": [],
+  "trivia": [
+   "Four of the five highest mountains can be seen on a clear day: Everest, Kangchenjunga, Lhotse and Makalu.",
+   "Red pandas live in the forest below."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sandakphu",
+    "url": "https://en.wikipedia.org/wiki/Sandakphu"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "October to December, March to May"
+ },
+ "saramati": {
+  "status": "trek",
+  "statusText": "Indian visitors from other states need an inner line permit for Nagaland. Foreign visitors should check the current rules. Hire local guides in the village at the start of the trek.",
+  "name": null,
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Kiphire",
+    25.9,
+    94.78
+   ],
+   "stops": [
+    [
+     "Dimapur",
+     25.906,
+     93.727
+    ],
+    [
+     "Kohima",
+     25.67,
+     94.11
+    ],
+    [
+     "Kiphire",
+     25.9,
+     94.78
+    ]
+   ],
+   "legs": [
+    "Road from Dimapur by Kohima to Kiphire. Allow two days.",
+    "Road to Thanamir, the last village",
+    "On foot through forest to a camp, then to the summit"
+   ]
+  },
+  "history": [],
+  "trivia": [
+   "Snow can fall on the summit in winter, which is rare in the Naga Hills.",
+   "Rhododendrons flower on the slopes in spring."
+  ],
+  "sources": [],
+  "checked": "2026-12-26",
+  "season": "October to April"
+ },
+ "mount-tempu": {
+  "status": "trek",
+  "statusText": "Indian visitors from other states need an inner line permit for Nagaland and for Manipur. Foreign visitors should check the current rules. There is a small entry fee for the Dzukou valley.",
+  "name": "Also called Mount Iso or Tenipu.",
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Viswema",
+    25.56,
+    94.14
+   ],
+   "stops": [
+    [
+     "Dimapur",
+     25.906,
+     93.727
+    ],
+    [
+     "Kohima",
+     25.67,
+     94.11
+    ],
+    [
+     "Viswema",
+     25.56,
+     94.14
+    ]
+   ],
+   "legs": [
+    "Road from Dimapur to Kohima and Viswema",
+    "On foot to the Dzukou valley, with a rest house at the edge",
+    "Up from the valley to the summit"
+   ]
+  },
+  "history": [],
+  "trivia": [
+   "The Dzukou valley below is known for its rolling green hills and a lily found almost nowhere else."
+  ],
+  "sources": [],
+  "checked": "2026-12-26",
+  "season": "October to April"
+ },
+ "phawngpui": {
+  "status": "trek",
+  "statusText": "Inside Phawngpui National Park, open to visitors only from November to April. Indian visitors from other states need an inner line permit for Mizoram. Foreign visitors should check the current rules.",
+  "name": "Probably “great grassland” in the Lai language. Also called Blue Mountain.",
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Sangau",
+    22.7,
+    93.04
+   ],
+   "stops": [
+    [
+     "Aizawl",
+     23.727,
+     92.718
+    ],
+    [
+     "Lawngtlai",
+     22.53,
+     92.89
+    ],
+    [
+     "Sangau",
+     22.7,
+     93.04
+    ]
+   ],
+   "legs": [
+    "Road from Aizawl by Lawngtlai to Sangau, the town at the foot of the mountain",
+    "On to Farpak, the main entrance to the park",
+    "On foot over open grassland to the top"
+   ]
+  },
+  "history": [],
+  "trivia": [
+   "The western cliffs are said to be haunted by spirits.",
+   "A clouded leopard was recorded near Farpak in 1997."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Phawngpui",
+    "url": "https://en.wikipedia.org/wiki/Phawngpui"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "November to April"
+ },
+ "kalsubai": {
+  "status": "trek",
+  "statusText": "A day trek with no climbing permit. The hill lies in the Kalsubai Harishchandragad Wildlife Sanctuary, so follow the forest rules. Start early and carry water.",
+  "name": "Named after Kalsubai, one of three sisters in a local story.",
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Bari",
+    19.606,
+    73.737
+   ],
+   "stops": [
+    [
+     "Igatpuri",
+     19.695,
+     73.563
+    ],
+    [
+     "Bhandardara",
+     19.53,
+     73.75
+    ],
+    [
+     "Bari",
+     19.606,
+     73.737
+    ]
+   ],
+   "legs": [
+    "Road from Mumbai or Nashik by Igatpuri to Bari village",
+    "On foot from Bari: about 13 km there and back, with some 820 m of climbing",
+    "Steps and ladders help on the steepest rock"
+   ]
+  },
+  "history": [],
+  "trivia": [
+   "It is often called the Everest of Maharashtra.",
+   "The rock is old lava, laid down in layers that now form steps."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kalsubai",
+    "url": "https://en.wikipedia.org/wiki/Kalsubai"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "October to February"
+ },
+ "anamudi": {
+  "status": "ask",
+  "statusText": "Inside Eravikulam National Park. The visitor zone at Rajamala does not include the summit. Climbing the peak needs special permission from the forest department.",
+  "name": "“Elephant’s head”, from its shape.",
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Rajamala",
+    10.145,
+    77.04
+   ],
+   "stops": [
+    [
+     "Kochi",
+     9.982,
+     76.284
+    ],
+    [
+     "Munnar",
+     10.089,
+     77.06
+    ],
+    [
+     "Rajamala",
+     10.145,
+     77.04
+    ]
+   ],
+   "legs": [
+    "Road from Kochi to Munnar",
+    "Park bus to Rajamala, where most visits end",
+    "The summit is a hike beyond the visitor zone, by permission only"
+   ]
+  },
+  "history": [],
+  "trivia": [
+   "It is the highest point in India south of the Himalaya.",
+   "The park protects the largest group of Nilgiri tahr, a rare mountain goat."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Anamudi",
+    "url": "https://en.wikipedia.org/wiki/Anamudi"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "October to February"
+ },
+ "shillong-peak": {
+  "status": "visit",
+  "statusText": "A road leads to the viewpoint. It passes through an Air Force area, so carry photo ID and check that it is open. Rules for visitors have changed in the past.",
+  "name": null,
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Shillong",
+    25.578,
+    91.893
+   ],
+   "stops": [
+    [
+     "Guwahati",
+     26.144,
+     91.736
+    ],
+    [
+     "Shillong",
+     25.578,
+     91.893
+    ]
+   ],
+   "legs": [
+    "Road from Guwahati to Shillong",
+    "About 10 km by road to the viewpoint"
+   ]
+  },
+  "history": [],
+  "trivia": [
+   "On a clear day you can see over the whole city and, in the far north, the Himalaya.",
+   "Local belief holds that the god U Lei Shyllong lives on the peak."
+  ],
+  "sources": [],
+  "checked": "2026-12-26",
+  "season": "October to April"
+ },
+ "guru-shikhar": {
+  "status": "visit",
+  "statusText": "Open to visitors. A road goes almost to the top, then steps lead to the temple.",
+  "name": "“Peak of the teacher”.",
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Mount Abu",
+    24.5926,
+    72.7156
+   ],
+   "stops": [
+    [
+     "Abu Road",
+     24.48,
+     72.78
+    ],
+    [
+     "Mount Abu",
+     24.5926,
+     72.7156
+    ]
+   ],
+   "legs": [
+    "Train or road to Abu Road",
+    "Road up to Mount Abu, then about 15 km to the peak",
+    "A short climb by steps to the Dattatreya temple"
+   ]
+  },
+  "history": [],
+  "trivia": [
+   "An infrared observatory stands near the summit, because the air is dry and clear."
+  ],
+  "sources": [],
+  "checked": "2026-12-26",
+  "season": "October to February"
+ },
+ "dhupgarh": {
+  "status": "visit",
+  "statusText": "Open to visitors in daylight, with an entry fee. Vehicles from Pachmarhi are run under forest department rules.",
+  "name": "“Fort of sunshine”.",
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Pachmarhi",
+    22.467,
+    78.434
+   ],
+   "stops": [
+    [
+     "Pipariya",
+     22.757,
+     78.353
+    ],
+    [
+     "Pachmarhi",
+     22.467,
+     78.434
+    ]
+   ],
+   "legs": [
+    "Train to Pipariya",
+    "Road to Pachmarhi, the only hill station in Madhya Pradesh",
+    "Local vehicle or a walk to the summit"
+   ]
+  },
+  "history": [],
+  "trivia": [
+   "Pachmarhi’s sandstone caves hold rock paintings thousands of years old."
+  ],
+  "sources": [],
+  "checked": "2026-12-26",
+  "season": "October to February"
+ },
+ "sadbhawna-shikhar": {
+  "status": "visit",
+  "statusText": "A low hill reached from Singrampur. Check locally before you go, as we have not found a visitor guide yet.",
+  "name": "“Goodwill peak”.",
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Singrampur",
+    23.53,
+    79.71
+   ],
+   "stops": [
+    [
+     "Jabalpur",
+     23.18,
+     79.95
+    ],
+    [
+     "Singrampur",
+     23.53,
+     79.71
+    ]
+   ],
+   "legs": [
+    "Road from Jabalpur or Damoh to Singrampur",
+    "Ask locally for the way to the hill"
+   ]
+  },
+  "history": [],
+  "trivia": [
+   "In legend, the Vindhya grew so tall that it blocked the sun. The sage Agastya asked it to bow until he returned from the south, and he never came back.",
+   "Rock from the Vindhya basin holds possible traces of algae about 1.6 billion years old."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Vindhya Range",
+    "url": "https://en.wikipedia.org/wiki/Vindhya_Range"
+   }
+  ],
+  "checked": "2026-12-26",
+  "season": "October to February"
+ },
+ "mullayyanagiri": {
+  "status": "visit",
+  "statusText": "Open to visitors in daylight. A road goes close to the top. Entry may be limited on busy days and in the monsoon.",
+  "name": "Named after the ascetic Mullappa Swamy, whose shrine is on the summit.",
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Chikkamagaluru",
+    13.316,
+    75.774
+   ],
+   "stops": [
+    [
+     "Kadur",
+     13.553,
+     76.011
+    ],
+    [
+     "Chikkamagaluru",
+     13.316,
+     75.774
+    ]
+   ],
+   "legs": [
+    "Train to Kadur or road from Bengaluru to Chikkamagaluru",
+    "Road up to the parking area, then steps to the summit",
+    "Walkers can take the trail from Sarpadhari instead"
+   ]
+  },
+  "history": [],
+  "trivia": [
+   "Coffee has been grown in these hills for centuries, first by the saint Baba Budan."
+  ],
+  "sources": [],
+  "checked": "2026-12-26",
+  "season": "October to February"
+ },
+ "doddabetta": {
+  "status": "visit",
+  "statusText": "Open to visitors in daylight, with a small entry fee. A road goes to the top. The Nilgiris may ask vehicles for an e-pass.",
+  "name": "“Big mountain” in Badaga and Kannada.",
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Ooty",
+    11.413,
+    76.695
+   ],
+   "stops": [
+    [
+     "Coimbatore",
+     11.017,
+     76.956
+    ],
+    [
+     "Mettupalayam",
+     11.3,
+     76.94
+    ],
+    [
+     "Ooty",
+     11.413,
+     76.695
+    ]
+   ],
+   "legs": [
+    "Road from Coimbatore, or the hill railway from Mettupalayam, to Ooty",
+    "About 9 km by road to the summit"
+   ]
+  },
+  "history": [],
+  "trivia": [
+   "The Nilgiri Mountain Railway to Ooty is a World Heritage site.",
+   "A telescope house stands at the top."
+  ],
+  "sources": [],
+  "checked": "2026-12-26",
+  "season": "October to February"
+ },
+ "deomali": {
+  "status": "visit",
+  "statusText": "Open to visitors. A road climbs most of the way.",
+  "name": null,
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Semiliguda",
+    18.71,
+    82.85
+   ],
+   "stops": [
+    [
+     "Visakhapatnam",
+     17.69,
+     83.22
+    ],
+    [
+     "Koraput",
+     18.812,
+     82.711
+    ],
+    [
+     "Semiliguda",
+     18.71,
+     82.85
+    ]
+   ],
+   "legs": [
+    "Road or train from Visakhapatnam to Koraput",
+    "Road by Semiliguda to the hill, then a short walk"
+   ]
+  },
+  "history": [],
+  "trivia": [
+   "The hill is popular for paragliding and for clouds that fill the valleys at dawn."
+  ],
+  "sources": [],
+  "checked": "2026-12-26",
+  "season": "October to February"
+ },
+ "arma-konda": {
+  "status": "trek",
+  "statusText": "No climbing permit that we know of. There is little information for visitors, so ask locally at Paderu and take a guide.",
+  "name": "Also called Sitamma Konda.",
+  "routes": [],
+  "access": {
+   "roadhead": [
+    "Paderu",
+    18.08,
+    82.66
+   ],
+   "stops": [
+    [
+     "Visakhapatnam",
+     17.69,
+     83.22
+    ],
+    [
+     "Araku",
+     18.333,
+     82.867
+    ],
+    [
+     "Paderu",
+     18.08,
+     82.66
+    ]
+   ],
+   "legs": [
+    "Road from Visakhapatnam to Paderu or Araku",
+    "On foot through farms, coffee and forest to the top"
+   ]
+  },
+  "history": [],
+  "trivia": [
+   "Araku, nearby, grows some of India’s best-known coffee."
+  ],
+  "sources": [],
+  "checked": "2026-12-26",
+  "season": "October to February"
  }
 }

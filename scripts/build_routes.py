@@ -73,7 +73,10 @@ def draw(peak, routes, folder):
         print(f"{peak['slug']}: {q['name']}: {h[start]:.0f} m to {h[top]:.0f} m")
     ok = peak['height'] - h[top] < 150  # a bigger gap may mean a different summit, so draw nothing
     if not ok: print(f"{peak['slug']}: no lines drawn, model top {h[top]:.0f} m against {peak['height']} m")
-    return {'top': lonlat(top[1] + x0 + .5, top[0] + y0 + .5) if ok else None, 'lines': lines if ok else []}
+    if not ok:  # help find the right position
+        t = np.unravel_index(np.where(np.hypot(xx, yy) * px < 3500, h, -9e9).argmax(), h.shape); print(f"  highest ground within 3.5 km: {h[t]:.0f} m at {lonlat(t[1] + x0, t[0] + y0)}")
+    print(f"{peak['slug']}: listed {peak['height']} m, model {h[top]:.0f} m, {math.hypot(top[0] - r, top[1] - r) * px:.0f} m from the listed position")
+    return {'height': round(float(h[top])) if ok else None, 'top': lonlat(top[1] + x0 + .5, top[0] + y0 + .5) if ok else None, 'lines': lines if ok else []}
 
 if __name__ == '__main__':
     peaks = {p['slug']: p for p in json.loads((ROOT / 'data/peaks.json').read_text())}
