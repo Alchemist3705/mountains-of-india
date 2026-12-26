@@ -15,7 +15,7 @@ const NOTICE = 'Terrain: Copernicus WorldDEM-30 © DLR e.V., Airbus Defence and 
 function ramp(kind: Surface, low: number, high: number) {
   const at = (t: number) => low + (high - low) * t;
   const stops: (number | string)[] = kind === 'natural'
-    ? [0, '#9db07a', 1200, '#8da567', 2600, '#6f8f56', 3600, '#a39a6c', 4400, '#a08f7e', 4800, '#b0a29b', 5300, '#e9edf4', 8600, '#ffffff']
+    ? [0, '#9db07a', 1200, '#8da567', 2600, '#6f8f56', 3600, '#a39a6c', 4400, '#a39a92', 4900, '#cfd0d8', 5400, '#f3f6fb', 8600, '#ffffff']
     : kind === 'contours' ? [0, '#f3efdc', 9000, '#fbfaf2']
       : [at(0), '#78a060', at(0.25), '#d6cd80', at(0.5), '#d69654', at(0.75), '#965c42', at(1), '#faf6f0'];
   return ['interpolate', ['linear'], ['elevation'], ...stops] as unknown as MapLibre.ExpressionSpecification;
@@ -24,7 +24,7 @@ function ramp(kind: Surface, low: number, high: number) {
 export default function PeakView({ peak, terrain, routes = [], lines = [], top }: { peak: Peak; terrain: Terrain; routes?: Route[]; lines?: [number, number][][]; top?: [number, number] | null }) {
   const box = useRef<HTMLDivElement>(null), mapRef = useRef<MapLibre.Map | null>(null);
   const [surface, setSurface] = useState<Surface>('natural'), [hour, setHour] = useState(8), [scale, setScale] = useState(1), [ready, setReady] = useState(false), [turn, setTurn] = useState(false), [failed, setFailed] = useState(false), [show, setShow] = useState(true), [pick, setPick] = useState<number | null>(null);
-  const home = { center: top ?? [peak.lon, peak.lat] as [number, number], zoom: 11.6, pitch: 66, bearing: 20 };
+  const home = { center: top ?? [peak.lon, peak.lat] as [number, number], zoom: 12, pitch: 66, bearing: lines.length ? ((routes.find(r => r.standard) ?? routes[0]).bearing + 160) % 360 : 20 };
 
   useEffect(() => {
     if (!canDraw()) { setFailed(true); return; }
@@ -47,7 +47,7 @@ export default function PeakView({ peak, terrain, routes = [], lines = [], top }
         layers: [
           { id: 'ground', type: 'background', paint: { 'background-color': '#efe3df' } },
           { id: 'colour', type: 'color-relief', source: 'shade', paint: { 'color-relief-color': ramp('natural', terrain.low, terrain.high) } },
-          { id: 'shade', type: 'hillshade', source: 'shade', paint: { 'hillshade-exaggeration': 0.75, 'hillshade-illumination-anchor': 'map', 'hillshade-shadow-color': '#34416e', 'hillshade-highlight-color': '#ffe9cf', 'hillshade-accent-color': '#6b5f7d' } },
+          { id: 'shade', type: 'hillshade', source: 'shade', paint: { 'hillshade-exaggeration': 0.6, 'hillshade-illumination-anchor': 'map', 'hillshade-shadow-color': '#34416e', 'hillshade-highlight-color': '#fff3e4', 'hillshade-accent-color': '#6b5f7d' } },
           { id: 'lines', type: 'line', source: 'lines', 'source-layer': 'contours', layout: { visibility: 'none' }, paint: { 'line-color': '#a8551b', 'line-opacity': 0.75, 'line-width': ['match', ['get', 'level'], 1, 1.6, 0.7] } },
           { id: 'route-edge', type: 'line', source: 'routes', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#ffffff', 'line-width': 7, 'line-opacity': 0.85 } },
           { id: 'route', type: 'line', source: 'routes', layout: { 'line-join': 'round' }, paint: { 'line-color': ['get', 'colour'], 'line-width': 3.6, 'line-dasharray': [2.4, 1] } },
