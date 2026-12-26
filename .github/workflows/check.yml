@@ -1,0 +1,20 @@
+name: Terrain check
+on: { push: { branches: [terrain-check] } }
+permissions: { contents: read }
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - uses: actions/cache/restore@v4
+        with:
+          path: public/terrain
+          key: terrain-${{ hashFiles('scripts/build_terrain.py') }}-x
+          restore-keys: terrain-${{ hashFiles('scripts/build_terrain.py') }}-
+      - run: pip install pillow numpy playwright && playwright install chromium --with-deps
+      - run: python scripts/build_routes.py && npm ci && npm run build
+        env: { NEXT_PUBLIC_BASE_PATH: /mountains-of-india }
+      - run: mkdir -p /tmp/s && mv out /tmp/s/mountains-of-india && (cd /tmp/s && python -m http.server 8099 >/dev/null 2>&1 &) ; sleep 2; python tools/shots.py
