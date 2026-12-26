@@ -4,7 +4,7 @@ with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
     for f in sorted(pathlib.Path('public/terrain').glob('*/terrain.json')):
         s=f.parent.name
-        if pathlib.Path(f'public/shots/{s}.jpg').exists() and s not in('rimo-i','reo-purgyil'): continue
+        if json.loads(f.read_text())['high']>3300 and s not in('mount-tempu','phawngpui','saramati','stok-kangri','kolahoi','siniolchu','reo-purgyil'): continue
         c=b.new_page(viewport={'width':1200,'height':750},reduced_motion='reduce')
         c.on('response',lambda r:print('BAD',r.status,r.url[-70:]) if r.status>399 else None);c.on('pageerror',lambda e:print('PAGEERR',s,str(e)[:200]))
         c.goto(f'http://localhost:8099/mountains-of-india/peak/{s}/')
