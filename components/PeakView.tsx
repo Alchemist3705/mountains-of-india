@@ -38,7 +38,7 @@ export default function PeakView({ peak, terrain, routes = [], lines = [], top }
     setHint(mouse ? 'Drag to move. Right-drag to turn. Ctrl or ⌘ and scroll to zoom.' : 'Drag to move. Pinch to zoom. Twist with two fingers to turn.');
     const map = new maplibregl.Map({
       container: box.current!, ...home, minZoom: 10.4, maxZoom: 14.5, maxPitch: 78, cooperativeGestures: mouse, attributionControl: { compact: true },
-      maxBounds: [[peak.lon - 0.27, peak.lat - 0.25], [peak.lon + 0.27, peak.lat + 0.25]],
+      maxBounds: [[peak.lon - 0.21, peak.lat - 0.19], [peak.lon + 0.21, peak.lat + 0.19]],
       style: {
         version: 8,
         sources: {
