@@ -13,5 +13,8 @@ with sync_playwright() as p:
     def tap(c):
         s=c.locator('.stage').bounding_box();c.mouse.click(s['x']+s['width']*.5,s['y']+s['height']*.62);c.wait_for_timeout(12000)
     m=dict(has_touch=True,is_mobile=True)
-    for u in('kamet','mamostong-kangri','kangchenjunga','shivling'): go('m-'+u,f'peak/{u}/',390,800,**m)
-    for u in('kamet','kangchenjunga'): go('d-'+u,f'peak/{u}/')
+    def pick(n):
+        def f(c): c.locator('.lines button').nth(n).click();c.wait_for_timeout(9000)
+        return f
+    for i in range(3): go(f'kang{i}','peak/kangchenjunga/',act=pick(i))
+    for u in('rimo-i','saltoro-kangri','thalay-sagar','bhagirathi-i','nanda-kot','siniolchu'): go(u,f'peak/{u}/',act=pick(0))
