@@ -14,8 +14,8 @@ const NOTICE = 'Terrain: Copernicus WorldDEM-30 © DLR e.V., Airbus Defence and 
 /** Colour ramps by height in metres. */
 function ramp(kind: Surface, low: number, high: number) {
   const at = (t: number) => low + (high - low) * t;
-  const stops: (number | string)[] = kind === 'natural'
-    ? [0, '#9db07a', 1200, '#8da567', 2600, '#6f8f56', 3600, '#a39a6c', 4400, '#a39a92', 4900, '#cfd0d8', 5400, '#f3f6fb', 8600, '#ffffff']
+  const stops: (number | string)[] = kind === 'natural' && high < 3000 ? [at(0), '#93b272', at(0.35), '#7f9d5c', at(0.65), '#8f9462', at(0.85), '#a89a6e', at(1), '#c4b18c']
+    : kind === 'natural' ? [0, '#9db07a', 1200, '#8da567', 2600, '#6f8f56', 3600, '#a39a6c', 4400, '#a39a92', 4900, '#cfd0d8', 5400, '#f3f6fb', 8600, '#ffffff']
     : kind === 'contours' ? [0, '#f3efdc', 9000, '#fbfaf2']
       : [at(0), '#78a060', at(0.25), '#d6cd80', at(0.5), '#d69654', at(0.75), '#965c42', at(1), '#faf6f0'];
   return ['interpolate', ['linear'], ['elevation'], ...stops] as unknown as MapLibre.ExpressionSpecification;
@@ -23,8 +23,8 @@ function ramp(kind: Surface, low: number, high: number) {
 
 export default function PeakView({ peak, terrain, routes = [], lines = [], top }: { peak: Peak; terrain: Terrain; routes?: Route[]; lines?: [number, number][][]; top?: [number, number] | null; height?: number | null }) {
   const box = useRef<HTMLDivElement>(null), mapRef = useRef<MapLibre.Map | null>(null);
-  const [surface, setSurface] = useState<Surface>('natural'), [hour, setHour] = useState(8), [scale, setScale] = useState(peak.height < 3000 ? 1.6 : 1), [ready, setReady] = useState(false), [turn, setTurn] = useState(false), [failed, setFailed] = useState(false), [hint, setHint] = useState(''), [show, setShow] = useState(true), [pick, setPick] = useState<number | null>(null);
-  const home = { center: top ?? [peak.lon, peak.lat] as [number, number], zoom: 12, pitch: 66, bearing: lines.length ? ((routes.find(r => r.standard) ?? routes[0]).bearing + 160) % 360 : 20 };
+  const [surface, setSurface] = useState<Surface>('natural'), [hour, setHour] = useState(8), [scale, setScale] = useState(peak.height < 3000 ? 1.8 : 1), [ready, setReady] = useState(false), [turn, setTurn] = useState(false), [failed, setFailed] = useState(false), [hint, setHint] = useState(''), [show, setShow] = useState(true), [pick, setPick] = useState<number | null>(null);
+  const low = peak.height < 3000, home = { center: top ?? [peak.lon, peak.lat] as [number, number], zoom: low ? 13 : 12, pitch: 66, bearing: lines.length ? ((routes.find(r => r.standard) ?? routes[0]).bearing + 160) % 360 : 20 };
 
   useEffect(() => {
     if (!canDraw()) { setFailed(true); return; }

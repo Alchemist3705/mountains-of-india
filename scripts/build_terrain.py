@@ -22,6 +22,7 @@ R = 20037508.342789244
 
 
 def cells(lat, lon):
+    HALF = 0.62  # map tiles reach past the kept area, so fetch enough to fill them
     for a in range(math.floor(lat - HALF), math.floor(lat + HALF) + 1):
         for o in range(math.floor(lon - HALF), math.floor(lon + HALF) + 1):
             yield f'Copernicus_DSM_COG_10_N{a:02d}_00_E{o:03d}_00_DEM'
