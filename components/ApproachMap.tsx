@@ -1,5 +1,5 @@
 'use client';
-import maplibregl from '@/lib/map';
+import maplibregl, { canDraw, NO_3D } from '@/lib/map';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { useEffect, useRef } from 'react';
 import type { Stop } from '@/lib/climbing';
@@ -8,6 +8,7 @@ import { BASE, type Peak } from '@/lib/data';
 export default function ApproachMap({ peak, stops }: { peak: Peak; stops: Stop[] }) {
   const box = useRef<HTMLDivElement>(null);
   useEffect(() => {
+    if (!canDraw()) { const p = document.createElement('p'); p.className = 'loading'; p.textContent = NO_3D; box.current!.replaceChildren(p); return; }
     const at = stops.map(s => [s[2], s[1]] as [number, number]), top: [number, number] = [peak.lon, peak.lat], all = [...at, top];
     const line = (c: [number, number][], foot: boolean) => ({ type: 'Feature' as const, properties: { foot }, geometry: { type: 'LineString' as const, coordinates: c } });
     const map = new maplibregl.Map({

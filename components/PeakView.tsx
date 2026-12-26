@@ -1,6 +1,6 @@
 'use client';
 import type * as MapLibre from 'maplibre-gl';
-import maplibregl from '@/lib/map';
+import maplibregl, { canDraw, NO_3D } from '@/lib/map';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import mlcontour from 'maplibre-contour';
 import { useEffect, useRef, useState } from 'react';
@@ -23,10 +23,11 @@ function ramp(kind: Surface, low: number, high: number) {
 
 export default function PeakView({ peak, terrain, routes = [], lines = [], top }: { peak: Peak; terrain: Terrain; routes?: Route[]; lines?: [number, number][][]; top?: [number, number] | null }) {
   const box = useRef<HTMLDivElement>(null), mapRef = useRef<MapLibre.Map | null>(null);
-  const [surface, setSurface] = useState<Surface>('natural'), [hour, setHour] = useState(8), [scale, setScale] = useState(1), [ready, setReady] = useState(false), [turn, setTurn] = useState(false), [show, setShow] = useState(true), [pick, setPick] = useState<number | null>(null);
+  const [surface, setSurface] = useState<Surface>('natural'), [hour, setHour] = useState(8), [scale, setScale] = useState(1), [ready, setReady] = useState(false), [turn, setTurn] = useState(false), [failed, setFailed] = useState(false), [show, setShow] = useState(true), [pick, setPick] = useState<number | null>(null);
   const home = { center: top ?? [peak.lon, peak.lat] as [number, number], zoom: 11.6, pitch: 66, bearing: 20 };
 
   useEffect(() => {
+    if (!canDraw()) { setFailed(true); return; }
     const url = `${location.origin}${BASE}/terrain/${peak.slug}/{z}/{x}/{y}.webp`;
     const dem = new mlcontour.DemSource({ url, encoding: 'terrarium', maxzoom: terrain.maxzoom, worker: true });
     dem.setupMaplibre(maplibregl as never);
@@ -98,6 +99,7 @@ export default function PeakView({ peak, terrain, routes = [], lines = [], top }
     id = requestAnimationFrame(step); return () => cancelAnimationFrame(id);
   }, [turn]);
 
+  if (failed) return <p className="loading">{NO_3D}</p>;
   return <>
     <div className="map" ref={box} role="region" aria-label={`3D view of ${peak.name}`} />
     {!ready && <p className="loading">Loading the mountain…</p>}
