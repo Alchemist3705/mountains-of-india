@@ -14,5 +14,6 @@ export default async function RangePage({ params }: Props) {
   return <div className="screen"><Header /><div className="split"><main className="stage"><IndiaMap range={slug} /></main><section className="panel">
     <Link href="/map/" className="more">All ranges</Link><h1>{r.name}</h1><p>{r.summary}</p><p className="soft">{r.where}</p>
     {list.length ? <PeakList peaks={list} /> : <p className="soft">Peak entries for this range are still being checked.</p>}
+    <h2>Good to know</h2><ul className="plain">{r.facts.map(f => <li key={f}>{f}</li>)}</ul>
     <Ad topic={slug} /><p className="soft small">The orange line follows the crest approximately.</p></section></div></div>;
 }

@@ -21,9 +21,9 @@ function ramp(kind: Surface, low: number, high: number) {
   return ['interpolate', ['linear'], ['elevation'], ...stops] as unknown as MapLibre.ExpressionSpecification;
 }
 
-export default function PeakView({ peak, terrain, routes = [], lines = [], top }: { peak: Peak; terrain: Terrain; routes?: Route[]; lines?: [number, number][][]; top?: [number, number] | null }) {
+export default function PeakView({ peak, terrain, routes = [], lines = [], top }: { peak: Peak; terrain: Terrain; routes?: Route[]; lines?: [number, number][][]; top?: [number, number] | null; height?: number | null }) {
   const box = useRef<HTMLDivElement>(null), mapRef = useRef<MapLibre.Map | null>(null);
-  const [surface, setSurface] = useState<Surface>('natural'), [hour, setHour] = useState(8), [scale, setScale] = useState(1), [ready, setReady] = useState(false), [turn, setTurn] = useState(false), [failed, setFailed] = useState(false), [hint, setHint] = useState(''), [show, setShow] = useState(true), [pick, setPick] = useState<number | null>(null);
+  const [surface, setSurface] = useState<Surface>('natural'), [hour, setHour] = useState(8), [scale, setScale] = useState(peak.height < 3000 ? 1.6 : 1), [ready, setReady] = useState(false), [turn, setTurn] = useState(false), [failed, setFailed] = useState(false), [hint, setHint] = useState(''), [show, setShow] = useState(true), [pick, setPick] = useState<number | null>(null);
   const home = { center: top ?? [peak.lon, peak.lat] as [number, number], zoom: 12, pitch: 66, bearing: lines.length ? ((routes.find(r => r.standard) ?? routes[0]).bearing + 160) % 360 : 20 };
 
   useEffect(() => {
@@ -33,12 +33,12 @@ export default function PeakView({ peak, terrain, routes = [], lines = [], top }
     dem.setupMaplibre(maplibregl as never);
     const src = { type: 'raster-dem' as const, tiles: [url], encoding: 'terrarium' as const, tileSize: 256, minzoom: terrain.minzoom, maxzoom: terrain.maxzoom, bounds: terrain.bounds };
     const contours = { type: 'vector' as const, tiles: [dem.contourProtocolUrl({ thresholds: { 11: [200, 1000], 12: [100, 500], 13: [50, 250] }, contourLayer: 'contours', elevationKey: 'ele', levelKey: 'level' })], maxzoom: 14 };
-    const inside = (d: number): [number, number, number, number] => [peak.lon - d, peak.lat - d + 0.02, peak.lon + d, peak.lat + d - 0.02]; // contours need a finished tile on every side
+    const [w, s, e, n] = terrain.bounds, inside = (d: number): [number, number, number, number] => [(w + e) / 2 - d, (s + n) / 2 - d + 0.02, (w + e) / 2 + d, (s + n) / 2 + d - 0.02]; // contours need a finished tile on every side
     const mouse = matchMedia('(pointer: fine)').matches;
     setHint(mouse ? 'Drag to move. Right-drag to turn. Ctrl or ⌘ and scroll to zoom.' : 'Drag to move. Pinch to zoom. Twist with two fingers to turn.');
     const map = new maplibregl.Map({
       container: box.current!, ...home, minZoom: 10.4, maxZoom: 14.5, maxPitch: 78, cooperativeGestures: mouse, attributionControl: { compact: true },
-      maxBounds: [[peak.lon - 0.27, peak.lat - 0.25], [peak.lon + 0.27, peak.lat + 0.25]],
+      maxBounds: [[peak.lon - 0.21, peak.lat - 0.19], [peak.lon + 0.21, peak.lat + 0.19]],
       style: {
         version: 8,
         sources: {
@@ -46,7 +46,7 @@ export default function PeakView({ peak, terrain, routes = [], lines = [], top }
           routes: { type: 'geojson', data: { type: 'FeatureCollection', features: lines.map((l, i) => ({ type: 'Feature' as const, properties: { i, colour: LINE[i % LINE.length] }, geometry: { type: 'LineString' as const, coordinates: l } })) } },
           lines: { ...contours, minzoom: 12, bounds: inside(0.2) }, far: { ...contours, minzoom: 11, bounds: inside(0.12) },
         },
-        terrain: { source: 'dem', exaggeration: 1 },
+        terrain: { source: 'dem', exaggeration: scale },
         sky: { 'sky-color': '#6f9cc6', 'horizon-color': '#f6dcc6', 'fog-color': '#efe3df', 'sky-horizon-blend': 0.35, 'horizon-fog-blend': 0.75, 'fog-ground-blend': 0.6 },
         layers: [
           { id: 'ground', type: 'background', paint: { 'background-color': '#efe3df' } },

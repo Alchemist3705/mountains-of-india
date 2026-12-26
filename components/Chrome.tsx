@@ -7,5 +7,5 @@ export function Header({ over, light }: { over?: boolean; light?: boolean }) {
   </header>;
 }
 export function Footer() {
-  return <footer className="pad foot"><p>Relief from Natural Earth. 3D terrain from Copernicus elevation data. State and national lines are waiting for a check against Survey of India data.</p><nav aria-label="Footer"><Link href="/peaks/">All peaks</Link><Link href="/#quiz">Quiz</Link><Link href="/data/">Data sources</Link></nav></footer>;
+  return <footer className="pad foot"><p>Relief from Natural Earth. 3D terrain from Copernicus elevation data. State and national lines are waiting for a check against Survey of India data.</p><nav aria-label="Footer"><Link href="/peaks/">All peaks</Link><Link href="/#quiz">Quiz</Link><Link href="/data/">Data, safety and privacy</Link></nav></footer>;
 }
