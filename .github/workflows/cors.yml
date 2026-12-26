@@ -1,9 +1,0 @@
-name: Terrain service check
-on: { push: { branches: [terrain-check] } }
-jobs:
-  t:
-    runs-on: ubuntu-latest
-    steps:
-      - run: |
-          for u in https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/2959/1689.png https://elevation-tiles-prod.s3.amazonaws.com/terrarium/12/2959/1689.png https://tiles.mapterhorn.com/12/2959/1689.webp; do echo "URL $u"; curl -s -D - -o /tmp/x -H 'Origin: https://alchemist3705.github.io' "$u" | grep -iE "^HTTP|allow-origin|content-type|cache-control|content-length"; file /tmp/x; done
-          curl -s https://tiles.mapterhorn.com/tilejson.json | head -c 900
