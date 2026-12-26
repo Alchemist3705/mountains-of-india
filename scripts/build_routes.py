@@ -3,7 +3,8 @@
 Exact climbing tracks are not published, so each line is worked out from two facts in
 data/climbing.json: which ridge or face the route takes, and how far out it starts.
 The line then follows the crest (or the open face) to the summit on the terrain model.
-Runs after build_terrain.py and writes public/terrain/<peak>/routes.json.
+Published summit positions can be several hundred metres off, so the script also finds the
+true top of the model. Runs after build_terrain.py and writes public/terrain/<peak>/routes.json.
 """
 import heapq, json, math, pathlib
 import numpy as np
@@ -54,7 +55,7 @@ def path(cost, h, a, b, px):
 def draw(peak, routes, folder):
     px = 40075016.7 * math.cos(math.radians(peak['lat'])) / 2 ** Z / 256
     r = int(4500 / px); h, x0, y0 = window(folder, peak['lon'], peak['lat'], r); yy, xx = np.mgrid[-r:r + 1, -r:r + 1]
-    near = np.where(np.hypot(xx, yy) * px < 400, h, -9e9); top = tuple(int(i) for i in np.unravel_index(near.argmax(), h.shape))
+    near = np.where(np.hypot(xx, yy) * px < 900, h, -9e9); top = tuple(int(i) for i in np.unravel_index(near.argmax(), h.shape))
     crest = h - mean(h, max(3, round(260 / px))); dy, dx = yy + r - top[0], xx + r - top[1]
     away, angle = np.hypot(dx, dy) * px, np.degrees(np.arctan2(dx, -dy)); lines = []
     for q in routes:
@@ -70,11 +71,14 @@ def draw(peak, routes, folder):
             p = p[:1] + [(a[0] * t + b[0] * (1 - t), a[1] * t + b[1] * (1 - t)) for a, b in zip(p, p[1:]) for t in (.75, .25)] + p[-1:]
         lines.append([lonlat(*c) for c in p])
         print(f"{peak['slug']}: {q['name']}: {h[start]:.0f} m to {h[top]:.0f} m")
-    return lines
+    ok = peak['height'] - h[top] < 150  # a bigger gap may mean a different summit, so draw nothing
+    if not ok: print(f"{peak['slug']}: no lines drawn, model top {h[top]:.0f} m against {peak['height']} m")
+    return {'top': lonlat(top[1] + x0 + .5, top[0] + y0 + .5) if ok else None, 'lines': lines if ok else []}
 
 if __name__ == '__main__':
     peaks = {p['slug']: p for p in json.loads((ROOT / 'data/peaks.json').read_text())}
-    for slug, c in json.loads((ROOT / 'data/climbing.json').read_text()).items():
+    climbs = json.loads((ROOT / 'data/climbing.json').read_text())
+    for slug in peaks:
         folder = ROOT / 'public/terrain' / slug
-        if c['routes'] and (folder / 'terrain.json').exists():
-            (folder / 'routes.json').write_text(json.dumps(draw(peaks[slug], c['routes'], folder)))
+        if (folder / 'terrain.json').exists():
+            (folder / 'routes.json').write_text(json.dumps(draw(peaks[slug], climbs.get(slug, {}).get('routes', []), folder)))

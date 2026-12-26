@@ -21,10 +21,10 @@ function ramp(kind: Surface, low: number, high: number) {
   return ['interpolate', ['linear'], ['elevation'], ...stops] as unknown as MapLibre.ExpressionSpecification;
 }
 
-export default function PeakView({ peak, terrain, routes = [], lines = [] }: { peak: Peak; terrain: Terrain; routes?: Route[]; lines?: [number, number][][] }) {
+export default function PeakView({ peak, terrain, routes = [], lines = [], top }: { peak: Peak; terrain: Terrain; routes?: Route[]; lines?: [number, number][][]; top?: [number, number] | null }) {
   const box = useRef<HTMLDivElement>(null), mapRef = useRef<MapLibre.Map | null>(null);
   const [surface, setSurface] = useState<Surface>('natural'), [hour, setHour] = useState(8), [scale, setScale] = useState(1), [ready, setReady] = useState(false), [turn, setTurn] = useState(false), [show, setShow] = useState(true), [pick, setPick] = useState<number | null>(null);
-  const home = { center: [peak.lon, peak.lat] as [number, number], zoom: 11.6, pitch: 66, bearing: 20 };
+  const home = { center: top ?? [peak.lon, peak.lat] as [number, number], zoom: 11.6, pitch: 66, bearing: 20 };
 
   useEffect(() => {
     const url = `${location.origin}${BASE}/terrain/${peak.slug}/{z}/{x}/{y}.webp`;
@@ -62,7 +62,7 @@ export default function PeakView({ peak, terrain, routes = [], lines = [] }: { p
     c.addEventListener('pointermove', e => { if (!from) return; const dx = e.clientX - from.x, dy = e.clientY - from.y; from = { x: e.clientX, y: e.clientY }; map.jumpTo({ bearing: map.getBearing() - dx * 0.3, pitch: e.pointerType === 'mouse' ? Math.max(20, Math.min(78, map.getPitch() - dy * 0.15)) : map.getPitch() }); });
     for (const end of ['pointerup', 'pointercancel']) c.addEventListener(end, () => { from = null; });
     const el = document.createElement('div'); el.className = 'summit'; el.title = `${peak.name}, ${metres(peak.height)}`;
-    new maplibregl.Marker({ element: el, anchor: 'bottom' }).setLngLat([peak.lon, peak.lat]).addTo(map);
+    new maplibregl.Marker({ element: el, anchor: 'bottom' }).setLngLat(top ?? [peak.lon, peak.lat]).addTo(map);
     map.once('idle', () => setReady(true));
     return () => { mapRef.current = null; map.remove(); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
