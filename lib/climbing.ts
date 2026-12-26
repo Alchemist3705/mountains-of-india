@@ -1,6 +1,6 @@
 import climbingJson from '@/data/climbing.json';
 import climbersJson from '@/data/climbers.json';
-export type Route = { name: string; kind: string; bearing: number; km: number; first: string; note: string; standard: boolean };
+export type Route = { name: string; kind: string; bearing: number; km: number; first: string; note: string; standard: boolean; camps?: { name: string; height: number }[]; campSource?: { title: string; url: string } };
 export type Stop = [name: string, lat: number, lon: number];
 export type Event = { date: string; text: string; kind: 'climb' | 'explore' | 'event' | 'loss' };
 export type Climbing = {

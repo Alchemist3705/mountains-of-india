@@ -1,0 +1,768 @@
+{
+ "kangchenjunga": [
+  {
+   "file": "kangchenjunga-0.jpg",
+   "w": 1190,
+   "h": 878,
+   "by": "Siegmund Stiehler",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Kangchenjunga.JPG",
+   "caption": "Seen from Gangtok, Sikkim"
+  },
+  {
+   "file": "kangchenjunga-pangpema-1.jpg",
+   "w": 1300,
+   "h": 731,
+   "by": "Tomabarker",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_PangPema.JPG",
+   "caption": "The north side, seen from Pang Pema in Nepal"
+  }
+ ],
+ "nanda-devi": [
+  {
+   "file": "mt-nanda-devi-2.jpg",
+   "w": 1300,
+   "h": 863,
+   "by": "Sumod K Mohan",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mt._Nanda_Devi.jpg",
+   "caption": "At dusk"
+  },
+  {
+   "file": "nanda-devi-3.jpg",
+   "w": 1280,
+   "h": 853,
+   "by": "Michael Scalet",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nanda_Devi.jpg",
+   "caption": "From the west"
+  },
+  {
+   "file": "view-of-nanda-devi-peak-from-gorson-meadows-4.jpg",
+   "w": 1280,
+   "h": 960,
+   "by": "Nanda Devi Institute of Adventure Sports and Outdoor Education",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_Nanda_Devi_Peak_from_Gorson_Meadows.jpg",
+   "caption": "From the Gorson meadows above Auli"
+  }
+ ],
+ "nanda-devi-east": [
+  {
+   "file": "nanda-devi-from-kausani-5.jpg",
+   "w": 1152,
+   "h": 648,
+   "by": "Tribhuwan",
+   "licence": "Public domain",
+   "licenceUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Nanda_Devi_from_Kausani.JPG",
+   "caption": "Nanda Devi, left, and Nanda Devi East, right, from Kausani"
+  }
+ ],
+ "kamet": [
+  {
+   "file": "kamet-closeup-6.jpg",
+   "w": 1300,
+   "h": 975,
+   "by": "Rohit Gosain",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kamet_Closeup.jpg",
+   "caption": "Kamet above the forests of Garhwal"
+  },
+  {
+   "file": "kamet-with-four-others-2-7.jpg",
+   "w": 1300,
+   "h": 863,
+   "by": "Sumodm",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kamet_with_four_others_2.jpg",
+   "caption": "Kamet with Mandir Parbat, Deoban and Nilgiri Parbat"
+  },
+  {
+   "file": "kamet-mauvais-8.jpg",
+   "w": 1300,
+   "h": 882,
+   "by": "Groupe militaire de haute montagne",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kamet_mauvais.jpg",
+   "caption": "French climbers in bad weather on Kamet, 2012"
+  }
+ ],
+ "saltoro-kangri": [
+  {
+   "file": "sunset-on-saltoro-kangri-9.jpg",
+   "w": 1280,
+   "h": 960,
+   "by": "Danokhan",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunset_on_Saltoro_Kangri.jpg",
+   "caption": "Sunset, from the Bilafond Glacier"
+  }
+ ],
+ "saser-kangri-i": [
+  {
+   "file": "saserkangri1-3to4-10.jpg",
+   "w": 1187,
+   "h": 890,
+   "by": "Hartmut Bielefeldt",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:SaserKangri1_(3to4).jpg",
+   "caption": "Saser Kangri I from above Hunder, about 50 km away"
+  },
+  {
+   "file": "saserkangri2-11.jpg",
+   "w": 1300,
+   "h": 864,
+   "by": "Hartmut Bielefeldt",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:SaserKangri2.jpg",
+   "caption": "Its neighbour, Saser Kangri II"
+  }
+ ],
+ "jongsong-peak": [
+  {
+   "file": "panorama-kangchenjunga-range-from-sikkim-12.jpg",
+   "w": 1280,
+   "h": 237,
+   "by": "Carsten.nebel",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Panorama_Kangchenjunga_range_from_Sikkim.jpg",
+   "caption": "The mountains of north Sikkim, from the Thangu valley"
+  }
+ ],
+ "kabru-north": [
+  {
+   "file": "kanchenjungha-13.jpg",
+   "w": 1300,
+   "h": 672,
+   "by": "Abhishek.ghosh1984",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kanchenjungha.jpg",
+   "caption": "The Kangchenjunga group, including Kabru, from Sandakphu"
+  }
+ ],
+ "rimo-i": [
+  {
+   "file": "iss014-e-6863-view-of-india-14.jpg",
+   "w": 1300,
+   "h": 885,
+   "by": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+   "licence": "Public domain",
+   "licenceUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:ISS014-E-6863_-_View_of_India.jpg",
+   "caption": "The glaciers of the eastern Karakoram, photographed from the International Space Station"
+  }
+ ],
+ "chaukhamba-i": [
+  {
+   "file": "chaukhamba-from-tungnath-early-morning-vvnat-15.jpg",
+   "w": 1300,
+   "h": 865,
+   "by": "Vvnataraj",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chaukhamba_from_Tungnath_Early_Morning_vvnataraj.JPG",
+   "caption": "The four summits from Tungnath, early morning"
+  },
+  {
+   "file": "chaukhamba-at-boodha-madhyamaheshwar-16.jpg",
+   "w": 1300,
+   "h": 861,
+   "by": "Abhishek.ghosh1984",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chaukhamba_at_Boodha_Madhyamaheshwar.jpg",
+   "caption": "Reflected in the lake at Buda Madhyamaheshwar"
+  }
+ ],
+ "nun": [
+  {
+   "file": "view-of-nun-kun-massif-from-airplane-17.jpg",
+   "w": 1300,
+   "h": 748,
+   "by": "Dr.arun.nayak",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_Nun_Kun_massif_from_airplane.jpg",
+   "caption": "Nun and Kun from a flight between Leh and Srinagar"
+  },
+  {
+   "file": "nun-kun-peaks-zanskar-18.jpg",
+   "w": 900,
+   "h": 598,
+   "by": "Narender9",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nun-Kun_Peaks,Zanskar.jpg",
+   "caption": "From Panikhar village"
+  }
+ ],
+ "kun": [
+  {
+   "file": "view-of-nun-kun-massif-from-airplane-17.jpg",
+   "w": 1300,
+   "h": 748,
+   "by": "Dr.arun.nayak",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_Nun_Kun_massif_from_airplane.jpg",
+   "caption": "Nun and Kun from a flight between Leh and Srinagar"
+  }
+ ],
+ "pauhunri": [
+  {
+   "file": "gurudongmar-lake-sikkim-india-19.jpg",
+   "w": 1280,
+   "h": 853,
+   "by": "Yoghya",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gurudongmar_Lake_Sikkim,_India.jpg",
+   "caption": "Gurudongmar Lake, in the same corner of north Sikkim"
+  }
+ ],
+ "trisul-i": [
+  {
+   "file": "time-lapse-shot-of-trishul-peak-20.jpg",
+   "w": 1300,
+   "h": 748,
+   "by": "Harshit SR",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Time_lapse_shot_of_Trishul_peak.jpg",
+   "caption": "Last light on Trisul"
+  },
+  {
+   "file": "pre-sunset-trisul-kausani-21.jpg",
+   "w": 1280,
+   "h": 960,
+   "by": "Aru10491",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pre-Sunset_Trisul,_Kausani.jpg",
+   "caption": "From Kausani, just before sunset"
+  },
+  {
+   "file": "trisul-peak-from-bedni-bugyal-22.jpg",
+   "w": 1280,
+   "h": 853,
+   "by": "Yash Soorma",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Trisul_peak_from_bedni_bugyal.jpg",
+   "caption": "From the meadows of Bedni Bugyal"
+  }
+ ],
+ "satopanth": [
+  {
+   "file": "satopanth-6000-23.jpg",
+   "w": 1280,
+   "h": 960,
+   "by": "Vrcholeni",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Satopanth-6000.jpg",
+   "caption": "On the way to Camp 1"
+  },
+  {
+   "file": "mt-satopanth-wtk20150921-img-2832-24.jpg",
+   "w": 1280,
+   "h": 960,
+   "by": "Asish Das75",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mt_Satopanth_WTK20150921-IMG_2832.jpg",
+   "caption": "From the Kalindi Khal trek"
+  }
+ ],
+ "dunagiri": [
+  {
+   "file": "dunagiri-from-kuari-pass-25.jpg",
+   "w": 1300,
+   "h": 863,
+   "by": "Sumodm",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dunagiri_from_Kuari_Pass.jpg",
+   "caption": "From Kuari Pass"
+  }
+ ],
+ "kangto": [
+  {
+   "file": "kangto-26.jpg",
+   "w": 1039,
+   "h": 1000,
+   "by": "Blueczkfox64",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kangto.jpg",
+   "caption": "The south-eastern slopes"
+  }
+ ],
+ "kedarnath": [
+  {
+   "file": "kedar-dome-and-kedarnath-parvat-wtk20150918--27.jpg",
+   "w": 1280,
+   "h": 960,
+   "by": "DipankarSen68",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kedar_Dome_and_Kedarnath_Parvat_WTK20150918-IMG_0627.jpg",
+   "caption": "Kedar Dome and Kedarnath above the Kirti Glacier"
+  },
+  {
+   "file": "kedarnath1-28.jpg",
+   "w": 1280,
+   "h": 853,
+   "by": "Bikingdiaries",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kedarnath1.JPG",
+   "caption": "From the pilgrim side"
+  }
+ ],
+ "panchchuli-ii": [
+  {
+   "file": "panchchuli-mountain-00307-29.jpg",
+   "w": 1152,
+   "h": 648,
+   "by": "Tribhuwan",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Panchchuli_mountain_(00307).JPG",
+   "caption": "From Chaukori"
+  }
+ ],
+ "reo-purgyil": [
+  {
+   "file": "leopargial-30.jpg",
+   "w": 1300,
+   "h": 867,
+   "by": "Sumita Roy Dutta",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LeoPargial.jpg",
+   "caption": "From Nako village"
+  },
+  {
+   "file": "nako-lake-kinnaur-h-p-31.jpg",
+   "w": 1280,
+   "h": 960,
+   "by": "Vishesh luck",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nako_Lake,Kinnaur_(H.P).jpg",
+   "caption": "Nako lake, at the start of the approach"
+  }
+ ],
+ "saramati": [
+  {
+   "file": "a-view-of-naga-hills-kiphire-district-nagala-32.jpg",
+   "w": 1280,
+   "h": 720,
+   "by": "Joli Rumi",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Naga_Hills,_Kiphire_district,_Nagaland.jpg",
+   "caption": "The Naga Hills in Kiphire district, near Saramati"
+  }
+ ],
+ "sandakphu": [
+  {
+   "file": "sandakphu-33.jpg",
+   "w": 1024,
+   "h": 768,
+   "by": "solarshakti",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sandakphu.jpg",
+   "caption": "The view from the top"
+  }
+ ],
+ "mount-tempu": [
+  {
+   "file": "breathtaking-beauty-of-dzukou-valley-in-mani-34.jpg",
+   "w": 1280,
+   "h": 720,
+   "by": "Samudra Bikash Hazarika",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_(edit).jpg",
+   "caption": "The Dzukou valley, below the peak"
+  },
+  {
+   "file": "dzukou-valley1-35.jpg",
+   "w": 1280,
+   "h": 853,
+   "by": "নিৰঞ্জন বড়া",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dzukou_Valley1.jpg",
+   "caption": "The path through the valley"
+  }
+ ],
+ "phawngpui": [
+  {
+   "file": "2007-blue-mountain-np-36.jpg",
+   "w": 1280,
+   "h": 717,
+   "by": "Yathin S Krishnappa",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2007-blue-mountain-np.jpg",
+   "caption": "Dawn over the clouds"
+  },
+  {
+   "file": "phawngpui-national-park-37.jpg",
+   "w": 1300,
+   "h": 975,
+   "by": "Garima Singh",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Phawngpui_national_park.jpg",
+   "caption": "Grassland in Phawngpui National Park"
+  }
+ ],
+ "guru-shikhar": [
+  {
+   "file": "mount-abu-rajasthan-india-hill-view-38.jpg",
+   "w": 1280,
+   "h": 960,
+   "by": "SUNIDHI CHOUDHARY",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mount_Abu_Rajasthan_India_hill_view.jpg",
+   "caption": "The hills around Mount Abu"
+  }
+ ],
+ "dhupgarh": [
+  {
+   "file": "dhoopgargh-pachmarhi-view-2024-madhya-prades-39.jpg",
+   "w": 1179,
+   "h": 846,
+   "by": "Tanushika patel",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Dhoopgargh_pachmarhi_view_2024_madhya_pradesh_india.jpg",
+   "caption": "The view from Dhupgarh"
+  }
+ ],
+ "kalsubai": [
+  {
+   "file": "kalasubai-from-base-40.jpg",
+   "w": 1300,
+   "h": 975,
+   "by": "Mvkulkarni23",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kalasubai_from_base.jpg",
+   "caption": "From the village at its foot"
+  }
+ ],
+ "doddabetta": [
+  {
+   "file": "doddabetta-peak-41.jpg",
+   "w": 1280,
+   "h": 720,
+   "by": "Baswameenakshi",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Doddabetta-Peak.jpg",
+   "caption": "The view from the summit"
+  }
+ ],
+ "anamudi": [
+  {
+   "file": "anaimudipeak-dsc-4834-42.jpg",
+   "w": 1300,
+   "h": 868,
+   "by": "Mdmadhu",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:AnaimudiPeak_DSC_4834.jpg",
+   "caption": "From the Naikolli Mala ridge"
+  }
+ ],
+ "deomali": [
+  {
+   "file": "deomali-hill-top-koraput-india-43.jpg",
+   "w": 1280,
+   "h": 590,
+   "by": "BubunTalk",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Deomali_hill_top_Koraput_India.jpg",
+   "caption": "Grassland on the hilltop"
+  }
+ ],
+ "arma-konda": [
+  {
+   "file": "a-view-of-eastern-ghats-at-visakhapatnam-ap-44.jpg",
+   "w": 1280,
+   "h": 960,
+   "by": "Adityamadhav83",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_view_of_eastern_ghats_at_Visakhapatnam_AP.jpg",
+   "caption": "The Eastern Ghats near Visakhapatnam"
+  }
+ ],
+ "shivling": [
+  {
+   "file": "shivling-from-nandanvan-mountain-peaks-of-hi-45.jpg",
+   "w": 1300,
+   "h": 739,
+   "by": "Sharada Prasad CS",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Shivling_from_Nandanvan,_Mountain_peaks_of_Himalayas_Uttarakhand_India.jpg",
+   "caption": "From Nandanvan"
+  }
+ ],
+ "changabang": [
+  {
+   "file": "kalanka-and-changabang-peaks-from-bagini-gla-46.jpg",
+   "w": 1300,
+   "h": 676,
+   "by": "Mechsourav",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kalanka_and_Changabang_peaks_from_Bagini_glacier_DSCN0066.jpg",
+   "caption": "Kalanka, left, and Changabang, right, from the Bagini Glacier"
+  }
+ ],
+ "thalay-sagar": [
+  {
+   "file": "thalaysagar-47.jpg",
+   "w": 1300,
+   "h": 929,
+   "by": "Soumit ban",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Thalaysagar.JPG",
+   "caption": "From the way to Kedartal"
+  }
+ ],
+ "bhagirathi-i": [
+  {
+   "file": "bhagirathi-massif-48.jpg",
+   "w": 1300,
+   "h": 636,
+   "by": "DipankarSen68",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bhagirathi_Massif.jpg",
+   "caption": "Bhagirathi II, III and I, from left to right"
+  }
+ ],
+ "bhagirathi-iii": [
+  {
+   "file": "bhagirathi-ii-and-iii-l-r-wtk-img-0614-15091-49.jpg",
+   "w": 1300,
+   "h": 975,
+   "by": "DipankarSen68",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bhagirathi_II_and_III_(L-R)_WTK_IMG_0614_150917.jpg",
+   "caption": "Bhagirathi II, left, and III, right"
+  },
+  {
+   "file": "mount-bhagirathi-50.jpg",
+   "w": 1024,
+   "h": 680,
+   "by": "Atudu",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mount_Bhagirathi.jpg",
+   "caption": "The Bhagirathi peaks above autumn plants"
+  }
+ ],
+ "nanda-kot": [
+  {
+   "file": "nanda-kot-51.jpg",
+   "w": 1300,
+   "h": 851,
+   "by": "Capnraib",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Nanda_Kot.jpg",
+   "caption": "Photographed in 1992"
+  }
+ ],
+ "stok-kangri": [
+  {
+   "file": "stok-kangri-52.jpg",
+   "w": 1300,
+   "h": 867,
+   "by": "Aksveer",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Stok_Kangri_.jpg",
+   "caption": "First light, from the Shanti Stupa in Leh"
+  },
+  {
+   "file": "stokkangri-53.jpg",
+   "w": 1300,
+   "h": 975,
+   "by": "Maverick34",
+   "licence": "Public domain",
+   "licenceUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:StokKangri.jpg",
+   "caption": "On the way up, 2005"
+  }
+ ],
+ "deo-tibba": [
+  {
+   "file": "mountains-view-in-himachal-pradesh-54.jpg",
+   "w": 1280,
+   "h": 960,
+   "by": "YUVRAJ ANAND",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mountains_view_in_Himachal_Pradesh.jpg",
+   "caption": "Indrasan and Deo Tibba from Malana village"
+  },
+  {
+   "file": "shea-goru-hampta-pass-55.jpg",
+   "w": 1280,
+   "h": 853,
+   "by": "Consequoia",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Shea_Goru_(Hampta_Pass).jpg",
+   "caption": "Shea Goru camp on the Hampta Pass trek, with Indrasan ahead"
+  }
+ ],
+ "kolahoi": [
+  {
+   "file": "mt-kolahoi-5425m-highest-peak-of-kashmir-val-56.jpg",
+   "w": 1300,
+   "h": 975,
+   "by": "Irfanaru",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mt.KOLAHOI_(5425m)_highest_peak_of_Kashmir_Valley.jpg",
+   "caption": "The summit pyramid"
+  },
+  {
+   "file": "kolahoi-glacier-andmt-kolahoi-5425m-north-vi-57.jpg",
+   "w": 1280,
+   "h": 960,
+   "by": "Irfanaru",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kolahoi_Glacier_andMt.Kolahoi(5425m)_North_view_-the_highest_mountain_in_Kashmir_valley.JPG",
+   "caption": "The north side and its glacier"
+  }
+ ],
+ "siniolchu": [
+  {
+   "file": "siniolchu-charlesfanning-58.jpg",
+   "w": 1280,
+   "h": 930,
+   "by": "Charles Fanning",
+   "licence": "Public domain",
+   "licenceUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Siniolchu_CharlesFanning.jpg",
+   "caption": "Photographed by Charles Fanning in the early 20th century"
+  },
+  {
+   "file": "kalimpong-29-59.jpg",
+   "w": 1024,
+   "h": 768,
+   "by": "Anuj Kumar Pradhan",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kalimpong_29.jpg",
+   "caption": "Sunrise, from Kalimpong"
+  }
+ ],
+ "sadbhawna-shikhar": [
+  {
+   "file": "view-of-valley-between-malwa-and-mandu-plate-60.jpg",
+   "w": 1300,
+   "h": 975,
+   "by": "Varun Shiv Kapur",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_valley_between_Malwa_and_Mandu_plateaus.jpg",
+   "caption": "The Vindhya at Mandu, far to the west of the peak"
+  }
+ ],
+ "history": [
+  {
+   "file": "vittorio-sella-kanchinjinga-kangchenjunga-18-61.jpg",
+   "w": 1036,
+   "h": 778,
+   "by": "Vittorio Sella",
+   "licence": "Public domain",
+   "licenceUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Vittorio_Sella_Kanchinjinga_(Kangchenjunga)_1899.jpg",
+   "caption": "Kangchenjunga, 1899. Vittorio Sella took this on Douglas Freshfield’s journey around the mountain."
+  },
+  {
+   "file": "images-de-l-himalaya-encyclop-die-alpina-ill-62.jpg",
+   "w": 1280,
+   "h": 863,
+   "by": "Vittorio Sella",
+   "licence": "Public domain",
+   "licenceUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Images_de_l%27Himalaya,_encyclop%C3%A9die_Alpina_illustr%C3%A9e_38-39plancheXXXVIII-XXXIX.jpg",
+   "caption": "Kangchenjunga at sunset, from the Prek Chu valley in Sikkim, by Vittorio Sella"
+  },
+  {
+   "file": "images-de-l-himalaya-encyclop-die-alpina-ill-63.jpg",
+   "w": 1280,
+   "h": 862,
+   "by": "Vittorio Sella",
+   "licence": "Public domain",
+   "licenceUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Images_de_l%27Himalaya,_encyclop%C3%A9die_Alpina_illustr%C3%A9e_34-35plancheXXXIV-XXXV.jpg",
+   "caption": "The western outliers of Kangchenjunga, by Vittorio Sella"
+  },
+  {
+   "file": "siniolchu-charlesfanning-58.jpg",
+   "w": 1280,
+   "h": 930,
+   "by": "Charles Fanning",
+   "licence": "Public domain",
+   "licenceUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Siniolchu_CharlesFanning.jpg",
+   "caption": "Siniolchu in the early 20th century, by Charles Fanning"
+  },
+  {
+   "file": "kamet-mauvais-8.jpg",
+   "w": 1300,
+   "h": 882,
+   "by": "Groupe militaire de haute montagne",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kamet_mauvais.jpg",
+   "caption": "A French army mountain group on Kamet, 2012"
+  },
+  {
+   "file": "himalayan-mountaineering-institute-campus-in-64.jpg",
+   "w": 1280,
+   "h": 576,
+   "by": "Pinakpani",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Himalayan_Mountaineering_Institute_campus_in_Darjeeling_12.jpg",
+   "caption": "The Himalayan Mountaineering Institute in Darjeeling, opened in 1954"
+  }
+ ]
+}

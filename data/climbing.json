@@ -11,7 +11,33 @@
     "km": 3.2,
     "first": "1936",
     "note": "The line of the first ascent, also used by the Indian team of 1964. Usually called the easiest way up, though it is technical rock, snow and ice. Also known as the Coxcomb route.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp",
+      "height": 5060
+     },
+     {
+      "name": "Camp 1",
+      "height": 5790
+     },
+     {
+      "name": "Camp 2",
+      "height": 6220
+     },
+     {
+      "name": "Camp 4",
+      "height": 6645
+     },
+     {
+      "name": "Bivouac",
+      "height": 7160
+     }
+    ],
+    "campSource": {
+     "title": "Alpine Journal, 1936, and The Spectator, 1937",
+     "url": "https://www.alpinejournal.org.uk/Contents/Contents_1936_files/AJ48%20311-312%20Graham%20Brown%20Nanda%20Devi.pdf"
+    }
    },
    {
     "name": "North-west buttress",
@@ -139,7 +165,39 @@
     "km": 1.0,
     "first": "1931",
     "note": "The standard route. It climbs the East Kamet Glacier to Meade’s Col, about 7,100 m, between Kamet and Abi Gamin, then the edge of the north face. Teams usually place five camps. The last slope is steep and can be icy.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Camp 1",
+      "height": 4960
+     },
+     {
+      "name": "Camp 2",
+      "height": 5360
+     },
+     {
+      "name": "Camp 3",
+      "height": 6050
+     },
+     {
+      "name": "Camp 4",
+      "height": 6650
+     },
+     {
+      "name": "Camp 5, Meade’s Col",
+      "height": 7100
+     }
+    ],
+    "campSource": {
+     "title": "American Alpine Journal, 2004",
+     "url": "https://publications.americanalpineclub.org/articles/12200438100/Asia-India-Central-Garhwal-Kamet-7756-m-New-Route-via-the-Northwest-Ridge"
+    },
+    "via": [
+     [
+      80,
+      5.4
+     ]
+    ]
    },
    {
     "name": "South-east face",
@@ -384,10 +442,30 @@
     "name": "North-east flank and north ridge",
     "kind": "ridge",
     "bearing": 15,
-    "km": 3.0,
+    "km": 4.2,
     "first": "1907",
     "note": "The line of the first ascent, a snow and glacier climb from the Trisul Glacier. It starts inside the Nanda Devi Sanctuary, which is closed.",
-    "standard": false
+    "standard": false,
+    "camps": [
+     {
+      "name": "Base camp, Tridang",
+      "height": 4750
+     },
+     {
+      "name": "Camp 2",
+      "height": 5850
+     }
+    ],
+    "campSource": {
+     "title": "Himalayan Journal 36",
+     "url": "https://www.himalayanclub.org/hj/36/13/twenty-eight-days-of-trisul/"
+    },
+    "via": [
+     [
+      50,
+      5.6
+     ]
+    ]
    },
    {
     "name": "South ridge",
@@ -405,7 +483,25 @@
     "km": 2.6,
     "first": "Date to be checked",
     "note": "Rises above the Nandakini valley, the side reached by the approach on the open list.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp, Homkund",
+      "height": 4385
+     },
+     {
+      "name": "Camp 1",
+      "height": 5150
+     },
+     {
+      "name": "Camp 2",
+      "height": 5850
+     }
+    ],
+    "campSource": {
+     "title": "Himalayan Journal 73",
+     "url": "https://www.himalayanclub.org/hj/73/17/expeditions-explorations/"
+    }
    }
   ],
   "access": {
@@ -493,7 +589,35 @@
     "km": 3.0,
     "first": "1947",
     "note": "The usual route. Its best-known passage is a narrow snow edge, the knife ridge, at about 6,500 m.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp, Vasuki Tal",
+      "height": 4880
+     },
+     {
+      "name": "Camp 1",
+      "height": 5130
+     },
+     {
+      "name": "Camp 2",
+      "height": 5790
+     },
+     {
+      "name": "Summit camp",
+      "height": 6200
+     }
+    ],
+    "campSource": {
+     "title": "Bikat Adventures",
+     "url": "https://bikatadventures.com/Home/Itinerary/Mt-Satopanth-Peak-Expedition"
+    },
+    "via": [
+     [
+      25,
+      5.4
+     ]
+    ]
    }
   ],
   "access": {
@@ -571,7 +695,35 @@
     "km": 3.0,
     "first": "1953",
     "note": "The standard line, on glacier, snow and ice. Base camp is at about 4,600 m.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp",
+      "height": 4600
+     },
+     {
+      "name": "Camp 1",
+      "height": 5500
+     },
+     {
+      "name": "Camp 2",
+      "height": 6100
+     },
+     {
+      "name": "Camp 3",
+      "height": 6400
+     }
+    ],
+    "campSource": {
+     "title": "Bikat Adventures",
+     "url": "https://bikatadventures.com/Home/Blog/mt-nun-who-is-this-trek-meant-for"
+    },
+    "via": [
+     [
+      285,
+      4.9
+     ]
+    ]
    },
    {
     "name": "North-west face",
@@ -680,10 +832,38 @@
     "name": "North-east face",
     "kind": "face",
     "bearing": 45,
-    "km": 3.0,
+    "km": 3.8,
     "first": "1952",
     "note": "The line of the first ascent, from the Bhagirathi Kharak Glacier.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp",
+      "height": 4627
+     },
+     {
+      "name": "Camp 1",
+      "height": 4815
+     },
+     {
+      "name": "Camp 2",
+      "height": 5395
+     },
+     {
+      "name": "Camp 3",
+      "height": 6350
+     }
+    ],
+    "campSource": {
+     "title": "American Alpine Journal, 1953",
+     "url": "https://publications.americanalpineclub.org/articles/12195358102"
+    },
+    "via": [
+     [
+      45,
+      5.6
+     ]
+    ]
    }
   ],
   "access": {
@@ -757,10 +937,20 @@
     "name": "South-west ridge",
     "kind": "ridge",
     "bearing": 225,
-    "km": 3.0,
+    "km": 3.6,
     "first": "1939",
     "note": "The line of the first ascent and the usual route, on rock, snow and ice.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Camp on the saddle",
+      "height": 5900
+     }
+    ],
+    "campSource": {
+     "title": "Himalayan Journal 12",
+     "url": "https://www.himalayanclub.org/hj/12/4/dunagiri-gauri-parbat-rataban-and-chaukhamba-1939/"
+    }
    },
    {
     "name": "South-east buttress",
@@ -843,10 +1033,28 @@
     "name": "North-west flank, by Kedarnath Dome",
     "kind": "ridge",
     "bearing": 325,
-    "km": 3.4,
+    "km": 4.8,
     "first": "1947",
     "note": "A fairly gentle snow route over Kedarnath Dome, also popular with ski climbers in spring.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp, Kirti Glacier",
+      "height": 4740
+     },
+     {
+      "name": "Camp 1",
+      "height": 5700
+     },
+     {
+      "name": "Camp 2",
+      "height": 6300
+     }
+    ],
+    "campSource": {
+     "title": "Adventure Peaks",
+     "url": "https://www.adventurepeaks.com/shop/kedarnath-peak"
+    }
    }
   ],
   "access": {
@@ -921,10 +1129,32 @@
     "name": "South-west ridge",
     "kind": "ridge",
     "bearing": 225,
-    "km": 2.8,
+    "km": 3.4,
     "first": "1973",
     "note": "The line of the first ascent, from the Balati Plateau.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp",
+      "height": 3200
+     },
+     {
+      "name": "Camp 1, Balati Plateau",
+      "height": 5750
+     },
+     {
+      "name": "Camp 2",
+      "height": 6120
+     },
+     {
+      "name": "Camp 3",
+      "height": 6400
+     }
+    ],
+    "campSource": {
+     "title": "Himalayan Journal 49",
+     "url": "https://www.himalayanclub.org/hj/49/9/fires-on-the-mountain/"
+    }
    }
   ],
   "access": {
@@ -999,10 +1229,42 @@
     "name": "South-east side",
     "kind": "ridge",
     "bearing": 135,
-    "km": 3.0,
+    "km": 3.8,
     "first": "1973",
     "note": "The first ascent came from the North Shukpa Kunchang Glacier after a long approach up the Shyok valley.",
-    "standard": false
+    "standard": false,
+    "camps": [
+     {
+      "name": "Camp 1",
+      "height": 5030
+     },
+     {
+      "name": "Camp 2",
+      "height": 5425
+     },
+     {
+      "name": "Camp 3",
+      "height": 6370
+     },
+     {
+      "name": "Camp 4",
+      "height": 6645
+     },
+     {
+      "name": "Camp 5",
+      "height": 7255
+     }
+    ],
+    "campSource": {
+     "title": "American Alpine Journal, 1980",
+     "url": "https://publications.americanalpineclub.org/articles/12198063802"
+    },
+    "via": [
+     [
+      125,
+      5.7
+     ]
+    ]
    },
    {
     "name": "West side",
@@ -1085,10 +1347,34 @@
     "name": "East ridge, by Mamostong Col",
     "kind": "ridge",
     "bearing": 80,
-    "km": 2.8,
+    "km": 4.2,
     "first": "1984",
     "note": "The line used by most teams. It climbs the Mamostong Glacier to a col, then the east or north-east ridge. Sources use both names.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp",
+      "height": 4600
+     },
+     {
+      "name": "Mamostong Col",
+      "height": 5885
+     },
+     {
+      "name": "Summit camp",
+      "height": 6500
+     }
+    ],
+    "campSource": {
+     "title": "Himalayan Journals 41 and 67",
+     "url": "https://www.himalayanclub.org/hj/67/15/mamostong-kangri/"
+    },
+    "via": [
+     [
+      95,
+      5.6
+     ]
+    ]
    }
   ],
   "access": {
@@ -1316,10 +1602,24 @@
     "name": "South ridge",
     "kind": "ridge",
     "bearing": 170,
-    "km": 2.4,
+    "km": 3.0,
     "first": "1939",
     "note": "The line of the first ascent, from Longstaff Col at 5,910 m. Long, exposed and mostly on snow and ice.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Longstaff Col",
+      "height": 5910
+     },
+     {
+      "name": "Camp on the ridge",
+      "height": 6100
+     }
+    ],
+    "campSource": {
+     "title": "Himalayan Journal 51",
+     "url": "https://www.himalayanclub.org/hj/51/7/a-mighty-longing/"
+    }
    }
   ],
   "access": {
@@ -1403,10 +1703,38 @@
     "name": "North-east ridge",
     "kind": "ridge",
     "bearing": 45,
-    "km": 2.6,
+    "km": 3.4,
     "first": "1913",
     "note": "The line of the first ascent by Mario Piacenza’s Italian team.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp",
+      "height": 4300
+     },
+     {
+      "name": "Camp 1",
+      "height": 5180
+     },
+     {
+      "name": "Camp 3, on the plateau",
+      "height": 6400
+     },
+     {
+      "name": "Col",
+      "height": 6500
+     }
+    ],
+    "campSource": {
+     "title": "SummitPost",
+     "url": "https://summitpost.org/kun/959366"
+    },
+    "via": [
+     [
+      70,
+      5.4
+     ]
+    ]
    }
   ],
   "access": {
@@ -1488,7 +1816,25 @@
     "km": 1.7,
     "first": "1974",
     "note": "The line of the first ascent and the usual route. It has the gentlest angle on the mountain but still needs serious mixed climbing.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp, Tapovan",
+      "height": 4460
+     },
+     {
+      "name": "Camp 1",
+      "height": 5700
+     },
+     {
+      "name": "Ice cliffs",
+      "height": 6100
+     }
+    ],
+    "campSource": {
+     "title": "Expedition report, Mount Everest Foundation, 1995",
+     "url": "https://mef.org.uk/uploads/uploads/MEF-95-43.pdf"
+    }
    },
    {
     "name": "North pillar",
@@ -2030,10 +2376,26 @@
     "name": "Usual route from Stok",
     "kind": "ridge",
     "bearing": 60,
-    "km": 2.4,
+    "km": 3.2,
     "first": "1951",
     "note": "No technical climbing from July to September, but a long summit day of 8 to 14 hours at high altitude. It becomes technical in winter.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp",
+      "height": 4969
+     }
+    ],
+    "campSource": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Stok_Kangri"
+    },
+    "via": [
+     [
+      60,
+      4.4
+     ]
+    ]
    }
   ],
   "access": {
@@ -2103,10 +2465,34 @@
     "name": "From the Duhangan Col",
     "kind": "ridge",
     "bearing": 50,
-    "km": 1.4,
+    "km": 1.2,
     "first": "1952",
     "note": "The line of the first ascent, from the col between Deo Tibba and Indrasan. Records call it the north-west ridge. Expect crevasses, steep ice and falling rock.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp, Tenta",
+      "height": 4150
+     },
+     {
+      "name": "Camp 1, Duhangan Col",
+      "height": 5100
+     },
+     {
+      "name": "Camp 2",
+      "height": 5300
+     }
+    ],
+    "campSource": {
+     "title": "Tour My India and Himalayan Dream Treks",
+     "url": "https://tourmyindia.com/packages-tour-india/adventure-tour-packages/deo-tibba-peak-climbing.html"
+    },
+    "via": [
+     [
+      85,
+      2.8
+     ]
+    ]
    }
   ],
   "access": {

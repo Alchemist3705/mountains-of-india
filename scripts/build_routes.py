@@ -54,10 +54,10 @@ def path(cost, h, a, b, px):
 
 def draw(peak, routes, folder):
     px = 40075016.7 * math.cos(math.radians(peak['lat'])) / 2 ** Z / 256
-    r = int(4500 / px); h, x0, y0 = window(folder, peak['lon'], peak['lat'], r); yy, xx = np.mgrid[-r:r + 1, -r:r + 1]
+    r = int(6000 / px); h, x0, y0 = window(folder, peak['lon'], peak['lat'], r); yy, xx = np.mgrid[-r:r + 1, -r:r + 1]
     near = np.where(np.hypot(xx, yy) * px < 900, h, -9e9); top = tuple(int(i) for i in np.unravel_index(near.argmax(), h.shape))
     crest = h - mean(h, max(3, round(260 / px))); dy, dx = yy + r - top[0], xx + r - top[1]
-    away, angle = np.hypot(dx, dy) * px, np.degrees(np.arctan2(dx, -dy)); lines = []
+    away, angle = np.hypot(dx, dy) * px, np.degrees(np.arctan2(dx, -dy)); lines = []; placed = []
     for q in routes:
         off = np.abs((angle - q['bearing'] + 180) % 360 - 180); ring = np.abs(away - q['km'] * 1000) < px
         ridge = q['kind'] == 'ridge'
@@ -65,18 +65,27 @@ def draw(peak, routes, folder):
         start = tuple(int(i) for i in np.unravel_index(pick.argmax(), h.shape))
         side = np.clip((off - 30) / 30, 0, 3) * (away > 400)  # stay on the named side of the mountain
         cost = 1 + 4 * side + (5 / (1 + np.exp(np.clip(crest / 25, -30, 30))) if ridge else 0)
-        p = [(x + x0 + .5, y + y0 + .5) for y, x in path(cost, h, start, top, px)]
+        route = path(cost, h, start, top, px)
+        for b, km in q.get('via', []):  # a lower start, off the ridge, that joins the line at its foot
+            foot = np.where((np.abs((angle - b + 180) % 360 - 180) < 12) & (np.abs(away - km * 1000) < px), -h, -9e9)
+            low = tuple(int(i) for i in np.unravel_index(foot.argmax(), h.shape)); route = path(1 + np.clip(np.abs(np.hypot(*np.gradient(h)) / px) - .5, 0, 3) * 2, h, low, start, px)[:-1] + route
+        # Each camp sits where the line first reaches its published height. Camps far below the line are left to the text.
+        heights = np.maximum.accumulate([h[c] for c in route]); marks = []
+        for c in q.get('camps', []):
+            if heights[0] - 220 <= c['height'] < h[top] - 60: y, x = route[int(np.argmax(heights >= c['height']))]; marks.append({**c, 'at': lonlat(x + x0 + .5, y + y0 + .5)})
+        placed.append(marks)
+        p = [(x + x0 + .5, y + y0 + .5) for y, x in route]
         p = p[:1] + p[4:-4:4] + p[-1:]
         for _ in range(2):  # round the corners
             p = p[:1] + [(a[0] * t + b[0] * (1 - t), a[1] * t + b[1] * (1 - t)) for a, b in zip(p, p[1:]) for t in (.75, .25)] + p[-1:]
         lines.append([lonlat(*c) for c in p])
-        print(f"{peak['slug']}: {q['name']}: {h[start]:.0f} m to {h[top]:.0f} m")
+        print(f"{peak['slug']}: {q['name']}: {heights[0]:.0f} m to {h[top]:.0f} m; camps {[m['name'] for m in marks]} of {len(q.get('camps', []))}")
     ok = peak['height'] - h[top] < 230  # sharp summits read low; a bigger gap may mean a different summit, so draw nothing
     if not ok: print(f"{peak['slug']}: no lines drawn, model top {h[top]:.0f} m against {peak['height']} m")
     if not ok:  # help find the right position
         t = np.unravel_index(np.where(np.hypot(xx, yy) * px < 3500, h, -9e9).argmax(), h.shape); print(f"  highest ground within 3.5 km: {h[t]:.0f} m at {lonlat(t[1] + x0, t[0] + y0)}")
     print(f"{peak['slug']}: listed {peak['height']} m, model {h[top]:.0f} m, {math.hypot(top[0] - r, top[1] - r) * px:.0f} m from the listed position")
-    return {'height': round(float(h[top])) if ok else None, 'top': lonlat(top[1] + x0 + .5, top[0] + y0 + .5) if ok else None, 'lines': lines if ok else []}
+    return {'height': round(float(h[top])) if ok else None, 'top': lonlat(top[1] + x0 + .5, top[0] + y0 + .5) if ok else None, 'lines': lines if ok else [], 'camps': placed if ok else []}
 
 if __name__ == '__main__':
     peaks = {p['slug']: p for p in json.loads((ROOT / 'data/peaks.json').read_text())}

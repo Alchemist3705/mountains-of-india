@@ -52,3 +52,7 @@ The converter compares each model with the listed height and position, and print
 ## Raised ranges and the India map
 
 `public/ranges` holds a small 3D block for each range, `data/range-shapes.json` its outline and `data/range-blocks.json` its measured facts. The scripts used to make them, and both India maps, are kept in `scripts/ranges` for reference. They use the Survey of India boundary files from github.com/datameet/maps, Copernicus GLO-90 heights and Natural Earth range outlines.
+
+## Hills, villages and smaller ranges
+
+`data/subranges.json` holds the smaller ranges and hill groups. `public/local` holds every named hill, pass, town and village in small files that the map loads when a visitor zooms in. The names come from OpenStreetMap contributors (Open Database Licence) and GeoNames (CC BY 4.0), and the files in `public/local` are shared under the same terms. The scripts that made them are in `scripts/places`.
