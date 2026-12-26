@@ -12,9 +12,6 @@ with sync_playwright() as p:
         print('AT',n,c.url);c.close()
     def tap(c):
         s=c.locator('.stage').bounding_box();c.mouse.click(s['x']+s['width']*.5,s['y']+s['height']*.62);c.wait_for_timeout(12000)
-    for u in('gangotri','saltoro','dhauladhar','nilgiri'): go(u,f'subrange/{u}/',wait=16000)
-    def zoom(c):
-        q=c.locator('.stage').bounding_box();c.mouse.move(q['x']+q['width']*.5,q['y']+q['height']*.5)
-        for _ in range(4): c.mouse.wheel(0,-300);c.wait_for_timeout(500)
-        c.wait_for_timeout(12000)
-    go('close','subrange/gangotri/',wait=12000,act=zoom);go('phone','subrange/nanda-devi-group/',390,800,wait=16000,has_touch=True,is_mobile=True);go('big','range/western-himalaya/',wait=12000)
+    m=dict(has_touch=True,is_mobile=True)
+    for u in('kamet','mamostong-kangri','kangchenjunga','shivling'): go('m-'+u,f'peak/{u}/',390,800,**m)
+    for u in('kamet','kangchenjunga'): go('d-'+u,f'peak/{u}/')
