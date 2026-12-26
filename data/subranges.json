@@ -20,8 +20,9 @@
   ],
   "text": "The north-western Karakoram, walled by glaciers more than 50 km long.",
   "facts": [
-   "Hunza valley cuts through it.",
-   "The Hispar and Biafo glaciers meet at a high pass."
+   "The Biafo Glacier is 63 km long and the Batura Glacier about 57 km.",
+   "The Hunza valley lies below it.",
+   "This area is under Pakistani control and claimed by India."
   ],
   "area": 32300,
   "mean": 4250,
@@ -38,7 +39,14 @@
   "count": 0,
   "top": [],
   "passes": [],
-  "districts": []
+  "districts": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Karakoram",
+    "url": "https://en.wikipedia.org/wiki/Karakoram"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "baltoro",
@@ -420,7 +428,14 @@
   ],
   "districts": [
    "Leh"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "ExplorersWeb: Apsarasas Kangri I",
+    "url": "https://explorersweb.com/five-highest-unclimbed-mountains-apsarasas-kangri-i/"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "rimo-muztagh",
@@ -444,7 +459,7 @@
   "text": "A remote group of peaks and glaciers in the far north of Ladakh.",
   "facts": [
    "Mamostong Kangri, 7,516 m, is its highest peak.",
-   "The Rimo Glacier feeds two rivers that flow to different basins."
+   "The Rimo Glacier drains into the upper Shyok River."
   ],
   "area": 3000,
   "mean": 5440,
@@ -576,7 +591,14 @@
   ],
   "districts": [
    "Leh"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Rimo Muztagh",
+    "url": "https://en.wikipedia.org/wiki/Rimo_Muztagh"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "saser-muztagh",
@@ -757,7 +779,14 @@
   ],
   "districts": [
    "Leh"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Karakoram",
+    "url": "https://en.wikipedia.org/wiki/Karakoram"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "aksai-chin",
@@ -1117,11 +1146,6 @@
     "o6934835100",
     "Photi La",
     5478
-   ],
-   [
-    "o7713080787",
-    "Pass",
-    4102
    ]
   ],
   "districts": [
@@ -1148,9 +1172,10 @@
     33.5
    ]
   ],
-  "text": "A smaller range beside Pangong Tso, east of the Ladakh Range.",
+  "text": "A smaller range on the west side of Pangong Tso.",
   "facts": [
-   "Pangong Tso, below it, is about 134 km long."
+   "Pangong Tso, beside it, is about 134 km long.",
+   "Some writers count this range as part of the Karakoram."
   ],
   "area": 1400,
   "mean": 4780,
@@ -1297,7 +1322,14 @@
   ],
   "districts": [
    "Leh"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pangong Tso",
+    "url": "https://en.wikipedia.org/wiki/Pangong_Tso"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "zanskar-range",
@@ -1488,7 +1520,14 @@
    "Leh",
    "Kargil",
    "Lahaul and Spiti"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Zanskar Range",
+    "url": "https://en.wikipedia.org/wiki/Zanskar_Range"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "great-himalaya-kashmir",
@@ -1719,8 +1758,8 @@
   ],
   "text": "The long range that closes the Kashmir valley on the south and runs on to Kullu.",
   "facts": [
-   "The Banihal and Atal tunnels pass under it.",
-   "Gulmarg is on its northern slope."
+   "Road tunnels at Banihal and Rohtang and a railway tunnel pass under it.",
+   "Gulmarg lies in this range."
   ],
   "area": 30100,
   "mean": 2430,
@@ -1884,7 +1923,14 @@
    "Anantnag",
    "Rajouri",
    "Ramban"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pir Panjal Range",
+    "url": "https://en.wikipedia.org/wiki/Pir_Panjal_Range"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "kishtwar",
@@ -2092,8 +2138,8 @@
   ],
   "text": "A wall of rock and snow that rises straight above the Kangra valley.",
   "facts": [
-   "Dharamshala lies at its foot.",
-   "Few places in the Himalaya rise so high so suddenly."
+   "Dharamshala lies on its southern side.",
+   "From the Kangra valley its peaks look almost vertical."
   ],
   "area": 8900,
   "mean": 1800,
@@ -2254,7 +2300,14 @@
    "Mandi",
    "Kullu",
    "Kathua"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Dhauladhar",
+    "url": "https://en.wikipedia.org/wiki/Dhauladhar"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "bara-bhangal",
@@ -2388,7 +2441,18 @@
    "Kangra",
    "Kullu",
    "Chamba"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ravi River",
+    "url": "https://en.wikipedia.org/wiki/Ravi_River"
+   },
+   {
+    "title": "Wikipedia: Dhauladhar",
+    "url": "https://en.wikipedia.org/wiki/Dhauladhar"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "lahaul-spiti",
@@ -2415,8 +2479,8 @@
   ],
   "text": "Cold, dry mountains behind the main monsoon wall.",
   "facts": [
-   "Bara Shigri is one of the largest glaciers in Himachal Pradesh.",
-   "Villages here lie above 4,000 m."
+   "Bara Shigri, about 28 km long, is the largest glacier in Himachal Pradesh.",
+   "Some villages here lie above 4,000 m."
   ],
   "area": 11300,
   "mean": 4910,
@@ -2575,7 +2639,14 @@
    "Lahaul and Spiti",
    "Kinnaur",
    "Leh"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bara Shigri Glacier",
+    "url": "https://en.wikipedia.org/wiki/Bara_Shigri_Glacier"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "parvati-kullu",
@@ -2808,14 +2879,6 @@
     31.8855
    ],
    [
-    "o5239432090",
-    "Leo Pargial",
-    6791,
-    0,
-    78.7428,
-    31.9022
-   ],
-   [
     "o4772280821",
     "Ninjeri",
     6646,
@@ -2991,14 +3054,6 @@
     30.8706
    ],
    [
-    "g1273911",
-    "Chur",
-    3634,
-    0,
-    77.4815,
-    30.871
-   ],
-   [
     "o9908022974",
     "Uchchen Tibba",
     3536,
@@ -3130,7 +3185,14 @@
    "Bilaspur",
    "Kullu",
    "Uttarkashi"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Churdhar Sanctuary",
+    "url": "https://en.wikipedia.org/wiki/Churdhar_Sanctuary"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "bandarpunch",
@@ -3153,7 +3215,8 @@
   ],
   "text": "The group of peaks where the Yamuna begins.",
   "facts": [
-   "Bandarpunch means “monkey’s tail”, from the story of Hanuman."
+   "Bandarpunch means “monkey’s tail”, from the story of Hanuman.",
+   "Kalanag, 6,387 m, is the highest peak of the group."
   ],
   "area": 4600,
   "mean": 3190,
@@ -3313,7 +3376,14 @@
    "Shimla",
    "Kinnaur",
    "Dehradun"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bandarpunch",
+    "url": "https://en.wikipedia.org/wiki/Bandarpunch"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "gangotri",
@@ -3711,8 +3781,8 @@
   ],
   "text": "The ring of peaks around Nanda Devi.",
   "facts": [
-   "Both the national park and the Valley of Flowers are World Heritage Sites.",
-   "The Rishi Ganga drains the inner basin."
+   "Nanda Devi National Park became a World Heritage Site in 1988. The Valley of Flowers was added in 2005.",
+   "The way in is the Rishi Ganga gorge, one of the deepest in the world."
   ],
   "area": 5800,
   "mean": 3300,
@@ -3871,7 +3941,14 @@
    "Chamoli",
    "Bageshwar",
    "Pithoragarh"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "UNESCO: Nanda Devi and Valley of Flowers National Parks",
+    "url": "https://whc.unesco.org/en/list/335/"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "panchachuli-range",
@@ -4017,11 +4094,6 @@
     "g1263742",
     "Mangsha Dhura Pass",
     5642
-   ],
-   [
-    "o8527066736",
-    "Pass",
-    2736
    ],
    [
     "o14257885732",
@@ -4454,9 +4526,9 @@
     29.1
    ]
   ],
-  "text": "The outermost and youngest foothills of the Himalaya.",
+  "text": "The outermost foothills of the Himalaya.",
   "facts": [
-   "Fossils of ancient elephants and apes have been found here.",
+   "Fossils of apes, giant tortoises and sabre-toothed cats have been found in these hills.",
    "Rajaji and Corbett protect their forests."
   ],
   "area": 32400,
@@ -4621,7 +4693,14 @@
    "Reasi",
    "Champawat",
    "Almora"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sivalik Hills",
+    "url": "https://en.wikipedia.org/wiki/Sivalik_Hills"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "singalila",
@@ -4802,7 +4881,18 @@
   "districts": [
    "West Sikkim",
    "Darjeeling"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Singalila Ridge",
+    "url": "https://en.wikipedia.org/wiki/Singalila_Ridge"
+   },
+   {
+    "title": "Wikipedia: Sandakphu",
+    "url": "https://en.wikipedia.org/wiki/Sandakphu"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "kangchenjunga-group",
@@ -4849,14 +4939,6 @@
     "kangchenjunga",
     88.1475,
     27.703
-   ],
-   [
-    "g12249834",
-    "Kanchanjangha",
-    8564,
-    0,
-    88.1474,
-    27.7027
    ],
    [
     "o11867698454",
@@ -5008,8 +5090,8 @@
   ],
   "text": "The eastern wall of Sikkim, on the border with Tibet.",
   "facts": [
-   "Pauhunri is its highest peak.",
-   "Nathu La and Jelep La cross it."
+   "Pauhunri, 7,128 m, stands on the border. When it was climbed in 1911, it was the highest summit anyone had reached.",
+   "Nathu La and Jelep La are the passes here."
   ],
   "area": 3100,
   "mean": 3910,
@@ -5032,14 +5114,6 @@
     "pauhunri",
     88.8425,
     27.953
-   ],
-   [
-    "g1260027",
-    "P'ao-han-li Shan",
-    7066,
-    0,
-    88.8424,
-    27.9526
    ],
    [
     "o9574732578",
@@ -5167,7 +5241,14 @@
   "districts": [
    "North Sikkim",
    "East Sikkim"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pauhunri",
+    "url": "https://en.wikipedia.org/wiki/Pauhunri"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "darjeeling-hills",
@@ -5489,11 +5570,18 @@
    "Kurung Kumey",
    "East Kameng",
    "Upper Subansiri"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kangto",
+    "url": "https://en.wikipedia.org/wiki/Kangto"
+   }
+  ],
+  "checked": "part"
  },
  {
-  "slug": "dafla-miri",
-  "name": "Dafla and Miri hills",
+  "slug": "subansiri-hills",
+  "name": "Subansiri hills",
   "parent": "eastern-himalaya",
   "states": "Arunachal Pradesh",
   "crest": [
@@ -5513,6 +5601,7 @@
   "text": "Steep, forested hills of central Arunachal Pradesh.",
   "facts": [
    "Home of the Nyishi, Apatani and Tagin people.",
+   "Older maps call part of this area the Dafla Hills. The name Nyishi replaced that word in Indian law in 2008.",
    "The Subansiri river cuts through them."
   ],
   "area": 21900,
@@ -5662,11 +5751,18 @@
    "Lower Siang",
    "Pakke Kessang",
    "Kamle"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nyishi people",
+    "url": "https://en.wikipedia.org/wiki/Nyishi_people"
+   }
+  ],
+  "checked": "part"
  },
  {
-  "slug": "abor-hills",
-  "name": "Abor hills",
+  "slug": "siang-hills",
+  "name": "Siang hills",
   "parent": "eastern-himalaya",
   "states": "Arunachal Pradesh",
   "crest": [
@@ -5683,10 +5779,10 @@
     28.5
    ]
   ],
-  "text": "Rainforest-covered hills on both sides of the Siang river.",
+  "text": "The hill ranges around the Siang river valley.",
   "facts": [
-   "The Siang becomes the Brahmaputra in the plains.",
-   "Home of the Adi people."
+   "Home of the Adi people.",
+   "Older maps say Abor Hills. The Adi came to see that name as an insult and chose their own."
   ],
   "area": 17900,
   "mean": 1970,
@@ -5741,14 +5837,6 @@
     0,
     94.759,
     28.5456
-   ],
-   [
-    "g1279400",
-    "Abor Hills",
-    2110,
-    0,
-    94.5406,
-    28.4596
    ],
    [
     "o6267470685",
@@ -5831,7 +5919,14 @@
    "Lepa Rada",
    "Lower Siang",
    "Siang"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Adi people",
+    "url": "https://en.wikipedia.org/wiki/Adi_people"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "mishmi-hills",
@@ -5852,10 +5947,10 @@
     28.1
    ]
   ],
-  "text": "The hills where the Himalaya bend south at their eastern end.",
+  "text": "The hills where the Himalaya turn sharply and meet the Indo-Burma ranges.",
   "facts": [
-   "Known for rare birds and red goral.",
-   "The Dibang and Lohit rivers drain them."
+   "They curve around both sides of the Dibang valley.",
+   "About 680 kinds of bird live here, with red pandas, takin and hoolock gibbons."
   ],
   "area": 19300,
   "mean": 2740,
@@ -6014,7 +6109,14 @@
    "Anjaw",
    "Upper Dibang Valley",
    "Lower Dibang Valley"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mishmi Hills",
+    "url": "https://en.wikipedia.org/wiki/Mishmi_Hills"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "patkai-bum",
