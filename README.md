@@ -62,3 +62,5 @@ The converter compares each model with the listed height and position, and print
 `data/contact.json` holds the public address for trekking companies. The page `/list-your-company/` opens, and joins the footer, once an email or WhatsApp number is there. Approved companies go in `data/listings.json` (the fields are in `lib/listings.ts`).
 
 The workflow also puts the site on Cloudflare Pages once the repository has the secrets `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` (permission: Cloudflare Pages, Edit).
+
+The site lives at https://mountains-of-india.pages.dev. The first address on GitHub Pages forwards there (`app/layout.tsx`).
