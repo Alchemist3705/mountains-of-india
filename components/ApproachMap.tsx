@@ -17,7 +17,7 @@ export default function ApproachMap({ peak, stops }: { peak: Peak; stops: Stop[]
       bounds: all.reduce((b, c) => b.extend(c), new maplibregl.LngLatBounds(top, top)), fitBoundsOptions: { padding: { top: 46, bottom: 46, left: 50, right: 120 } },
       style: { version: 8, sources: {
         relief: { type: 'image', url: `${BASE}/map/india.jpg`, coordinates: [[66, 38], [99, 38], [99, 5], [66, 5]] },
-        way: { type: 'geojson', attribution: 'Relief: Natural Earth', data: { type: 'FeatureCollection', features: [line(at, false), line([at[at.length - 1], top], true)] } } },
+        way: { type: 'geojson', attribution: 'Boundary: Survey of India. Relief: Copernicus', data: { type: 'FeatureCollection', features: [line(at, false), line([at[at.length - 1], top], true)] } } },
       layers: [{ id: 'relief', type: 'raster', source: 'relief' },
         { id: 'edge', type: 'line', source: 'way', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#fff', 'line-width': 8 } },
         { id: 'road', type: 'line', source: 'way', filter: ['!', ['get', 'foot']], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#1f3350', 'line-width': 4 } },
