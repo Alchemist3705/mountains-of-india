@@ -85,14 +85,63 @@ ck('shevaroy',['Shevaroy Hills'],1,facts=['Yercaud is the main town.','Solaikara
 ck('kalrayan',['Kalrayan Hills'],0,text='Wide hills on the border of Salem and Kallakurichi districts.',facts=['The Kalrayan Hills cover about 1,095 sq km.','Most people here belong to the Malayali tribal community.'])
 ck('kolli-pachaimalai',['Kolli Hills'],0,facts=['The Kolli Hills rise to about 1,300 m in Namakkal district.','Agaya Gangai falls drops near the Arappaleeswarar temple.'])
 ck('melagiri',['Hogenakkal Falls'],0,facts=['Hogenakkal falls, on the Kaveri, lie on the border of Tamil Nadu and Karnataka.'])
-TWICE={'Mulainagiri','Agastya Malai','Jhanda Malai','Kanchanjangha','Leo Pargial',"P'ao-han-li Shan",'Chur'} # second names for a peak already listed
+# The Northeast
+ck('patkai-bum',['Patkai'],1,text='The northern ridge between Arunachal Pradesh, Nagaland and Myanmar.',facts=['Pangsau Pass is the main way across. The Ledo Road was built through it in the Second World War.'])
+ck('naga-hills',['Nagaland'],0,facts=['Saramati is the highest peak. Sources give its height as 3,826 m or 3,841 m.','Naga Hills was the name of this district before Nagaland became a state.'])
+ck('manipur-hills',[{'title':'Incredible India: Manipur','url':'https://www.incredibleindia.gov.in/en/manipur'},{'title':'Manipur Tourism: Ukhrul','url':'https://manipurtourism.gov.in/?p=728'}],1,facts=['Loktak, the largest freshwater lake of the Northeast, has floating islands called phumdis.','The rare Shirui lily, the state flower, grows on the Shirui hills.'])
+ck('mizo-hills',['Phawngpui','Lushai Hills'],0,facts=['Phawngpui, 2,157 m, also called the Blue Mountain, is the highest peak in Mizoram.','Older books call these the Lushai Hills.'])
+ck('barail',['Barail Range'],1,text='The hills between the Brahmaputra and Barak valleys, running east to Nagaland.',facts=['Japfu, 3,048 m, near Kohima, is the highest peak of the range.'])
+ck('tripura-hills',['Betlingchhip'],0,facts=['Betlingchhip, 930 m, in the Jampui Hills, is the highest point of Tripura.'])
+ck('khasi-hills',['Meghalaya'],1,facts=['Shillong Peak is the highest point of Meghalaya.','Cherrapunji holds the world record for rain in one month, and nearby Mawsynram for rain in one year.','Rivers have cut deep gorges and waterfalls on the southern side.'])
+ck('garo-hills',['Meghalaya'],1,text='The western hills of Meghalaya.',facts=['Nokrek is the highest peak.','The Simsang is one of the main rivers.'])
+ck('jaintia-hills',['Meghalaya'],1,text='The eastern hills of Meghalaya, known for caves.',facts=['Krem Liat Prah, the longest cave in the state, is here.'])
+ck('karbi-hills',[{'title':'Karbi Anglong district, Government of Assam','url':'https://karbianglong.assam.gov.in/about-district/district-glance'},'Karbi Anglong district'],1,text='Hills of central Assam, south of Kaziranga.',facts=['Singhason, about 1,360 m, is the highest peak.','Karbi Anglong means “Karbi hills”. The name replaced Mikir Hills in 1976.'])
+# Aravalli
+ck('mount-abu',['Aravalli Range'],0,facts=['Guru Shikhar, 1,722 m, is the highest peak of the Aravalli.'])
+ck('mewar-hills',[{'title':'Indian Culture portal: Kumbhalgarh','url':'https://indianculture.gov.in/node/2801042'}],0,facts=['Kumbhalgarh fort has a wall up to 36 km long, one of the longest in the world.','It is one of the Hill Forts of Rajasthan, a World Heritage Site.'])
+ck('ajmer-hills',[{'title':'Incredible India: Taragarh Fort','url':'https://www.incredibleindia.gov.in/en/rajasthan/ajmer/taragarh-fort'},'Aravalli Range'],1,text='Rocky hills in the middle of Rajasthan.',facts=['Taragarh Fort stands on the hills above Ajmer.','The Luni river begins in the Pushkar valley near here.'])
+ck('shekhawati-hills',['Aravalli Range'],0,text='Dry hills on the edge of the desert.',facts=['Copper has been mined in the Aravalli for at least 2,500 years.'])
+ck('alwar-hills',['Aravalli Range'],1,text='Ridges and valleys around Alwar, in the east of the Aravalli.',facts=['Sariska tiger reserve lies among them. Leopards move between it and Delhi along a chain of hills about 200 km long.'])
+ck('delhi-ridge',['Aravalli Range'],1,text='The northern end of the Aravalli, reaching into Delhi.',facts=['The Aravalli is the oldest fold-mountain belt in India.'])
+# Vindhya
+ck('malwa-vindhya',['Vindhya Range'],1,text='The southern wall of the Malwa plateau, above the Narmada valley.',facts=['This scarp is the main line of the Vindhya.'])
+ck('bhander',['Vindhya Range'],1,text='Hills and plateau in and around Damoh district.',facts=['Sad-bhawna Shikhar, 752 m, is the highest point of the Vindhya. It is also called Kalumar.'])
+ck('panna-hills',['Vindhya Range'],0,facts=['They belong to the northern branch of the Vindhya, in Bundelkhand.'])
+ck('kaimur',['Vindhya Range'],1,text='The eastern arm of the Vindhya, north of the Son river.',facts=['It ends in Kaimur district of Bihar.'])
+ck('bhopal-vindhya',[{'title':'Wikipedia: Cave paintings in India','url':'https://en.wikipedia.org/wiki/Cave_paintings_in_India'}],0,facts=['The oldest paintings in the Bhimbetka rock shelters are about 10,000 years old.'])
+# Satpura
+ck('rajpipla',['Satpura Range'],1,text='The western end of the Satpura, where the range rises in eastern Gujarat.',facts=['From here the Satpura runs east along the border of Maharashtra and Madhya Pradesh.'])
+ck('barwani-satpura',['Satpura Range'],0,facts=['Toranmal is a hill retreat here. Its Gorakhnath temple draws large crowds at Mahashivratri.'])
+ck('gawilgarh',['Satpura Range'],1,text='The southern wall of the Satpura in Amravati district and beyond.',facts=['Chikhaldara is the only hill station of Vidarbha.','The Gawilgarh ridge forms part of the edge of the Melghat tiger reserve.'])
+ck('mahadeo',['Satpura Range'],1,text='The high hills around Pachmarhi.',facts=['Dhupgarh, about 1,350 m, is the highest point of the Satpura.'])
+ck('seoni-hills',['Satpura Range'],1,text='Plateau and forest in Seoni and Chhindwara districts.',facts=['The Pench tiger reserve is on its southern side.','These are the Seeonee hills of Kipling’s The Jungle Book.'])
+ck('maikal',['Maikal Hills','Satpura Range','Vindhya Range'],1,text='The eastern part of the Satpura, with dense forest and few people.',facts=['The Narmada begins at Amarkantak, and the Son also rises in these hills.','Kanha tiger reserve is here. It helped to save the barasingha deer.','Home of the Baiga and Gond peoples.'])
+# Other hills
+ck('kudapalli-deccan',[{'title':'C.P.R. Environmental Education Centre: sacred hills','url':'https://ecoheritage.cpreec.org/author/admintest/page/36/'}],0,facts=['Matanga Hill at Hampi has a wide view over the ruins and boulders.'])
+ck('bengaluru-hills',['Savandurga',{'title':'C.P.R. Environmental Education Centre: Savandurga','url':'https://ecoheritage.cpreec.org/savandurga-hill/'}],0,facts=['Savandurga, 1,226 m, is among the largest single-rock hills in Asia.','Nandi Hills, 1,479 m, are about 60 km from Bengaluru.'])
+ck('gingee',['Arunachala',{'title':'Wikipedia: Gingee Fort','url':'https://en.wikipedia.org/wiki/Gingee_Fort'}],1,facts=['Arunachala, 814 m, is one of the most sacred hills of Shiva in south India.','Gingee fort covers three hills, each with its own citadel.'])
+ck('sirumalai',['Sirumalai'],1,text='The last hills of the Eastern Ghats, near Dindigul and Madurai.',facts=['The Alagar Kovil hills, a place of worship, are at the end of this range.'])
+ck('balaghat-ajanta',[{'title':'Maharashtra Tourism: Caves','url':'https://maharashtratourism.gov.in/?p=768'}],0,facts=['The Ajanta caves, a World Heritage Site, are cut into a horseshoe bend of the Satmala hills. The oldest are more than 2,000 years old.'])
+ck('bastar',['Chhattisgarh'],0,facts=['Bailadila is the largest source of iron ore in the state.','Most people of Bastar belong to tribal communities.'])
+ck('surguja',['Chhattisgarh','Chota Nagpur Plateau'],0,text='High flat-topped plateaus, locally called pats, in north Chhattisgarh.',facts=['Gaurlata is often named as the highest point of the state.','Mainpat is among its coldest places.'])
+ck('ranchi-plateau',['Chota Nagpur Plateau'],1,text='Upland at about 700 m, with flat-topped plateaus near 1,000 m around Netarhat.',facts=['The Damodar river begins here.','Lodh Falls, 150 m, is the highest waterfall of the Chota Nagpur plateau.'])
+ck('hazaribagh',['Chota Nagpur Plateau'],0,text='A plateau of about 610 m with higher hills on it.',facts=['Parasnath, about 1,365 m, is the highest hill in Jharkhand and an important Jain place of pilgrimage.'])
+ck('saranda-dalma',['Chota Nagpur Plateau'],1,text='Forest hills of the Singhbhum area.',facts=['Saranda is said to have some of the best sal forest in Asia.','The Dalma hills are a wildlife sanctuary.'])
+ck('rajmahal',['Rajmahal Hills'],1,text='Hills built from layers of old lava, in the north-east of Jharkhand.',facts=['Plant fossils from the time of the dinosaurs lie between the lava layers. The site is a National Geological Monument.','The Sauria Paharia people live in the hills.'])
+ck('ajodhya-susunia',['Chota Nagpur Plateau'],0,facts=['The Ajodhya and Baghmundi hills are the eastern steps of the Chota Nagpur plateau.'])
+ck('gaya-barabar',[{'title':'UNESCO tentative list: Barabar and Nagarjuni','url':'https://whc.unesco.org/en/tentativelists/7065/'},{'title':'The Tribune: Buddhism and the caves','url':'https://www.tribuneindia.com/news/buddhism-and-the-caves-of-wonder-31468'}],1,text='Rocky hills in the plain of south Bihar.',facts=['The Barabar caves, cut in the 3rd century BCE, are the oldest surviving rock-cut caves in India.','The Buddha is said to have taught on Vulture Peak at Rajgir.'])
+ck('girnar',['Girnar',{'title':'Gujarat Tourism: Girnar Hill','url':'https://gujarattourism.com/saurashtra/junagadh/girnar-hill.html'}],0,facts=['Girnar, with about 10,000 steps, is a holy hill for Jains and Hindus and the highest point in Gujarat.','The last Asiatic lions live in the Gir forest.'])
+ck('barda-shatrunjaya',['Shatrunjaya'],0,facts=['Shatrunjaya at Palitana, one of the holiest hills of the Jains, has more than 800 temples.'])
+ck('andaman',['Andaman and Nicobar Islands'],1,text='Island hills covered in rainforest.',facts=['Saddle Peak, 732 m, is the highest.','Barren Island is India’s only active volcano.'])
+TWICE={'Blue Mountain','Phuljori Pahar','Jamirapat','Kala Dongar','Girnar Hills','Misappuli Malai','Mulainagiri','Agastya Malai','Jhanda Malai','Kanchanjangha','Leo Pargial',"P'ao-han-li Shan",'Chur'} # second names for a peak already listed
 for x in d: x['top']=[t for t in x['top'] if t[1] not in TWICE]
 f.write_text(json.dumps(d,ensure_ascii=False,indent=1));print(sum('checked' in x for x in d),'checked')
 # Map labels with the old names, and entries with no real name
-f=R/'public/local/hills.json';h=json.loads(f.read_text());BAD={'Abor Hills','Dafla Hills','Pass'};gone=[x[0] for x in h['hills'] if x[1] in BAD]
-h['hills']=[x for x in h['hills'] if x[1] not in BAD];f.write_text(json.dumps(h,ensure_ascii=False,separators=(',',':')))
+f=R/'public/local/hills.json';h=json.loads(f.read_text());BAD={'Abor Hills','Dafla Hills','Mikir Hills','Pass'};ODD={'g1257615','g1271169'} # second entries for Salher and Girnar, in the wrong place
+gone=[x[0] for x in h['hills'] if x[1] in BAD or x[0] in ODD]
+h['hills']=[x for x in h['hills'] if x[0] not in gone];f.write_text(json.dumps(h,ensure_ascii=False,separators=(',',':')))
 f=R/'data/subranges.json';d=json.loads(f.read_text())
-for x in d: x['passes']=[t for t in x['passes'] if t[1] not in BAD];x['top']=[t for t in x['top'] if t[1] not in BAD]
+for x in d: x['passes']=[t for t in x['passes'] if t[0] not in gone];x['top']=[t for t in x['top'] if t[0] not in gone]
 f.write_text(json.dumps(d,ensure_ascii=False,indent=1));print('removed',len(gone))
 for g in (R/'public/local/h').glob('*.json'):
     q=json.loads(g.read_text());n=0

@@ -17,6 +17,7 @@ for s in subs: s['crest']=[[float(v) for v in p.split(',')] for p in s['crest'].
 C=math.cos(math.radians(23));km=lambda a,b:math.hypot((a[0]-b[0])*111.32*math.cos(math.radians((a[1]+b[1])/2)),(a[1]-b[1])*110.57)
 DIR=['north','north-east','east','south-east','south','south-west','west','north-west']
 way=lambda a,b:DIR[round((math.degrees(math.atan2((b[0]-a[0])*math.cos(math.radians(a[1])),b[1]-a[1]))%360)/45)%8]
+s_states=lambda s:[x.strip() for x in s['states'].split(',')]+(['Andaman and Nicobar Islands','Andaman & Nicobar Islands','Andaman & Nicobar'] if 'Andaman' in s['states'] else [])+(['Orissa'] if 'Odisha' in s['states'] else [])
 # ---- sub-range areas on a 60 px/degree grid
 e60=cv2.resize(E,(1980,1980),interpolation=cv2.INTER_AREA);rel=cv2.GaussianBlur(cv2.dilate(e60,np.ones((9,9)))-cv2.erode(e60,np.ones((9,9))),(0,0),4)
 india=np.zeros((1980,1980),np.uint8)
@@ -25,11 +26,22 @@ india=india.astype(bool);dist=[]
 for s in subs:
     m=np.ones((1980,1980),np.uint8);pts=np.round([[(x-66)*n,(38-y)*n] for x,y in s['crest']]).astype(np.int32);cv2.polylines(m,[pts],False,0,2);dist.append(cv2.distanceTransform(m,cv2.DIST_L2,5)/n)
 dist=np.array(dist,'f4');area={};lab=np.full((1980,1980),-1,np.int16);union=np.any([M[k] for k in M.files],0)
-for par in list(M.files)+['other']:
-    ix=[i for i,s in enumerate(subs) if s['parent']==par];d=dist[ix];b=d.argmin(0);near=d.min(0)
-    if par=='other': ok=india&~union&(near<.42)&(rel>55)
-    else: ok=(M[par]&(near<1.1))|(india&~union&(near<.22)&(rel>90)&(lab<0))
+# Peninsular hills: a range keeps to its own states where it can, and does not reach far from its crest line
+stn=[f['properties']['st_nm'] for f in gj['features'] if f['properties'].get('district')];sid=sorted(set(stn));sm=np.full((1980,1980),-1,np.int16)
+for f in [f for f in gj['features'] if f['properties'].get('district')]:
+    g=shape(f['geometry']).buffer(0)
+    for p in (g.geoms if hasattr(g,'geoms') else [g]): c=np.array(p.exterior.coords);cv2.fillPoly(sm,[np.round(np.c_[(c[:,0]-66)*n,(38-c[:,1])*n]).astype(np.int32)],sid.index(f['properties']['st_nm']))
+high=['karakoram','western-himalaya','eastern-himalaya','patkai','khasi'];pen=[i for i,s in enumerate(subs) if s['parent'] not in high];far=dist # changed in place to save memory
+for i in pen:
+    ok=[k for k,x in enumerate(sid) if x in s_states(subs[i])];far[i]+=np.where(np.isin(sm,ok)|(sm<0),0,.3)
+for par in high:
+    ix=[i for i,s in enumerate(subs) if s['parent']==par];d=dist[ix];b=d.argmin(0);near=d.min(0);del d
+    ok=(M[par]&(near<1.1))|(india&~union&(near<.22)&(rel>90)&(lab<0))
     for k,i in enumerate(ix): lab[ok&(b==k)&(lab<0)]=i
+hm=np.any([M[k] for k in high if k in M.files],0);b=np.zeros((1980,1980),np.int16);near=np.full((1980,1980),9,'f4')
+for k,i in enumerate(pen): u=far[i]<near;near[u]=far[i][u];b[u]=k
+for k,i in enumerate(pen):
+    par=subs[i]['parent'];own=(M[par]&(near<.6)) if par!='other' else np.zeros_like(india);lab[(own|(india&(near<.42)&(rel>55)))&~hm&(b==k)&(lab<0)&india]=i
 feats=[]
 for i,s in enumerate(subs):
     m=cv2.GaussianBlur((lab==i).astype('f4'),(0,0),2.5)>.45;m&=india;l,c=nd.label(m);sz=nd.sum(m,l,range(1,c+1)) if c else []
@@ -64,14 +76,16 @@ def where(P):
 # ---- hills
 peaks=json.load(open(root/'data/peaks.json'));PT=cKDTree(xy([(p['lon'],p['lat']) for p in peaks]));mn=cv2.erode(cv2.resize(E,(3960,3960),interpolation=cv2.INTER_AREA),cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(11,11)))
 dd=where([(h['x'],h['y']) for h in H]);K=lambda s:re.sub('[^a-z]','',unicodedata.normalize('NFD',s.lower()).encode('ascii','ignore').decode())
-taken=set()
+taken=set();penset=set(pen)
 for h,d in zip(H,dd):
     g=h['m0'] or el(h['x'],h['y'],2);h['m']=round(g)
     good=h['e'] and abs(h['e']-g)<max(120,g*.12);h['h']=round(h['e'] if good else g);h['hs']=1 if good else 0
     lo=h['l0'] or mn[min(3959,int((38-h['y'])*120)),min(3959,int((h['x']-66)*120))];h['rise']=max(0,round(h['h']-float(lo)));h['d']=d
     i,j=min(1979,int((38-h['y'])*60)),min(1979,int((h['x']-66)*60));k=lab[i,j]
     if k<0:
-        k=int(dist[:,i,j].argmin());k=k if dist[k,i,j]<.3 else -1
+        k=int(far[:,i,j].argmin());k=k if far[k,i,j]<.3 else -1
+    if k in penset and d is not None and D[d][1] not in s_states(subs[k]): # a hill belongs to a range of its own state when one is close
+        o=[q for q in pen if D[d][1] in s_states(subs[q])];q=min(o,key=lambda q:far[q,i,j]) if o else k;k=q if far[q,i,j]<.45 else k
     h['s']=int(k);h['p']=None
     q,ix=PT.query((h['x']*C,h['y']),k=3)
     for dq,iq in zip(q,ix):

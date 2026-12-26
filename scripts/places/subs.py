@@ -62,7 +62,7 @@ gawilgarh|Gawilgarh Hills|satpura|Maharashtra, Madhya Pradesh|76.8,21.35;77.3,21
 mahadeo|Mahadeo Hills|satpura|Madhya Pradesh|77.9,22.35;78.4,22.4;78.8,22.35|Red sandstone hills around Pachmarhi.|Dhupgarh, 1,352 m, is the highest point of the Satpura.
 seoni-hills|Seoni and Chhindwara plateau|satpura|Madhya Pradesh|78.8,21.9;79.4,22.0;80.0,22.2|High farmland and teak forest south of the Narmada.|Pench tiger reserve lies on its southern edge.
 maikal|Maikal Hills|satpura|Madhya Pradesh, Chhattisgarh|80.6,22.1;81.1,22.45;81.7,22.7|The eastern end of the Satpura, with sal forest and wide valleys.|The Narmada and the Son both begin near Amarkantak./Kanha tiger reserve is here.
-dangs|Dang hills|western-ghats|Gujarat|73.7,20.85;73.85,20.6|The northern tip of the Western Ghats, with bamboo and teak forest.|Saputara is Gujarat’s only hill station.
+dangs|Dang hills|western-ghats|Gujarat|73.55,20.95;73.68,20.78;73.75,20.6;73.4,20.5|The northern tip of the Western Ghats, with bamboo and teak forest.|Saputara is Gujarat’s only hill station.
 selbari-satmala|Selbari and Satmala hills|western-ghats|Maharashtra|73.95,20.75;74.2,20.4;74.6,20.35|Rows of flat-topped lava hills north of Nashik, many with forts.|Salher, 1,567 m, is the second-highest peak in Maharashtra.
 kalsubai-range|Kalsubai and Harishchandragad range|western-ghats|Maharashtra|73.55,19.85;73.71,19.6;73.78,19.4;74.1,19.35|The highest part of the Maharashtra Sahyadri.|Kalsubai, 1,646 m, is the highest point in the state.
 bhimashankar|Bhimashankar and Lonavala Sahyadri|western-ghats|Maharashtra|73.55,19.1;73.4,18.75;73.45,18.5|The scarp above Mumbai and Pune.|Bhor Ghat carries the railway and road between the two cities./Many Maratha forts stand here.
@@ -78,7 +78,7 @@ wayanad|Wayanad and Camel’s Hump|western-ghats|Kerala|75.85,11.75;76.1,11.55;7
 nilgiri|Nilgiri Hills|western-ghats|Tamil Nadu, Kerala|76.45,11.35;76.7,11.4;76.95,11.42|A high block of grassland and shola forest where the two Ghats meet.|Doddabetta, 2,636 m, is the highest point./India’s first biosphere reserve was named here in 1986.
 br-hills|Biligiriranga and Male Mahadeshwara hills|western-ghats|Karnataka, Tamil Nadu|77.15,11.75;77.2,12.0;77.55,12.05|The hills that link the Western and Eastern Ghats.|Elephants move between the two ranges through these forests.
 anaimalai|Anaimalai Hills|western-ghats|Kerala, Tamil Nadu|76.75,10.45;77.0,10.3;77.1,10.17|The highest part of the Western Ghats, south of the Palakkad Gap.|Anamudi, 2,695 m, is the highest point of south India.
-palani|Palani Hills|western-ghats|Tamil Nadu|77.3,10.2;77.5,10.25;77.7,10.3|A spur that runs east from the Anaimalai, with Kodaikanal on top.|Vandaravu is its highest peak.
+palani|Palani Hills|western-ghats|Tamil Nadu, Kerala|77.3,10.2;77.5,10.25;77.7,10.3|A spur that runs east from the Anaimalai, with Kodaikanal on top.|Vandaravu is its highest peak.
 cardamom|Cardamom and Periyar hills|western-ghats|Kerala, Tamil Nadu|77.15,9.9;77.15,9.55;77.25,9.3|Spice gardens and forest around Thekkady.|The Periyar tiger reserve and lake are here.
 agasthyamalai|Agasthyamalai|western-ghats|Kerala, Tamil Nadu|77.2,8.95;77.25,8.62;77.45,8.4|The southern end of the Western Ghats.|Agasthyakoodam, 1,868 m, is the main peak./It has one of the richest collections of plants in India.
 similipal|Similipal hills|eastern-ghats|Odisha|86.2,21.6;86.35,21.85;86.5,21.7|A forested massif in Mayurbhanj.|Khairiburu, about 1,168 m, is the highest peak./It is a tiger reserve.
