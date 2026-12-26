@@ -48,3 +48,7 @@ The converter compares each model with the listed height and position, and print
 ## Climbing guides
 
 `data/climbing.json` holds permits, routes, approach, history and trivia for each peak. `data/climbers.json` holds the climbers. `scripts/build_routes.py` draws the approximate lines on the 3D terrain from the side of the mountain named for each route.
+
+## Raised ranges and the India map
+
+`public/ranges` holds a small 3D block for each range, `data/range-shapes.json` its outline and `data/range-blocks.json` its measured facts. The scripts used to make them, and both India maps, are kept in `scripts/ranges` for reference. They use the Survey of India boundary files from github.com/datameet/maps, Copernicus GLO-90 heights and Natural Earth range outlines.
