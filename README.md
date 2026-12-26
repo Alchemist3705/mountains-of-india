@@ -56,3 +56,9 @@ The converter compares each model with the listed height and position, and print
 ## Hills, villages and smaller ranges
 
 `data/subranges.json` holds the smaller ranges and hill groups. `public/local` holds every named hill, pass, town and village in small files that the map loads when a visitor zooms in. The names come from OpenStreetMap contributors (Open Database Licence) and GeoNames (CC BY 4.0), and the files in `public/local` are shared under the same terms. The scripts that made them are in `scripts/places`.
+
+## Listings and Cloudflare
+
+`data/contact.json` holds the public address for trekking companies. The page `/list-your-company/` opens, and joins the footer, once an email or WhatsApp number is there. Approved companies go in `data/listings.json` (the fields are in `lib/listings.ts`).
+
+The workflow also puts the site on Cloudflare Pages once the repository has the secrets `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` (permission: Cloudflare Pages, Edit).

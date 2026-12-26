@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { listingsOpen } from '@/lib/listings';
 /** Page header. `over` places it on top of a picture; `light` makes it white. */
 export function Header({ over, light }: { over?: boolean; light?: boolean }) {
   return <header className={`top${over ? ' over' : ''}${light ? ' light' : ''}`}>
@@ -7,5 +8,5 @@ export function Header({ over, light }: { over?: boolean; light?: boolean }) {
   </header>;
 }
 export function Footer() {
-  return <footer className="pad foot"><p>Boundary of India as published by the Survey of India. Relief and 3D terrain from Copernicus elevation data.</p><nav aria-label="Footer"><Link href="/peaks/">All peaks</Link><Link href="/#quiz">Quiz</Link><Link href="/data/">Data, safety and privacy</Link></nav></footer>;
+  return <footer className="pad foot"><p>Boundary of India as published by the Survey of India. Relief and 3D terrain from Copernicus elevation data.</p><nav aria-label="Footer"><Link href="/peaks/">All peaks</Link><Link href="/#quiz">Quiz</Link>{listingsOpen && <Link href="/list-your-company/">List your trekking company</Link>}<Link href="/data/">Data, safety and privacy</Link></nav></footer>;
 }

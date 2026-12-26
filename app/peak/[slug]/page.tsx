@@ -9,6 +9,7 @@ import PeakView from '@/components/PeakView';
 import { BASE, distanceKm, metres, peaks, ranges, SITE } from '@/lib/data';
 import { climbing } from '@/lib/climbing';
 import Climb from '@/components/Climb';
+import Listings from '@/components/Listings';
 import { linesFor, terrainFor } from '@/lib/terrain';
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -27,6 +28,6 @@ export default async function PeakPage({ params }: Props) {
     <dl><div><dt>State</dt><dd>{p.state}</dd></div><div><dt>Range</dt><dd>{r.name}</dd></div><div><dt>Position</dt><dd>{lat.toFixed(3)}° N, {lon.toFixed(3)}° E</dd></div>{p.firstClimbed && <div><dt>First climbed</dt><dd>{p.firstClimbed}</dd></div>}<div><dt>Rank in this atlas</dt><dd>{rank} of {peaks.length}</dd></div>{c && <div><dt>Best months</dt><dd>{c.season}</dd></div>}<div><dt>Height from</dt><dd>{p.heightSource}</dd></div>{model && <div><dt>Our 3D model reads</dt><dd>{metres(model)}</dd></div>}</dl></section>
   <Photos of={slug} />
   {c ? <Climb peak={p} c={c} has3d={!!terrain && linesFor(slug).lines.length > 0} /> : p.height > 5000 && <section className="pad"><p className="soft">The climbing guide for {p.name} is still being researched.</p></section>}
-  <section className="pad two facts"><div><h2>Nearby</h2><PeakList peaks={near} note={x => `${Math.round(distanceKm(p, x))} km away`} /></div><div><Ad topic={p.range} /></div></section>
+  <section className="pad two facts"><div><h2>Nearby</h2><PeakList peaks={near} note={x => `${Math.round(distanceKm(p, x))} km away`} /></div><div>{c?.status !== 'closed' && <Listings title="Guides for this peak" match={l => !!l.peaks?.includes(slug)} />}<Ad topic={p.range} /></div></section>
   {terrain && <p className="pad soft small">3D terrain produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>}</main><Footer /></>;
 }

@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import HillRows, { type Row } from '@/components/HillRows';
+import Listings from '@/components/Listings';
 import Locate from '@/components/Locate';
 import SearchBox from '@/components/SearchBox';
 import { setAtlas } from '@/lib/atlas';
@@ -27,5 +28,6 @@ export default function NearPanel() {
       {sub && <p>{you ? 'You are' : `${name} is`} closest to the <Link href={`/subrange/${sub.slug}/`}>{sub.name}</Link>. {sub.text}</p>}
       {got.rows.length ? <><h2>Closest first</h2><HillRows rows={got.rows} /></> : <p>There are no named hills within 150 km on our map.</p>}
       {got.big.length > 0 && <><h2>Higher ground within 80 km</h2><HillRows rows={got.big as unknown as Row[]} /></>}
+      <Listings title="Guides and homestays near here" match={l => !!l.at && km({ x, y }, { x: l.at[0], y: l.at[1] }) < 40} />
       <p className="soft small">Distances are in a straight line. Many small hills are not named on any map yet. If yours is missing, tap a hill beside it and tell us.</p></>}</>;
 }
