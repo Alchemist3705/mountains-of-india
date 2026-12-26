@@ -44,3 +44,7 @@ The converter compares each model with the listed height and position, and print
 - Check the national boundary in `public/map/india.jpg` against Survey of India data.
 - Check heights, first-climb years and descriptions. They are drafts.
 - Keep the Copernicus notice on every page that shows 3D terrain.
+
+## Climbing guides
+
+`data/climbing.json` holds permits, routes, approach, history and trivia for each peak. `data/climbers.json` holds the climbers. `scripts/build_routes.py` draws the approximate lines on the 3D terrain from the side of the mountain named for each route.

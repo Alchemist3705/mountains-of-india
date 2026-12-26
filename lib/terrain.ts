@@ -6,3 +6,8 @@ export function terrainFor(slug: string): Terrain | null {
   const f = join(process.cwd(), 'public/terrain', slug, 'terrain.json');
   return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null;
 }
+/** Approximate climbing lines from scripts/build_routes.py, in the same order as the routes in data/climbing.json. */
+export function linesFor(slug: string): [number, number][][] {
+  const f = join(process.cwd(), 'public/terrain', slug, 'routes.json');
+  return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : [];
+}

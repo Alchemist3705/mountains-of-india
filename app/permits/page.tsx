@@ -1,0 +1,17 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { Footer, Header } from '@/components/Chrome';
+import { climbing, STATUS } from '@/lib/climbing';
+import { metres, peaks } from '@/lib/data';
+export const metadata: Metadata = { title: 'Climbing permits in India', description: 'How to book a peak through the Indian Mountaineering Foundation, for Indian and foreign teams.' };
+const ORDER = 'https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf', GUIDE = 'https://nextjs1.bikatadventures.com/blog/procedure-for-getting-a-peak-climbing-permit-in-india';
+export default function Permits() {
+  return <><Header /><main className="page"><h1>Climbing permits in India</h1><div className="text">
+    <p>Expedition peaks are booked through the <a href="https://www.indmount.org/" target="_blank" rel="noreferrer">Indian Mountaineering Foundation</a> (IMF) in New Delhi. Rules and fees change, so confirm everything with the IMF before you pay for travel.</p>
+    <h2>Steps for every team</h2><ol className="legs"><li>Choose a peak and a route. The IMF must approve the route.</li><li>Apply at least 90 days before you start. Peaks go to whoever books first.</li><li>Send the forms, team details, route map and fee. A booking usually covers 30 to 45 days, from base camp back to base camp.</li><li>Ask the state about forest, national park and border area permits. These are separate from the IMF permit.</li><li>Meet the IMF before you leave, and send a report when you return.</li></ol>
+    <h2>Indian teams</h2><ul className="plain"><li>The leader should be over 25, hold an Advanced Mountaineering Course certificate, have joined two expeditions above 6,400 m and reached the top on one.</li><li>At least half the team should have the advanced course and expedition experience. Most others need the Basic Mountaineering Course.</li><li>One guide gives the booking fee as ₹3,000 for the team, and ₹2,000 in another place. Ask the IMF for the current figure.</li></ul>
+    <h2>Foreign teams</h2><ul className="plain"><li>Under the Immigration and Foreigners Order, 2025, foreigners may climb only the peaks on the government’s open list, by the route given there. Other peaks need prior permission from the central government.</li><li>An Indian liaison officer travels with every foreign team.</li><li>Nationals of China, Pakistan, Bangladesh and Afghanistan, and people of origin in those countries, need prior permission even for peaks on the open list.</li><li>In the eastern Karakoram, foreigners climb only as part of a joint expedition with an Indian leader.</li><li>Fees depend on the height of the peak and the size of the team.</li><li>Every member needs insurance that covers helicopter rescue.</li></ul>
+    <h2>Where each peak stands</h2></div>
+    <table><tbody>{peaks.filter(p => climbing[p.slug]).map(p => <tr key={p.slug}><td><Link href={`/peak/${p.slug}/`}>{p.name}</Link></td><td className="num wide">{metres(p.height)}</td><td><em className={climbing[p.slug].status}>{STATUS[climbing[p.slug].status]}</em></td></tr>)}</tbody></table>
+    <p className="soft small sources">Sources: <a href={ORDER} target="_blank" rel="noreferrer">an online copy of the 2025 order</a> and <a href={GUIDE} target="_blank" rel="noreferrer">a permit guide by Bikat Adventures</a>, which has no date. Read on 26 December 2026. We have not yet been able to check these against the IMF’s own pages.</p></main><Footer /></>;
+}

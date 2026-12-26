@@ -5,7 +5,7 @@ on:
   push: { branches: [main] }
   workflow_dispatch:
     inputs:
-      peaks: { description: 'Peaks to build: nanda-devi, first-release or all', default: nanda-devi }
+      peaks: { description: 'Peaks to build: nanda-devi, first-release or all', default: first-release }
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: site, cancel-in-progress: false }
 jobs:
@@ -26,12 +26,14 @@ jobs:
           restore-keys: terrain-${{ hashFiles('scripts/build_terrain.py') }}-
       - run: pip install rasterio pillow numpy
       - run: python scripts/build_terrain.py $PEAKS --download
-        env: { PEAKS: "${{ inputs.peaks || 'nanda-devi' }}" }
+        env: { PEAKS: "${{ inputs.peaks || 'first-release' }}" }
       # Saved straight away, so the tiles survive even if a later step fails.
       - uses: actions/cache/save@v4
         with:
           path: public/terrain
           key: terrain-${{ hashFiles('scripts/build_terrain.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
+      # Quick, so the climbing lines are redrawn every time.
+      - run: python scripts/build_routes.py
       - id: pages
         uses: actions/configure-pages@v5
       - run: npm ci && npm run build

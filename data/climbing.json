@@ -1,0 +1,1295 @@
+{
+ "nanda-devi": {
+  "status": "closed",
+  "statusText": "Closed to climbers. The Nanda Devi Sanctuary has been shut since 1983, with an exception for an Indian Army team in 1993. The separate east summit, Nanda Devi East, is on the open list.",
+  "name": "Often translated as “bliss-giving goddess”. She is the patron goddess of Garhwal and Kumaon.",
+  "routes": [
+   {
+    "name": "South ridge",
+    "kind": "ridge",
+    "bearing": 185,
+    "km": 3.2,
+    "first": "1936",
+    "note": "The line of the first ascent, also used by the Indian team of 1964. Usually called the easiest way up, though it is technical rock, snow and ice. Also known as the Coxcomb route.",
+    "standard": true
+   },
+   {
+    "name": "North-west buttress",
+    "kind": "ridge",
+    "bearing": 325,
+    "km": 3.0,
+    "first": "1976",
+    "note": "Climbed by a team of 13 from the north. John Roskelley, Jim States and Louis Reichardt reached the top.",
+    "standard": false
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Lata",
+    30.49,
+    79.72
+   ],
+   "stops": [
+    [
+     "Rishikesh",
+     30.103,
+     78.294
+    ],
+    [
+     "Joshimath",
+     30.555,
+     79.565
+    ],
+    [
+     "Lata",
+     30.49,
+     79.72
+    ]
+   ],
+   "legs": [
+    "Road from Rishikesh to Joshimath",
+    "Road along the Niti to Malari highway to Lata village, about 25 km beyond Joshimath",
+    "On foot, trekkers may go only as far as Dharansi. The Rishi Gorge beyond it, the old way into the sanctuary, is closed."
+   ]
+  },
+  "history": [
+   {
+    "date": "1934",
+    "text": "Eric Shipton and Bill Tilman find a way through the Rishi Gorge into the inner sanctuary.",
+    "kind": "explore"
+   },
+   {
+    "date": "1936-08-29",
+    "text": "Bill Tilman and Noel Odell make the first ascent. The team used no fixed ropes and had no Sherpa support above 6,200 m. It stays the highest summit climbed until 1950.",
+    "kind": "climb"
+   },
+   {
+    "date": "1964",
+    "text": "An Indian team led by N. Kumar makes the second ascent, by the south ridge.",
+    "kind": "climb"
+   },
+   {
+    "date": "1965",
+    "text": "An American and Indian intelligence team leaves a nuclear-powered listening device high on the mountain after bad weather. It is never found.",
+    "kind": "event"
+   },
+   {
+    "date": "1976-09-01",
+    "text": "John Roskelley, Jim States and Louis Reichardt climb the north-west buttress.",
+    "kind": "climb"
+   },
+   {
+    "date": "1976",
+    "text": "Nanda Devi Unsoeld, named after the mountain, dies high on the same expedition. Her father Willi was its co-leader.",
+    "kind": "loss"
+   },
+   {
+    "date": "1981",
+    "text": "An Indian Army Parachute Regiment team reaches the top but loses five members.",
+    "kind": "loss"
+   },
+   {
+    "date": "1983",
+    "text": "The sanctuary is closed to climbers and local people to protect it.",
+    "kind": "event"
+   },
+   {
+    "date": "1988",
+    "text": "Nanda Devi National Park becomes a UNESCO World Heritage Site.",
+    "kind": "event"
+   },
+   {
+    "date": "1993",
+    "text": "An Indian Army team is allowed in, puts five climbers on top and carries out more than 1,000 kg of rubbish.",
+    "kind": "climb"
+   },
+   {
+    "date": "2019-06",
+    "text": "Eight climbers die in an avalanche on an unclimbed summit near Nanda Devi East.",
+    "kind": "loss"
+   }
+  ],
+  "trivia": [
+   "It was thought to be the highest mountain in the world until surveys in 1808 found Dhaulagiri to be higher.",
+   "It was the highest mountain in India until 1975, when Sikkim, with Kangchenjunga, became a state.",
+   "Twelve peaks above 6,400 m stand in the wall around it."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nanda Devi",
+    "url": "https://en.wikipedia.org/wiki/Nanda_Devi"
+   },
+   {
+    "title": "Immigration and Foreigners Order, 2025 (list of open peaks)",
+    "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ "kamet": {
+  "status": "ask",
+  "statusText": "Not on the 2025 list of peaks open to foreign teams, so foreigners need prior central government permission. Indian teams book through the Indian Mountaineering Foundation (IMF).",
+  "name": "Frank Smythe traced it to the Tibetan Kangmed, “the lower snows”. Others give different meanings.",
+  "routes": [
+   {
+    "name": "Meade’s Col and north-east edge",
+    "kind": "ridge",
+    "bearing": 25,
+    "km": 2.2,
+    "first": "1931",
+    "note": "The standard route. It climbs the East Kamet Glacier to Meade’s Col, about 7,100 m, between Kamet and Abi Gamin, then the edge of the north face. Teams usually place five camps. The last slope is steep and can be icy.",
+    "standard": true
+   },
+   {
+    "name": "South-east face",
+    "kind": "face",
+    "bearing": 135,
+    "km": 2.4,
+    "first": "2008",
+    "note": "Climbed by Kazuya Hiraide and Kei Taniguchi.",
+    "standard": false
+   },
+   {
+    "name": "South-west face",
+    "kind": "face",
+    "bearing": 225,
+    "km": 2.4,
+    "first": "2012",
+    "note": "A 2,000 m face climbed by Sébastien Bohin, Didier Jourdan, Sébastien Moatti and Sébastien Ratel, who named the route Spicy Game.",
+    "standard": false
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Niti",
+    30.777,
+    79.84
+   ],
+   "stops": [
+    [
+     "Rishikesh",
+     30.103,
+     78.294
+    ],
+    [
+     "Joshimath",
+     30.555,
+     79.565
+    ],
+    [
+     "Malari",
+     30.685,
+     79.89
+    ],
+    [
+     "Niti",
+     30.777,
+     79.84
+    ]
+   ],
+   "legs": [
+    "Road from Rishikesh to Joshimath",
+    "Road up the Dhauliganga valley to Malari and the Niti area",
+    "On foot to the East Kamet Glacier. This is a border area, so ask about the inner line permit as well."
+   ]
+  },
+  "history": [
+   {
+    "date": "1855",
+    "text": "The Schlagintweit brothers climb high on Abi Gamin, believing it to be Kamet.",
+    "kind": "explore"
+   },
+   {
+    "date": "1907",
+    "text": "Tom Longstaff, Charles Bruce and Arnold Mumm reach about 6,100 m.",
+    "kind": "explore"
+   },
+   {
+    "date": "1913",
+    "text": "C. F. Meade reaches the col that now carries his name, above 7,100 m.",
+    "kind": "explore"
+   },
+   {
+    "date": "1931-06-21",
+    "text": "Frank Smythe, Eric Shipton, R. L. Holdsworth and Lewa Sherpa make the first ascent. It is the highest summit climbed until Nanda Devi in 1936.",
+    "kind": "climb"
+   },
+   {
+    "date": "1955-07-06",
+    "text": "Nandu Jayal leads the second ascent, with Ang Tharkay, Da Namgyal, Ang Temba and Hlakpa Dorje.",
+    "kind": "climb"
+   },
+   {
+    "date": "2008",
+    "text": "Kazuya Hiraide and Kei Taniguchi climb the south-east face.",
+    "kind": "climb"
+   },
+   {
+    "date": "2010",
+    "text": "An avalanche kills Lt Col C. Poornachandra and Maj Manish Gusain of an Indian Army team.",
+    "kind": "loss"
+   },
+   {
+    "date": "2012",
+    "text": "A French team of four climbs the south-west face. The route wins a Piolet d’Or in 2013.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "Kamet was the first summit above 25,000 ft, or 7,620 m, ever climbed.",
+   "Water from its glaciers reaches the Alaknanda by two rivers, the Saraswati and the Dhauliganga."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kamet",
+    "url": "https://en.wikipedia.org/wiki/Kamet"
+   },
+   {
+    "title": "Immigration and Foreigners Order, 2025 (list of open peaks)",
+    "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ "kangchenjunga": {
+  "status": "closed",
+  "statusText": "Closed from the Indian side. India does not allow expeditions, and the route from Sikkim has been shut since 2000. Climbers go from Nepal.",
+  "name": "From Tibetan words often translated as “the five treasures of the high snow”.",
+  "routes": [
+   {
+    "name": "North-east spur, Sikkim",
+    "kind": "ridge",
+    "bearing": 50,
+    "km": 3.6,
+    "first": "1977",
+    "note": "The only line from India. Colonel Narendra Kumar’s Indian Army team completed the spur that defeated Paul Bauer’s German teams in 1929 and 1931. Climbed only three times and now closed.",
+    "standard": true
+   },
+   {
+    "name": "South-west or Yalung face, Nepal",
+    "kind": "face",
+    "bearing": 215,
+    "km": 3.2,
+    "first": "1955",
+    "note": "The line of the first ascent and the first winter ascent.",
+    "standard": false
+   },
+   {
+    "name": "North ridge, Nepal",
+    "kind": "ridge",
+    "bearing": 350,
+    "km": 3.0,
+    "first": "1979",
+    "note": "Climbed without bottled oxygen by Doug Scott, Peter Boardman and Joe Tasker.",
+    "standard": false
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Lachen",
+    27.717,
+    88.557
+   ],
+   "stops": [
+    [
+     "Siliguri",
+     26.717,
+     88.43
+    ],
+    [
+     "Gangtok",
+     27.331,
+     88.614
+    ],
+    [
+     "Lachen",
+     27.717,
+     88.557
+    ]
+   ],
+   "legs": [
+    "Road from Siliguri to Gangtok, then north to Lachen",
+    "The old approach went on foot up the Zemu Glacier. It crosses Khangchendzonga National Park and a restricted border area, and the climb is closed."
+   ]
+  },
+  "history": [
+   {
+    "date": "1905",
+    "text": "Alexis Pache and three porters die in an avalanche during Aleister Crowley’s attempt.",
+    "kind": "loss"
+   },
+   {
+    "date": "1929",
+    "text": "Paul Bauer’s German team tries the north-east spur from Sikkim. It returns in 1931.",
+    "kind": "explore"
+   },
+   {
+    "date": "1955-05-25",
+    "text": "Joe Brown and George Band make the first ascent. Norman Hardie and Tony Streather follow the next day.",
+    "kind": "climb"
+   },
+   {
+    "date": "1977",
+    "text": "An Indian Army team led by Colonel Narendra Kumar makes the second ascent, by the north-east spur.",
+    "kind": "climb"
+   },
+   {
+    "date": "1979-05-16",
+    "text": "Doug Scott, Peter Boardman and Joe Tasker make the third ascent, the first without bottled oxygen.",
+    "kind": "climb"
+   },
+   {
+    "date": "1986-01-11",
+    "text": "Jerzy Kukuczka and Krzysztof Wielicki make the first winter ascent.",
+    "kind": "climb"
+   },
+   {
+    "date": "2000",
+    "text": "The route from Sikkim is closed.",
+    "kind": "event"
+   },
+   {
+    "date": "2014",
+    "text": "Chhanda Gayen, a noted climber from West Bengal, is killed by an avalanche while descending.",
+    "kind": "loss"
+   },
+   {
+    "date": "2016",
+    "text": "Khangchendzonga National Park becomes a UNESCO World Heritage Site.",
+    "kind": "event"
+   }
+  ],
+  "trivia": [
+   "Until 1852 it was assumed to be the highest mountain in the world.",
+   "The treasures in its name are said to include salt, gold, turquoise, scriptures, grain and medicine.",
+   "The mountain is sacred in Sikkim, and climbers traditionally stop short of the top."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kangchenjunga",
+    "url": "https://en.wikipedia.org/wiki/Kangchenjunga"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ "trisul-i": {
+  "status": "open",
+  "statusText": "On the government list of peaks open to foreign teams. A permit through the Indian Mountaineering Foundation (IMF) and a liaison officer are still required.",
+  "name": "From the Sanskrit trishula, the trident of Shiva. Three summits stand in a row.",
+  "routes": [
+   {
+    "name": "North-east flank and north ridge",
+    "kind": "ridge",
+    "bearing": 15,
+    "km": 3.0,
+    "first": "1907",
+    "note": "The line of the first ascent, a snow and glacier climb from the Trisul Glacier. It starts inside the Nanda Devi Sanctuary, which is closed.",
+    "standard": false
+   },
+   {
+    "name": "South ridge",
+    "kind": "ridge",
+    "bearing": 185,
+    "km": 2.4,
+    "first": "1976",
+    "note": "A Yugoslav team first climbed the mountain from the south. Andrej Graselli and Štefan Marenče reached the top on 15 May.",
+    "standard": false
+   },
+   {
+    "name": "West face",
+    "kind": "face",
+    "bearing": 270,
+    "km": 2.6,
+    "first": "Date to be checked",
+    "note": "Rises above the Nandakini valley, the side reached by the approach on the open list.",
+    "standard": true
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Ghat",
+    30.26,
+    79.44
+   ],
+   "stops": [
+    [
+     "Rishikesh",
+     30.103,
+     78.294
+    ],
+    [
+     "Karnaprayag",
+     30.259,
+     79.218
+    ],
+    [
+     "Ghat",
+     30.26,
+     79.44
+    ]
+   ],
+   "legs": [
+    "Road from Rishikesh to Karnaprayag and Nandaprayag, then to Ghat",
+    "Ghat to Sitel and Sutol",
+    "On foot by Lata Kopri and Chandaniya Ghat to base camp. This is the approach named on the open list."
+   ]
+  },
+  "history": [
+   {
+    "date": "1907-06-12",
+    "text": "Tom Longstaff, the brothers Alexis and Henri Brocherel and Karbir Burathoki reach the top. It is the first summit above 7,000 m ever climbed.",
+    "kind": "climb"
+   },
+   {
+    "date": "1933",
+    "text": "Peter Oliver makes the second ascent.",
+    "kind": "climb"
+   },
+   {
+    "date": "1951-06-23",
+    "text": "Gurdial Singh and Roy Greenwood reach the top, an early landmark for Indian mountaineering.",
+    "kind": "climb"
+   },
+   {
+    "date": "1976-05-15",
+    "text": "A Yugoslav team climbs the mountain from the south.",
+    "kind": "climb"
+   },
+   {
+    "date": "1987",
+    "text": "A Yugoslav expedition makes the first traverse of all three summits. Two members fly from the top by paraglider.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "The 1907 climb is often noted for an early trial of bottled oxygen on a big mountain.",
+   "It stayed the highest summit climbed until Pauhunri in 1911."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Trisul",
+    "url": "https://en.wikipedia.org/wiki/Trisul"
+   },
+   {
+    "title": "Immigration and Foreigners Order, 2025 (list of open peaks)",
+    "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ "satopanth": {
+  "status": "open",
+  "statusText": "On the government list of peaks open to foreign teams. A permit through the Indian Mountaineering Foundation (IMF) and a liaison officer are still required.",
+  "name": "Usually read as “the path of truth”.",
+  "routes": [
+   {
+    "name": "North-east ridge",
+    "kind": "ridge",
+    "bearing": 40,
+    "km": 3.0,
+    "first": "1947",
+    "note": "The usual route. Its best-known passage is a narrow snow edge, the knife ridge, at about 6,500 m.",
+    "standard": true
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Gangotri",
+    30.994,
+    78.941
+   ],
+   "stops": [
+    [
+     "Rishikesh",
+     30.103,
+     78.294
+    ],
+    [
+     "Uttarkashi",
+     30.727,
+     78.445
+    ],
+    [
+     "Gangotri",
+     30.994,
+     78.941
+    ],
+    [
+     "Gaumukh",
+     30.926,
+     79.081
+    ]
+   ],
+   "legs": [
+    "Road from Rishikesh by Uttarkashi to Gangotri",
+    "On foot to Gaumukh, the snout of the Gangotri Glacier",
+    "On to Nandanvan and up the glacier to base camp. Gangotri National Park needs its own permit."
+   ]
+  },
+  "history": [
+   {
+    "date": "1933",
+    "text": "Marco Pallis leads a team that looks at the mountain. Colin Kirkus and Charles Warren climb a nearby peak, now known as Bhagirathi III, in alpine style.",
+    "kind": "explore"
+   },
+   {
+    "date": "1947-08-01",
+    "text": "André Roch, René Dittert, Alexandre Graven and Alfred Sutter make the first ascent, two weeks before India’s independence.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "It is the second-highest peak in Gangotri National Park, after Chaukhamba I.",
+   "Sources give 7,075 m or 7,084 m."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Satopanth",
+    "url": "https://en.wikipedia.org/wiki/Satopanth"
+   },
+   {
+    "title": "Immigration and Foreigners Order, 2025 (list of open peaks)",
+    "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ "nun": {
+  "status": "open",
+  "statusText": "On the government list of peaks open to foreign teams. A permit through the Indian Mountaineering Foundation (IMF) and a liaison officer are still required.",
+  "name": null,
+  "routes": [
+   {
+    "name": "West ridge",
+    "kind": "ridge",
+    "bearing": 275,
+    "km": 3.0,
+    "first": "1953",
+    "note": "The standard line, on glacier, snow and ice. Base camp is at about 4,600 m.",
+    "standard": true
+   },
+   {
+    "name": "North-west face",
+    "kind": "face",
+    "bearing": 315,
+    "km": 2.4,
+    "first": "1976",
+    "note": "Climbed by seven members of a Czech team led by F. Čejka on 27 and 28 October.",
+    "standard": false
+   },
+   {
+    "name": "East ridge",
+    "kind": "ridge",
+    "bearing": 90,
+    "km": 2.4,
+    "first": "1981",
+    "note": "Steve Berry and friends made the first British ascent of Nun this way.",
+    "standard": false
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Panikhar",
+    34.12,
+    75.95
+   ],
+   "stops": [
+    [
+     "Leh",
+     34.164,
+     77.585
+    ],
+    [
+     "Kargil",
+     34.557,
+     76.126
+    ],
+    [
+     "Sankoo",
+     34.29,
+     75.96
+    ],
+    [
+     "Panikhar",
+     34.12,
+     75.95
+    ]
+   ],
+   "legs": [
+    "Road from Leh or Srinagar to Kargil",
+    "Road up the Suru valley by Sankoo to Panikhar and Tangol",
+    "On foot to base camp"
+   ]
+  },
+  "history": [
+   {
+    "date": "1903",
+    "text": "Henrik Sillem reaches about 6,400 m on Nun.",
+    "kind": "explore"
+   },
+   {
+    "date": "1913",
+    "text": "Mario Piacenza’s Italian team climbs neighbouring Kun.",
+    "kind": "climb"
+   },
+   {
+    "date": "1953-08-28",
+    "text": "Claude Kogan and Pierre Vittoz make the first ascent, on an expedition led by Bernard Pierre.",
+    "kind": "climb"
+   },
+   {
+    "date": "1976-10-28",
+    "text": "A Czech team completes the north-west face.",
+    "kind": "climb"
+   },
+   {
+    "date": "2022-08-20",
+    "text": "The Indian Air Force lifts an Italian climber with mountain sickness off the massif.",
+    "kind": "event"
+   }
+  ],
+  "trivia": [
+   "Claude Kogan was one of the leading women climbers of her time.",
+   "Pierre Vittoz was a missionary in Ladakh.",
+   "The rocks around the massif are rich in garnets."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nun Kun",
+    "url": "https://en.wikipedia.org/wiki/Nun_Kun"
+   },
+   {
+    "title": "Immigration and Foreigners Order, 2025 (list of open peaks)",
+    "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ "chaukhamba-i": {
+  "status": "open",
+  "statusText": "On the government list of peaks open to foreign teams. A permit through the Indian Mountaineering Foundation (IMF) and a liaison officer are still required.",
+  "name": "“Four pillars”, for its four summits.",
+  "routes": [
+   {
+    "name": "North-east face",
+    "kind": "face",
+    "bearing": 45,
+    "km": 3.0,
+    "first": "1952",
+    "note": "The line of the first ascent, from the Bhagirathi Kharak Glacier.",
+    "standard": true
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Mana",
+    30.772,
+    79.495
+   ],
+   "stops": [
+    [
+     "Rishikesh",
+     30.103,
+     78.294
+    ],
+    [
+     "Joshimath",
+     30.555,
+     79.565
+    ],
+    [
+     "Badrinath",
+     30.744,
+     79.493
+    ],
+    [
+     "Mana",
+     30.772,
+     79.495
+    ]
+   ],
+   "legs": [
+    "Road from Rishikesh by Joshimath and Badrinath to Mana village",
+    "On foot to base camp. This is the approach named on the open list."
+   ]
+  },
+  "history": [
+   {
+    "date": "1938",
+    "text": "A first attempt fails. Another follows in 1939.",
+    "kind": "explore"
+   },
+   {
+    "date": "1952-06-13",
+    "text": "Lucien George and Victor Russenberger, Swiss members of a French expedition, make the first ascent.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "It is the highest peak around the Gangotri Glacier.",
+   "The official open list prints its height as 7,886 m, which looks like a typing error for a figure near 7,138 m."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Chaukhamba",
+    "url": "https://en.wikipedia.org/wiki/Chaukhamba"
+   },
+   {
+    "title": "Immigration and Foreigners Order, 2025 (list of open peaks)",
+    "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ "dunagiri": {
+  "status": "open",
+  "statusText": "On the government list of peaks open to foreign teams. A permit through the Indian Mountaineering Foundation (IMF) and a liaison officer are still required. The peak borders Nanda Devi National Park, so ask which approaches are allowed.",
+  "name": "Linked with Dronagiri, the mountain of the healing herb Sanjeevani in the Ramayana.",
+  "routes": [
+   {
+    "name": "South-west ridge",
+    "kind": "ridge",
+    "bearing": 225,
+    "km": 3.0,
+    "first": "1939",
+    "note": "The line of the first ascent and the usual route, on rock, snow and ice.",
+    "standard": true
+   },
+   {
+    "name": "South-east buttress",
+    "kind": "ridge",
+    "bearing": 140,
+    "km": 2.4,
+    "first": "1975",
+    "note": "Joe Tasker and Dick Renshaw climbed it as a team of two. It is a milestone in light, alpine-style climbing.",
+    "standard": false
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Jumma",
+    30.6,
+    79.8
+   ],
+   "stops": [
+    [
+     "Rishikesh",
+     30.103,
+     78.294
+    ],
+    [
+     "Joshimath",
+     30.555,
+     79.565
+    ],
+    [
+     "Jumma",
+     30.6,
+     79.8
+    ]
+   ],
+   "legs": [
+    "Road from Rishikesh to Joshimath",
+    "Road up the Dhauliganga valley towards Malari",
+    "Ask the IMF for the approach now in use. The open list names no route."
+   ]
+  },
+  "history": [
+   {
+    "date": "1939-07-05",
+    "text": "André Roch, Fritz Steuri and David Zogg make the first ascent.",
+    "kind": "climb"
+   },
+   {
+    "date": "1975",
+    "text": "Joe Tasker and Dick Renshaw climb the south-east buttress.",
+    "kind": "climb"
+   },
+   {
+    "date": "1978",
+    "text": "Tim Macartney-Snape reaches the top on the first Australian Himalayan expedition. Lincoln Hall climbs high with him.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "It stands at the north-west corner of the wall around Nanda Devi."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Dunagiri",
+    "url": "https://en.wikipedia.org/wiki/Dunagiri_(mountain)"
+   },
+   {
+    "title": "Immigration and Foreigners Order, 2025 (list of open peaks)",
+    "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ "kedarnath": {
+  "status": "open",
+  "statusText": "On the government list of peaks open to foreign teams. A permit through the Indian Mountaineering Foundation (IMF) and a liaison officer are still required.",
+  "name": null,
+  "routes": [
+   {
+    "name": "North-west flank, by Kedarnath Dome",
+    "kind": "ridge",
+    "bearing": 325,
+    "km": 3.4,
+    "first": "1947",
+    "note": "A fairly gentle snow route over Kedarnath Dome, also popular with ski climbers in spring.",
+    "standard": true
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Gangotri",
+    30.994,
+    78.941
+   ],
+   "stops": [
+    [
+     "Rishikesh",
+     30.103,
+     78.294
+    ],
+    [
+     "Uttarkashi",
+     30.727,
+     78.445
+    ],
+    [
+     "Gangotri",
+     30.994,
+     78.941
+    ],
+    [
+     "Gaumukh",
+     30.926,
+     79.081
+    ]
+   ],
+   "legs": [
+    "Road from Rishikesh by Uttarkashi to Gangotri",
+    "On foot to Gaumukh, then to Tapovan",
+    "On to base camp below Kedarnath Dome. Gangotri National Park needs its own permit."
+   ]
+  },
+  "history": [
+   {
+    "date": "1947",
+    "text": "A Swiss team led by André Roch climbs Kedarnath and Kedarnath Dome.",
+    "kind": "climb"
+   },
+   {
+    "date": "1989",
+    "text": "Attila Ozsváth’s Hungarian team climbs the east face of Kedarnath Dome, about sixty pitches of very hard climbing.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "It is the highest peak on the south side of the Gangotri Glacier.",
+   "Sources give heights from 6,940 m to 6,968 m."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kedarnath",
+    "url": "https://en.wikipedia.org/wiki/Kedarnath_(mountain)"
+   },
+   {
+    "title": "Immigration and Foreigners Order, 2025 (list of open peaks)",
+    "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ "panchchuli-ii": {
+  "status": "open",
+  "statusText": "On the government list of peaks open to foreign teams. A permit through the Indian Mountaineering Foundation (IMF) and a liaison officer are still required.",
+  "name": "“Five hearths”, on which the Pandavas are said to have cooked their last meal.",
+  "routes": [
+   {
+    "name": "South-west ridge",
+    "kind": "ridge",
+    "bearing": 225,
+    "km": 2.8,
+    "first": "1973",
+    "note": "The line of the first ascent, from the Balati Plateau.",
+    "standard": true
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Munsiyari",
+    30.067,
+    80.238
+   ],
+   "stops": [
+    [
+     "Haldwani",
+     29.218,
+     79.513
+    ],
+    [
+     "Almora",
+     29.597,
+     79.659
+    ],
+    [
+     "Munsiyari",
+     30.067,
+     80.238
+    ]
+   ],
+   "legs": [
+    "Road from Haldwani or Kathgodam by Almora to Munsiyari",
+    "On foot by the Uttari Balati Glacier to the Balati Plateau",
+    "The eastern side is reached from Dharchula and the Darma valley."
+   ]
+  },
+  "history": [
+   {
+    "date": "1972",
+    "text": "An ITBP team led by Hukam Singh climbs Panchchuli I.",
+    "kind": "climb"
+   },
+   {
+    "date": "1973-05-26",
+    "text": "An ITBP team led by Mahendra Singh makes the first ascent of Panchchuli II.",
+    "kind": "climb"
+   },
+   {
+    "date": "1992",
+    "text": "An Indian and British team led by Chris Bonington and Harish Kapadia climbs Panchchuli V. Stephen Venables is badly hurt on the way down and is rescued by the Indian Air Force.",
+    "kind": "event"
+   }
+  ],
+  "trivia": [
+   "It is the highest peak that lies wholly in Kumaon.",
+   "The five summits are numbered from north-west to south-east."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Panchachuli",
+    "url": "https://en.wikipedia.org/wiki/Panchchuli"
+   },
+   {
+    "title": "Immigration and Foreigners Order, 2025 (list of open peaks)",
+    "url": "https://raachotrekkers.com//wp-content/uploads/2026/03/Peak-Climbing-Permit-For-Foreign-Citizens-IMF.pdf"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ "saser-kangri-i": {
+  "status": "restricted",
+  "statusText": "In the eastern Karakoram, close to disputed borders. Foreigners can climb here only as part of a joint expedition with an Indian leader. Ask the IMF before you plan anything.",
+  "name": null,
+  "routes": [
+   {
+    "name": "South-east side",
+    "kind": "ridge",
+    "bearing": 135,
+    "km": 3.0,
+    "first": "1973",
+    "note": "The first ascent came from the North Shukpa Kunchang Glacier after a long approach up the Shyok valley.",
+    "standard": false
+   },
+   {
+    "name": "West side",
+    "kind": "ridge",
+    "bearing": 270,
+    "km": 3.0,
+    "first": "1987",
+    "note": "Attempts from the Nubra valley failed from 1922 to 1970. An Indian and British team succeeded in 1987.",
+    "standard": true
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Panamik",
+    34.78,
+    77.54
+   ],
+   "stops": [
+    [
+     "Leh",
+     34.164,
+     77.585
+    ],
+    [
+     "Diskit",
+     34.54,
+     77.56
+    ],
+    [
+     "Panamik",
+     34.78,
+     77.54
+    ]
+   ],
+   "legs": [
+    "Road from Leh over Khardung La to the Nubra valley",
+    "On foot from the valley to the glaciers on the west side. Permits for the area are needed."
+   ]
+  },
+  "history": [
+   {
+    "date": "1909",
+    "text": "Tom Longstaff, Arthur Neve and A. M. Slingsby explore the area.",
+    "kind": "explore"
+   },
+   {
+    "date": "1973-06-05",
+    "text": "Dawa Norbu, Da Tenzing, Nima Tenzing and Thondup of the ITBP make the first ascent.",
+    "kind": "climb"
+   },
+   {
+    "date": "1987",
+    "text": "An Indian and British team climbs the west side and makes the first ascent of Saser Kangri IV.",
+    "kind": "climb"
+   },
+   {
+    "date": "2011-08-24",
+    "text": "Mark Richey, Steve Swenson and Freddie Wilkinson climb neighbouring Saser Kangri II East, then thought to be the second-highest unclimbed mountain in the world.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "The 2011 climb of Saser Kangri II won a Piolet d’Or."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Saser Kangri",
+    "url": "https://en.wikipedia.org/wiki/Saser_Kangri"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ "mamostong-kangri": {
+  "status": "restricted",
+  "statusText": "In the eastern Karakoram, close to disputed borders. Foreigners can climb here only as part of a joint expedition with an Indian leader. Ask the IMF before you plan anything.",
+  "name": null,
+  "routes": [
+   {
+    "name": "East ridge, by Mamostong Col",
+    "kind": "ridge",
+    "bearing": 80,
+    "km": 2.8,
+    "first": "1984",
+    "note": "The line used by most teams. It climbs the Mamostong Glacier to a col, then the east or north-east ridge. Sources use both names.",
+    "standard": true
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Panamik",
+    34.78,
+    77.54
+   ],
+   "stops": [
+    [
+     "Leh",
+     34.164,
+     77.585
+    ],
+    [
+     "Diskit",
+     34.54,
+     77.56
+    ],
+    [
+     "Panamik",
+     34.78,
+     77.54
+    ]
+   ],
+   "legs": [
+    "Road from Leh over Khardung La to the Nubra valley",
+    "On foot to the Mamostong Glacier. The approach is described as complicated. Permits for the area are needed."
+   ]
+  },
+  "history": [
+   {
+    "date": "1907",
+    "text": "Arthur Neve and D. G. Oliver explore the area.",
+    "kind": "explore"
+   },
+   {
+    "date": "1984-09-13",
+    "text": "An Indian and Japanese team makes the first ascent: N. Yamada, K. Yoshida, R. Sharma, P. Das, H. Chauhan and N. Purohit.",
+    "kind": "climb"
+   },
+   {
+    "date": "1992",
+    "text": "A women’s team led by Bachendri Pal climbs it in training for Everest.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "Its survey name is K35."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mamostong Kangri",
+    "url": "https://en.wikipedia.org/wiki/Mamostong_Kangri"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ "rimo-i": {
+  "status": "restricted",
+  "statusText": "In the eastern Karakoram, close to disputed borders. Foreigners can climb here only as part of a joint expedition with an Indian leader. Ask the IMF before you plan anything.",
+  "name": "“The striped mountain”.",
+  "routes": [
+   {
+    "name": "South face to south-west ridge",
+    "kind": "ridge",
+    "bearing": 215,
+    "km": 2.8,
+    "first": "1988",
+    "note": "The only route climbed, with about 1,500 m of technical ground above Ibex Col.",
+    "standard": true
+   }
+  ],
+  "access": {
+   "roadhead": [
+    "Panamik",
+    34.78,
+    77.54
+   ],
+   "stops": [
+    [
+     "Leh",
+     34.164,
+     77.585
+    ],
+    [
+     "Diskit",
+     34.54,
+     77.56
+    ],
+    [
+     "Panamik",
+     34.78,
+     77.54
+    ]
+   ],
+   "legs": [
+    "Road from Leh over Khardung La to the Nubra valley",
+    "On foot past the Siachen area, which the army controls"
+   ]
+  },
+  "history": [
+   {
+    "date": "1978",
+    "text": "A Japanese team makes the first attempts.",
+    "kind": "explore"
+   },
+   {
+    "date": "1985-07-14",
+    "text": "Dave Wilkinson and Jim Fotheringham climb Rimo III on an expedition led by Harish Kapadia.",
+    "kind": "climb"
+   },
+   {
+    "date": "1988",
+    "text": "Hukam Singh and Yoshio Ogata lead the first ascent of Rimo I.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "The first ascent may still be the only one."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Rimo I",
+    "url": "https://en.wikipedia.org/wiki/Rimo_I"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ "saltoro-kangri": {
+  "status": "restricted",
+  "statusText": "In a military zone beside the Siachen Glacier, on the line between Indian and Pakistani forces. It is not open for ordinary climbing.",
+  "name": null,
+  "routes": [
+   {
+    "name": "South-east ridge",
+    "kind": "ridge",
+    "bearing": 135,
+    "km": 3.0,
+    "first": "1962",
+    "note": "Tried in 1935 and climbed in 1962.",
+    "standard": true
+   }
+  ],
+  "access": null,
+  "history": [
+   {
+    "date": "1935",
+    "text": "James Waller and John Hunt lead an attempt. Hunt and Rowland Brotherhood turn back at about 7,470 m.",
+    "kind": "explore"
+   },
+   {
+    "date": "1962-07-24",
+    "text": "A. Saito, Y. Takamura and R. A. Bashir make the first ascent on a Japanese and Pakistani expedition.",
+    "kind": "climb"
+   },
+   {
+    "date": "1981",
+    "text": "An Indian Army team led by Colonel Narendra Kumar makes the second ascent.",
+    "kind": "climb"
+   },
+   {
+    "date": "1984",
+    "text": "The Siachen conflict begins on the glacier below.",
+    "kind": "event"
+   }
+  ],
+  "trivia": [
+   "Early surveyors called it Peak 36.",
+   "John Hunt later led the 1953 expedition that first climbed Everest."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Saltoro Kangri",
+    "url": "https://en.wikipedia.org/wiki/Saltoro_Kangri"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ "pauhunri": {
+  "status": "restricted",
+  "statusText": "On the border between Sikkim and Tibet, in a restricted area. Ask the IMF before you plan anything.",
+  "name": null,
+  "routes": [],
+  "access": null,
+  "history": [
+   {
+    "date": "1911",
+    "text": "Alexander Kellas climbs it with two Sherpas, recorded only as “Sony” and “Tuny’s brother”.",
+    "kind": "climb"
+   },
+   {
+    "date": "1945-09",
+    "text": "Wilfrid Noyce makes a later ascent.",
+    "kind": "climb"
+   },
+   {
+    "date": "1949-06",
+    "text": "Robert Walter, a headmaster from Pondicherry, makes the third ascent.",
+    "kind": "climb"
+   }
+  ],
+  "trivia": [
+   "Later measurements showed that it was the highest summit climbed from 1911 to 1928, though nobody knew it then.",
+   "The Teesta River rises here."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Pauhunri",
+    "url": "https://en.wikipedia.org/wiki/Pauhunri"
+   }
+  ],
+  "checked": "2026-12-26"
+ }
+}
