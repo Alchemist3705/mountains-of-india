@@ -69,6 +69,22 @@ ck('anaimalai',['Anaimalai Hills'],1,facts=['Anamudi, 2,695 m, is the highest po
 ck('palani',['Palani Hills'],1,facts=['Vandaravu is the highest peak.','Kodaikanal lies in a basin at about 2,195 m.'])
 ck('cardamom',['Periyar National Park'],0,facts=['The Periyar tiger reserve is here. Its lake was formed by the Mullaperiyar Dam in 1895.','Kottamala, 2,019 m, is the southernmost peak in India above 2,000 m.'])
 ck('agasthyamalai',['Agasthyamala'],1,facts=['Agasthyamala, 1,868 m, is the main peak.','It is known for medicinal plants, and became a UNESCO biosphere reserve in 2016.'])
+# Eastern Ghats
+ck('similipal',['Simlipal National Park'],1,text='A forested massif in Mayurbhanj district.',facts=['Khairiburu and Meghasani, both a little above 1,150 m, are the highest peaks.','This tiger reserve is known for its rare dark-striped tigers, which look almost black.','Barehipani Falls drops 217 m.'])
+ck('garhjat',['Garhjat Range'],1,text='Hills of northern Odisha, on average about 900 m high.',facts=['Malayagiri is one of its main peaks.','They run from the coastal plain towards Jharkhand and Chhattisgarh.'])
+ck('kandhamal',['Mahendragiri (Odisha)','Daringbadi'],0,facts=['Mahendragiri, 1,501 m, is a sacred mountain. By tradition Parashurama lives there.','Daringbadi, at about 915 m, is a cool hill town where winter nights can drop below freezing.'])
+ck('niyamgiri-koraput',['Deomali (mountain)','Niyamgiri'],1,text='High hills of south-west Odisha.',facts=['Deomali, 1,672 m, is the highest peak in the state.','Niyamgiri is sacred to the Dongria Kondh people. In 2013 their village councils voted against a bauxite mine, and mining there was banned in 2014.'])
+ck('araku-madugula',['Arma Konda','Borra Caves'],0,facts=['Arma Konda, 1,680 m, is the highest peak in Andhra Pradesh. Survey of India maps call it Sitamma Konda.','Borra Caves, about 80 m deep, are cut into limestone here.'])
+ck('papikonda',['Papikonda National Park'],0,facts=['Papikonda became a national park in 2008. Tigers, leopards and gaur live there.'])
+ck('nallamala',['Nallamala Hills'],1,text='A forested range of about 430 km between the Krishna and Pennar rivers.',facts=['The old Shiva temple of Srisailam stands by the Krishna here.','Much of the forest is a tiger reserve.','The Chenchu people have long lived in these hills.'])
+ck('erramala',['Erramala','Belum Caves'],0,text='Low hills of Kurnool and Nandyal districts, west of the Nallamala.',facts=['Belum Caves, 3.2 km long, are the second-longest cave system in India.'])
+ck('velikonda',['Velikonda Range'],0,text='A low range in the south-east of Andhra Pradesh.',facts=['It lies inland from the Nellore coast.'])
+ck('seshachalam',['Seshachalam Hills'],1,text='Hills of sandstone, shale and limestone around Tirupati.',facts=['Tirumala, a great place of pilgrimage, stands on them.','Their seven peaks are said to be the seven hoods of the serpent Shesha.','Red sanders trees grow here. The hills became a biosphere reserve in 2010.'])
+ck('javadi',['Javadi Hills'],1,text='Hills of Vellore, Tirupattur and Tiruvannamalai districts.',facts=['The Kavalur observatory stands in these hills.','Most people here belong to the Malayali tribal community.'])
+ck('shevaroy',['Shevaroy Hills'],1,facts=['Yercaud is the main town.','Solaikaradu, about 1,620 m, is its highest peak.'])
+ck('kalrayan',['Kalrayan Hills'],0,text='Wide hills on the border of Salem and Kallakurichi districts.',facts=['The Kalrayan Hills cover about 1,095 sq km.','Most people here belong to the Malayali tribal community.'])
+ck('kolli-pachaimalai',['Kolli Hills'],0,facts=['The Kolli Hills rise to about 1,300 m in Namakkal district.','Agaya Gangai falls drops near the Arappaleeswarar temple.'])
+ck('melagiri',['Hogenakkal Falls'],0,facts=['Hogenakkal falls, on the Kaveri, lie on the border of Tamil Nadu and Karnataka.'])
 TWICE={'Mulainagiri','Agastya Malai','Jhanda Malai','Kanchanjangha','Leo Pargial',"P'ao-han-li Shan",'Chur'} # second names for a peak already listed
 for x in d: x['top']=[t for t in x['top'] if t[1] not in TWICE]
 f.write_text(json.dumps(d,ensure_ascii=False,indent=1));print(sum('checked' in x for x in d),'checked')
