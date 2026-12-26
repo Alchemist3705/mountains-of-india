@@ -1,0 +1,15 @@
+name: India elevation
+on: { push: { branches: [terrain-check], paths: ['tools/elevation.py', '.github/workflows/elevation.yml'] } }
+permissions: { contents: write }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install rasterio pillow numpy && time python tools/elevation.py && ls -la elevation.webp
+      - run: |
+          git config user.name build; git config user.email noreply@anthropic.com
+          git checkout --orphan india-elevation && git rm -rfq --cached . && git add -f elevation.webp && git commit -qm "India elevation grid" && git push -f origin india-elevation
