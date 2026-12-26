@@ -6,7 +6,7 @@ const H = ((merc(38) - merc(5)) / ((33 * Math.PI) / 180)) * 1000;
 const xy = ([lon, lat]: [number, number]) => [((lon - 66) / 33) * 1000, ((merc(38) - merc(lat)) / (merc(38) - merc(5))) * H];
 export default function StaticMap({ pins, joined, whole }: { pins: Pin[]; joined?: boolean; whole?: boolean }) {
   const p = pins.map(x => xy(x.at)), xs = p.map(q => q[0]), ys = p.map(q => q[1]);
-  const w = whole ? 1000 : Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys), 40) * 1.7, cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2, u = w / 100;
+  const w = whole ? 1000 : Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys), joined ? 40 : 130) * 1.7, cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2, u = w / 100;
   const used: number[][] = [];
   const names = pins.map((x, i) => { // first free side for each name
     const len = x.name.length * u * 1.75; for (const [dx, dy] of [[u * 2, u], [-len - u * 2, u], [-len / 2, -u * 2], [-len / 2, u * 4.4]]) { const b = [p[i][0] + dx, p[i][1] + dy - u * 3, p[i][0] + dx + len, p[i][1] + dy + u]; if (!used.some(o => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1])) { used.push(b); return [b[0], p[i][1] + dy]; } } return null; });
