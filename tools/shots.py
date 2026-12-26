@@ -12,5 +12,9 @@ with sync_playwright() as p:
         print('AT',n,c.url);c.close()
     def tap(c):
         s=c.locator('.stage').bounding_box();c.mouse.click(s['x']+s['width']*.5,s['y']+s['height']*.62);c.wait_for_timeout(12000)
-    go('hill','hill/?id=o8357790363');go('near','near/?n=Bhandardara&x=73.756&y=19.555');go('sub','subrange/gangotri/');go('sub2','subrange/nilgiri/',act=tap);go('phone','near/?n=Munsiyari&x=80.238&y=30.067',390,800,has_touch=True,is_mobile=True)
-    for s in('mamostong-kangri','kun','satopanth','deo-tibba','chaukhamba-i','kamet','stok-kangri'): go(s,f'peak/{s}/',wait=10000)
+    for u in('gangotri','saltoro','dhauladhar','nilgiri'): go(u,f'subrange/{u}/',wait=16000)
+    def zoom(c):
+        q=c.locator('.stage').bounding_box();c.mouse.move(q['x']+q['width']*.5,q['y']+q['height']*.5)
+        for _ in range(4): c.mouse.wheel(0,-300);c.wait_for_timeout(500)
+        c.wait_for_timeout(12000)
+    go('close','subrange/gangotri/',wait=12000,act=zoom);go('phone','subrange/nanda-devi-group/',390,800,wait=16000,has_touch=True,is_mobile=True);go('big','range/western-himalaya/',wait=12000)
