@@ -1,16 +1,17 @@
 'use client';
-import maplibregl, { canDraw, NO_3D } from '@/lib/map';
+import maplibregl, { canDraw } from '@/lib/map';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { useRouter } from 'next/navigation';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import StaticMap from '@/components/StaticMap';
 import { BASE, metres, peaks, ranges } from '@/lib/data';
 
 const EDGE: [[number, number], [number, number], [number, number], [number, number]] = [[66, 38], [99, 38], [99, 5], [66, 5]];
 
 export default function IndiaMap({ range }: { range?: string }) {
-  const box = useRef<HTMLDivElement>(null), router = useRouter();
+  const box = useRef<HTMLDivElement>(null), router = useRouter(), [flat, setFlat] = useState(false);
   useEffect(() => {
-    if (!canDraw()) { const p = document.createElement('p'); p.className = 'loading'; p.textContent = NO_3D; box.current!.replaceChildren(p); return; }
+    if (!canDraw()) { setFlat(true); return; }
     const r = ranges.find(x => x.slug === range);
     const map = new maplibregl.Map({
       container: box.current!, attributionControl: { compact: true }, maxZoom: 8.5, maxBounds: [[55, -4], [110, 44]],
@@ -54,5 +55,6 @@ export default function IndiaMap({ range }: { range?: string }) {
     map.on('move', declutter); map.on('load', declutter); map.on('resize', declutter); declutter();
     return () => map.remove();
   }, [range, router]);
+  if (flat) { const r = ranges.find(x => x.slug === range); return <StaticMap pins={peaks.filter(p => r ? p.range === range : p.lead).map(p => ({ name: p.name, at: [p.lon, p.lat] as [number, number], href: `/peak/${p.slug}/`, end: true }))} whole={!r} />; }
   return <div className="map" ref={box} role="region" aria-label="Map of India. Every peak shown is also in the list beside it." />;
 }

@@ -8,4 +8,4 @@ export default maplibregl;
 export function canDraw() {
   try { const c = document.createElement('canvas'), g = c.getContext('webgl2'); g?.getExtension('WEBGL_lose_context')?.loseContext(); return !!g; } catch { return false; }
 }
-export const NO_3D = 'This browser cannot draw 3D maps. Try another browser, or turn on hardware acceleration in its settings.';
+export const NO_3D = 'Still picture. This browser cannot draw 3D, so try Chrome or Safari on your phone to move around the mountain.';

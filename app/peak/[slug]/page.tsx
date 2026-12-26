@@ -5,14 +5,14 @@ import { Footer, Header } from '@/components/Chrome';
 import IndiaMap from '@/components/IndiaMap';
 import PeakList from '@/components/PeakList';
 import PeakView from '@/components/PeakView';
-import { BASE, distanceKm, metres, peaks, ranges } from '@/lib/data';
+import { BASE, distanceKm, metres, peaks, ranges, SITE } from '@/lib/data';
 import { climbing } from '@/lib/climbing';
 import Climb from '@/components/Climb';
 import { linesFor, terrainFor } from '@/lib/terrain';
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
 export const generateStaticParams = () => peaks.map(p => ({ slug: p.slug }));
-export async function generateMetadata({ params }: Props): Promise<Metadata> { const { slug } = await params, p = peaks.find(x => x.slug === slug)!; return { title: `${p.name}, ${metres(p.height)}`, description: `${p.name} in ${p.state}. ${p.summary}` }; }
+export async function generateMetadata({ params }: Props): Promise<Metadata> { const { slug } = await params, p = peaks.find(x => x.slug === slug)!; return { title: `${p.name}, ${metres(p.height)}`, description: `${p.name} in ${p.state}. ${p.summary}`, ...(terrainFor(slug) && { openGraph: { title: `${p.name}, ${metres(p.height)}`, description: 'Climbing lines, approach, permits and history, with a 3D view.', images: [`${SITE}/shots/${slug}.jpg`] } }) }; }
 export default async function PeakPage({ params }: Props) {
   const { slug } = await params, p = peaks.find(x => x.slug === slug)!, r = ranges.find(x => x.slug === p.range)!, terrain = terrainFor(slug), c = climbing[slug];
   const near = peaks.filter(x => x !== p).sort((a, b) => distanceKm(p, a) - distanceKm(p, b)).slice(0, 3);
@@ -22,7 +22,7 @@ export default async function PeakPage({ params }: Props) {
     <Header over /><div className="title"><h1>{p.name}</h1><p>{metres(p.height)}</p></div>
     {!terrain && <p className="note">{p.height > 5000 ? `Artwork, not ${p.name}. ` : ''}The 3D view of {p.name} is being prepared.</p>}
   </section>
-  <section className="pad two facts"><div><p className="story">{p.summary}</p><p><Link href={`/range/${r.slug}/`} className="more">Explore the {r.name}</Link></p></div>
+  <section id="about" className="pad two facts"><div><p className="story">{p.summary}</p><p><Link href={`/range/${r.slug}/`} className="more">Explore the {r.name}</Link></p></div>
     <dl><div><dt>State</dt><dd>{p.state}</dd></div><div><dt>Range</dt><dd>{r.name}</dd></div><div><dt>Position</dt><dd>{p.lat.toFixed(3)}° N, {p.lon.toFixed(3)}° E</dd></div>{p.firstClimbed && <div><dt>First climbed</dt><dd>{p.firstClimbed}</dd></div>}<div><dt>Rank in this atlas</dt><dd>{rank} of {peaks.length}</dd></div><div><dt>Height from</dt><dd>{p.heightSource}</dd></div></dl></section>
   {c ? <Climb peak={p} c={c} has3d={!!terrain && linesFor(slug).lines.length > 0} /> : p.height > 5000 && <section className="pad"><p className="soft">The climbing guide for {p.name} is still being researched.</p></section>}
   <section className="pad two facts"><div><h2>Nearby</h2><PeakList peaks={near} note={x => `${Math.round(distanceKm(p, x))} km away`} /></div><div><Ad topic={p.range} /></div></section>

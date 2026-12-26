@@ -1,18 +1,19 @@
 'use client';
-import maplibregl, { canDraw, NO_3D } from '@/lib/map';
+import maplibregl, { canDraw } from '@/lib/map';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import StaticMap from '@/components/StaticMap';
 import type { Stop } from '@/lib/climbing';
 import { BASE, type Peak } from '@/lib/data';
 /** Main stops from the plains to the mountain, on the relief map. */
 export default function ApproachMap({ peak, stops }: { peak: Peak; stops: Stop[] }) {
-  const box = useRef<HTMLDivElement>(null);
+  const box = useRef<HTMLDivElement>(null), [flat, setFlat] = useState(false);
   useEffect(() => {
-    if (!canDraw()) { const p = document.createElement('p'); p.className = 'loading'; p.textContent = NO_3D; box.current!.replaceChildren(p); return; }
+    if (!canDraw()) { setFlat(true); return; }
     const at = stops.map(s => [s[2], s[1]] as [number, number]), top: [number, number] = [peak.lon, peak.lat], all = [...at, top];
     const line = (c: [number, number][], foot: boolean) => ({ type: 'Feature' as const, properties: { foot }, geometry: { type: 'LineString' as const, coordinates: c } });
     const map = new maplibregl.Map({
-      container: box.current!, maxZoom: 10, cooperativeGestures: true, attributionControl: { compact: true },
+      container: box.current!, maxZoom: 10, cooperativeGestures: matchMedia('(pointer: fine)').matches, attributionControl: { compact: true },
       bounds: all.reduce((b, c) => b.extend(c), new maplibregl.LngLatBounds(top, top)), fitBoundsOptions: { padding: { top: 46, bottom: 46, left: 50, right: 120 } },
       style: { version: 8, sources: {
         relief: { type: 'image', url: `${BASE}/map/india.jpg`, coordinates: [[66, 38], [99, 38], [99, 5], [66, 5]] },
@@ -34,5 +35,6 @@ export default function ApproachMap({ peak, stops }: { peak: Peak; stops: Stop[]
     map.on('move', place); map.on('resize', place); map.on('load', place); place();
     return () => map.remove();
   }, [peak, stops]);
+  if (flat) return <div className="approach-map"><StaticMap pins={[...stops.map(s => ({ name: s[0], at: [s[2], s[1]] as [number, number] })), { name: peak.name, at: [peak.lon, peak.lat] as [number, number], end: true }]} joined /></div>;
   return <div className="approach-map"><div className="map" ref={box} role="region" aria-label={`Approach to ${peak.name}: ${stops.map(s => s[0]).join(', ')}`} /></div>;
 }
