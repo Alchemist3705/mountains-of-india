@@ -323,7 +323,51 @@
     "km": 3.6,
     "first": "1977",
     "note": "The only line from India. Colonel Narendra Kumar’s Indian Army team completed the spur that defeated Paul Bauer’s German teams in 1929 and 1931. Climbed only three times and now closed.",
-    "standard": false
+    "standard": false,
+    "camps": [
+     {
+      "name": "Base camp, Green Lake",
+      "height": 4940
+     },
+     {
+      "name": "Advance base",
+      "height": 5100
+     },
+     {
+      "name": "Camp 2",
+      "height": 5940
+     },
+     {
+      "name": "Camp 3",
+      "height": 6300
+     },
+     {
+      "name": "Camp 4",
+      "height": 6630
+     },
+     {
+      "name": "Camp 5",
+      "height": 7230
+     },
+     {
+      "name": "Camp 6",
+      "height": 7640
+     },
+     {
+      "name": "Camp 7, north ridge",
+      "height": 7990
+     }
+    ],
+    "campSource": {
+     "title": "the 1977 team’s report, American Alpine Journal",
+     "url": "https://americanalpineclub.org/publications/aaj/kanchenjunga-from-the-east/"
+    },
+    "via": [
+     [
+      60,
+      5.2
+     ]
+    ]
    },
    {
     "name": "South-west or Yalung face, Nepal",
@@ -332,7 +376,47 @@
     "km": 3.2,
     "first": "1955",
     "note": "The line of the first ascent and the first winter ascent.",
-    "standard": false
+    "standard": false,
+    "camps": [
+     {
+      "name": "Base camp",
+      "height": 5500
+     },
+     {
+      "name": "Camp 1",
+      "height": 6000
+     },
+     {
+      "name": "Camp 2",
+      "height": 6200
+     },
+     {
+      "name": "Camp 3",
+      "height": 6600
+     },
+     {
+      "name": "Camp 4",
+      "height": 7200
+     },
+     {
+      "name": "Camp 5",
+      "height": 7700
+     },
+     {
+      "name": "Camp 6, the Gangway",
+      "height": 8200
+     }
+    ],
+    "campSource": {
+     "title": "Wikipedia, 1955 British Kangchenjunga expedition",
+     "url": "https://en.wikipedia.org/wiki/1955_British_Kangchenjunga_expedition"
+    },
+    "via": [
+     [
+      215,
+      4.6
+     ]
+    ]
    },
    {
     "name": "North ridge, Nepal",
@@ -341,7 +425,43 @@
     "km": 3.0,
     "first": "1979",
     "note": "Climbed without bottled oxygen by Doug Scott, Peter Boardman and Joe Tasker.",
-    "standard": false
+    "standard": false,
+    "camps": [
+     {
+      "name": "Base camp, Pangpema",
+      "height": 5030
+     },
+     {
+      "name": "Camp 1",
+      "height": 5180
+     },
+     {
+      "name": "Camp 2",
+      "height": 5640
+     },
+     {
+      "name": "Camp 3, below the North Col",
+      "height": 6890
+     },
+     {
+      "name": "Camp 4, snow cave",
+      "height": 7440
+     },
+     {
+      "name": "Bivouac",
+      "height": 7920
+     }
+    ],
+    "campSource": {
+     "title": "Doug Scott’s 1979 report, American Alpine Journal",
+     "url": "https://americanalpineclub.org/publications/aaj/kangchenjunga-from-the-north/"
+    },
+    "via": [
+     [
+      335,
+      4.6
+     ]
+    ]
    }
   ],
   "access": {
@@ -1446,7 +1566,29 @@
     "km": 2.8,
     "first": "1988",
     "note": "The only route climbed, with about 1,500 m of technical ground above Ibex Col.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Advance base",
+      "height": 5040
+     },
+     {
+      "name": "Camp 1, below Ibex Col",
+      "height": 5960
+     },
+     {
+      "name": "Camp 2",
+      "height": 6750
+     },
+     {
+      "name": "Camp 3",
+      "height": 7000
+     }
+    ],
+    "campSource": {
+     "title": "the 1988 team’s report, American Alpine Journal",
+     "url": "http://publications.americanalpineclub.org/articles/12198923901/Asia-IndiaEastern-Karakoram-Rimo-I"
+    }
    }
   ],
   "access": {
@@ -1518,7 +1660,27 @@
     "km": 3.0,
     "first": "1962",
     "note": "Tried in 1935 and climbed in 1962.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Camp 3",
+      "height": 6000
+     },
+     {
+      "name": "Camp 4",
+      "height": 6400
+     }
+    ],
+    "campSource": {
+     "title": "the 1962 team’s report, Alpine Journal",
+     "url": "https://www.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%2073-80%20Shidei%20Saltoro%20Kangri.pdf"
+    },
+    "via": [
+     [
+      135,
+      5.0
+     ]
+    ]
    }
   ],
   "access": null,
@@ -2042,7 +2204,39 @@
     "km": 1.6,
     "first": "1979",
     "note": "The line of the first ascent and the easiest route, though it is technical all the way.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp",
+      "height": 4600
+     },
+     {
+      "name": "Advance base",
+      "height": 4800
+     },
+     {
+      "name": "Camp 1",
+      "height": 5600
+     },
+     {
+      "name": "Camp 2",
+      "height": 6200
+     },
+     {
+      "name": "Bivouac",
+      "height": 6600
+     }
+    ],
+    "campSource": {
+     "title": "a 1987 team’s report, American Alpine Journal",
+     "url": "http://publications.americanalpineclub.org/articles/12198823402/Asia-IndiaGarhwal-Thalay-Sagar"
+    },
+    "via": [
+     [
+      315,
+      3.6
+     ]
+    ]
    },
    {
     "name": "North face",
@@ -2051,7 +2245,27 @@
     "km": 1.3,
     "first": "Date to be checked",
     "note": "About 1,400 m of climbing through a loose band of shale near the top. Andrew Lindblade and Athol Whimp’s direct line won a Piolet d’Or.",
-    "standard": false
+    "standard": false,
+    "camps": [
+     {
+      "name": "Base camp, near Kedartal",
+      "height": 4740
+     },
+     {
+      "name": "Camp 1, foot of the face",
+      "height": 5600
+     }
+    ],
+    "campSource": {
+     "title": "a 1991 team’s report, American Alpine Journal",
+     "url": "https://publications.americanalpineclub.org/articles/12199223501/Asia-IndiaKumaon-and-Garhwal-Thalay-Sagar-North-Face"
+    },
+    "via": [
+     [
+      5,
+      3.0
+     ]
+    ]
    },
    {
     "name": "South-east ridge",
@@ -2137,7 +2351,35 @@
     "km": 2.2,
     "first": "1980",
     "note": "The line of the first ascent by a Japanese team, which fixed about 2,000 m of rope.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp, Nandanban",
+      "height": 4420
+     },
+     {
+      "name": "Advance base",
+      "height": 4700
+     },
+     {
+      "name": "Camp 1",
+      "height": 5650
+     },
+     {
+      "name": "Camp 2",
+      "height": 6360
+     }
+    ],
+    "campSource": {
+     "title": "the 1980 team’s report, American Alpine Journal",
+     "url": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-southeast-ridge/"
+    },
+    "via": [
+     [
+      135,
+      4.0
+     ]
+    ]
    },
    {
     "name": "West ridge",
@@ -2292,7 +2534,31 @@
     "km": 2.8,
     "first": "1936",
     "note": "The Lawan valley is the easiest way to the mountain and the side tried first.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp",
+      "height": 4570
+     },
+     {
+      "name": "Camp 2",
+      "height": 5430
+     },
+     {
+      "name": "Camp 3",
+      "height": 5730
+     }
+    ],
+    "campSource": {
+     "title": "the 1936 team’s report, Himalayan Journal",
+     "url": "https://www.himalayanclub.org/hj/10/5/the-ascent-of-nanda-kot-1936/"
+    },
+    "via": [
+     [
+      50,
+      4.6
+     ]
+    ]
    },
    {
     "name": "South face",
@@ -2623,7 +2889,31 @@
     "km": 2.8,
     "first": "1936",
     "note": "The north side, above the Zemu Glacier, was the way to the first ascent.",
-    "standard": true
+    "standard": true,
+    "camps": [
+     {
+      "name": "Base camp",
+      "height": 4600
+     },
+     {
+      "name": "Camp above the icefall",
+      "height": 5700
+     },
+     {
+      "name": "High camp",
+      "height": 6000
+     }
+    ],
+    "campSource": {
+     "title": "Karl Wien’s 1936 report, Himalayan Journal",
+     "url": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    },
+    "via": [
+     [
+      340,
+      5.0
+     ]
+    ]
    }
   ],
   "access": {
