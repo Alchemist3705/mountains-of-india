@@ -70,6 +70,7 @@
   "text": "The highest part of the Karakoram, with K2 and the Gasherbrum peaks around the Baltoro Glacier.",
   "facts": [
    "K2, 8,611 m, is the second-highest mountain in the world.",
+   "Three more peaks above 8,000 m stand beside the Baltoro Glacier.",
    "This area is under Pakistani control and claimed by India."
   ],
   "area": 9700,
@@ -125,7 +126,14 @@
   ],
   "districts": [
    "Leh"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Baltoro Muztagh",
+    "url": "https://en.wikipedia.org/wiki/Baltoro_Muztagh"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "saltoro",
@@ -150,10 +158,10 @@
     35.0
    ]
   ],
-  "text": "A steep, icy range on the west side of the Siachen Glacier.",
+  "text": "A steep, icy range on the south-west side of the Siachen Glacier.",
   "facts": [
    "Saltoro Kangri, 7,742 m, is its highest peak.",
-   "Soldiers have been posted along its crest since 1984."
+   "Indian soldiers have held its main peaks and passes since the 1980s."
   ],
   "area": 7000,
   "mean": 4710,
@@ -310,7 +318,14 @@
   ],
   "districts": [
    "Leh"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Saltoro Mountains",
+    "url": "https://en.wikipedia.org/wiki/Saltoro_Mountains"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "siachen-muztagh",
@@ -807,9 +822,10 @@
     35.0
    ]
   ],
-  "text": "A high, dry plateau with salt lakes, most of it above 4,800 m.",
+  "text": "A high, cold desert with salt lakes, about 4,300 m at its lowest point.",
   "facts": [
-   "This area is under Chinese control and claimed by India."
+   "The Himalaya and Karakoram keep the monsoon rain away.",
+   "Aksai Chin is under Chinese control and claimed by India. The Line of Actual Control runs near the Depsang Plains."
   ],
   "area": 29200,
   "mean": 5340,
@@ -966,7 +982,14 @@
   ],
   "districts": [
    "Leh"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Aksai Chin",
+    "url": "https://en.wikipedia.org/wiki/Aksai_Chin"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "ladakh-range",
@@ -995,10 +1018,10 @@
     33.3
    ]
   ],
-  "text": "A long, even range between the Indus and the Shyok.",
+  "text": "A long range of about 370 km between the Indus and the Shyok, with no single dominant peak.",
   "facts": [
    "Leh lies at its foot.",
-   "Khardung La crosses it on the way to Nubra."
+   "Khardung La is one of its main passes."
   ],
   "area": 25200,
   "mean": 4600,
@@ -1151,7 +1174,14 @@
   "districts": [
    "Leh",
    "Kargil"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ladakh Range",
+    "url": "https://en.wikipedia.org/wiki/Ladakh_Range"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "pangong-range",
@@ -1558,7 +1588,7 @@
   ],
   "text": "The main snow range between the Kashmir valley and Zanskar.",
   "facts": [
-   "Nun and Kun are its highest peaks.",
+   "Nun, 7,135 m, and Kun, 7,077 m, are its best-known peaks.",
    "Zoji La is the road pass from Kashmir to Ladakh."
   ],
   "area": 36100,
@@ -1723,7 +1753,18 @@
    "Ganderbal",
    "Pulwama",
    "Leh"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nun Kun",
+    "url": "https://en.wikipedia.org/wiki/Nun_Kun"
+   },
+   {
+    "title": "Wikipedia: Zoji La",
+    "url": "https://en.wikipedia.org/wiki/Zoji_La"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "pir-panjal",
@@ -1953,7 +1994,8 @@
   ],
   "text": "Steep granite peaks above the Chenab, known to climbers for hard routes.",
   "facts": [
-   "The Chenab runs in a deep gorge below."
+   "Granite is one of the main rocks here.",
+   "The Marusudar river drains the area and joins the Chenab near Kishtwar town."
   ],
   "area": 4500,
   "mean": 3760,
@@ -2111,7 +2153,14 @@
   "districts": [
    "Kishtwar",
    "Chamba"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kishtwar National Park",
+    "url": "https://en.wikipedia.org/wiki/Kishtwar_National_Park"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "dhauladhar",
@@ -2669,8 +2718,8 @@
   ],
   "text": "High peaks around the Parvati valley, east of Kullu and Manali.",
   "facts": [
-   "Deo Tibba and Indrasan are the best-known peaks.",
-   "The Great Himalayan National Park is a World Heritage Site."
+   "Deo Tibba, 6,001 m, and Indrasan, 6,221 m, are often climbed together.",
+   "The Great Himalayan National Park became a World Heritage Site in 2014."
   ],
   "area": 5900,
   "mean": 3870,
@@ -2830,7 +2879,18 @@
    "Lahaul and Spiti",
    "Shimla",
    "Kinnaur"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Deo Tibba",
+    "url": "https://en.wikipedia.org/wiki/Deo_Tibba"
+   },
+   {
+    "title": "Wikipedia: Great Himalayan National Park",
+    "url": "https://en.wikipedia.org/wiki/Great_Himalayan_National_Park"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "kinnaur-kailash",
@@ -2853,7 +2913,8 @@
   ],
   "text": "Peaks on both sides of the Sutlej gorge, sacred to people of Kinnaur.",
   "facts": [
-   "Kinner Kailash is a place of pilgrimage.",
+   "Kinner Kailash, about 6,050 m, is sacred to Hindus and to Buddhists of Kinnaur.",
+   "Jorkanden, 6,473 m, is the highest peak of the Kinner Kailash range.",
    "Reo Purgyil, 6,816 m, is the highest point in the state."
   ],
   "area": 6200,
@@ -3006,7 +3067,14 @@
    "Shimla",
    "Lahaul and Spiti",
    "Leh"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kinnaur Kailash",
+    "url": "https://en.wikipedia.org/wiki/Kinnaur_Kailash"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "shimla-hills",
@@ -3411,7 +3479,8 @@
   "text": "Peaks around the Gangotri Glacier, the source of the Bhagirathi.",
   "facts": [
    "Chaukhamba I, 7,138 m, is the highest.",
-   "Shivling and the Bhagirathi peaks stand above Tapovan."
+   "The glacier is about 30 km long. The river comes out of it at Gomukh.",
+   "The Tapovan meadow lies between Gomukh and Shivling."
   ],
   "area": 5700,
   "mean": 3990,
@@ -3572,7 +3641,14 @@
    "Chamoli",
    "Tehri Garhwal",
    "Kinnaur"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Gangotri Glacier",
+    "url": "https://en.wikipedia.org/wiki/Gangotri_Glacier"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "kamet-mana",
@@ -3593,10 +3669,10 @@
     30.75
    ]
   ],
-  "text": "High peaks near the border, north of Badrinath.",
+  "text": "High, remote peaks of Chamoli district, close to the Tibetan plateau.",
   "facts": [
-   "Kamet, 7,756 m, is the second-highest peak of Uttarakhand.",
-   "The Valley of Flowers lies on its southern side."
+   "Kamet, 7,756 m, is the second-highest peak of Garhwal, after Nanda Devi.",
+   "Abi Gamin, Mukut Parbat and Mana Peak stand around it, all above 7,000 m."
   ],
   "area": 2800,
   "mean": 4990,
@@ -3754,7 +3830,14 @@
   "districts": [
    "Chamoli",
    "Uttarkashi"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kamet",
+    "url": "https://en.wikipedia.org/wiki/Kamet"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "nanda-devi-group",
@@ -3969,9 +4052,10 @@
     30.1
    ]
   ],
-  "text": "The high range of eastern Kumaon, above Munsiyari and the Darma valley.",
+  "text": "The high range of eastern Kumaon, between the Gori and Darma valleys.",
   "facts": [
-   "Panchchuli II, 6,904 m, is its highest peak."
+   "Panchchuli II, 6,904 m, is the highest of the five Panchachuli peaks.",
+   "One story says the five peaks are the cooking hearths of the Pandavas."
   ],
   "area": 5000,
   "mean": 3950,
@@ -4123,7 +4207,14 @@
   ],
   "districts": [
    "Pithoragarh"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Panchachuli",
+    "url": "https://en.wikipedia.org/wiki/Panchachuli"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "kumaon-hills",
@@ -4144,9 +4235,10 @@
     29.5
    ]
   ],
-  "text": "Lower hills around Nainital, Almora and Pithoragarh.",
+  "text": "Lower hills around Almora and Bageshwar.",
   "facts": [
-   "Kausani, Binsar and Mukteshwar are known for views of the snow peaks."
+   "Kausani looks out on about 300 km of snow peaks, with Trisul, Nanda Devi and Panchachuli.",
+   "Zero Point is the highest place in Binsar and is known for its wide view."
   ],
   "area": 7600,
   "mean": 1450,
@@ -4308,7 +4400,18 @@
    "Bageshwar",
    "Chamoli",
    "Champawat"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kausani",
+    "url": "https://en.wikipedia.org/wiki/Kausani"
+   },
+   {
+    "title": "Wikipedia: Binsar",
+    "url": "https://en.wikipedia.org/wiki/Binsar"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "garhwal-hills",
@@ -4331,7 +4434,8 @@
   ],
   "text": "The middle hills between the plains and the snow peaks of Garhwal.",
   "facts": [
-   "Mussoorie stands on the first high ridge above Dehradun."
+   "Mussoorie stands in these hills at about 2,000 m, above the Doon valley.",
+   "Lal Tibba, about 2,275 m, is its highest point."
   ],
   "area": 8400,
   "mean": 1620,
@@ -4493,7 +4597,14 @@
    "Rudraprayag",
    "Uttarkashi",
    "Chamoli"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mussoorie",
+    "url": "https://en.wikipedia.org/wiki/Mussoorie"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "sivalik-west",
@@ -4916,7 +5027,7 @@
   "text": "The great snow group of west Sikkim.",
   "facts": [
    "Kangchenjunga, 8,586 m, is the third-highest mountain in the world.",
-   "The national park here is a World Heritage Site."
+   "The national park became a World Heritage Site in 2016, for both its nature and its culture."
   ],
   "area": 2200,
   "mean": 4370,
@@ -5067,7 +5178,14 @@
    "North Sikkim",
    "West Sikkim",
    "South Sikkim"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Khangchendzonga National Park",
+    "url": "https://en.wikipedia.org/wiki/Khangchendzonga_National_Park"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "dongkya",
@@ -5271,7 +5389,8 @@
   ],
   "text": "Green hills of tea and forest below the snow peaks.",
   "facts": [
-   "The Darjeeling Himalayan Railway is a World Heritage Site."
+   "The Darjeeling Himalayan Railway became a World Heritage Site in 1999.",
+   "Ghum, on that line, is about 2,258 m high."
   ],
   "area": 3800,
   "mean": 920,
@@ -5401,7 +5520,14 @@
    "Darjeeling",
    "South Sikkim",
    "East Sikkim"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Darjeeling Himalayan Railway",
+    "url": "https://en.wikipedia.org/wiki/Darjeeling_Himalayan_Railway"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "tawang-kameng",
