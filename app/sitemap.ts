@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
 import { peaks, ranges, SITE } from '@/lib/data';
+import { subranges } from '@/lib/subranges';
 export const dynamic = 'force-static';
-export default function sitemap(): MetadataRoute.Sitemap { return ['/', '/map/', '/peaks/', '/permits/', '/climbers/', '/data/', ...ranges.map(r => `/range/${r.slug}/`), ...peaks.map(p => `/peak/${p.slug}/`)].map(u => ({ url: SITE + u })); }
+export default function sitemap(): MetadataRoute.Sitemap { return ['/', '/map/', '/peaks/', '/permits/', '/climbers/', '/ranges/', '/near/', '/data/', ...ranges.map(r => `/range/${r.slug}/`), ...subranges.map(s => `/subrange/${s.slug}/`), ...peaks.map(p => `/peak/${p.slug}/`)].map(u => ({ url: SITE + u })); }

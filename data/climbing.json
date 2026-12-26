@@ -194,8 +194,8 @@
     },
     "via": [
      [
-      72,
-      3.2
+      80,
+      5.4
      ]
     ]
    },
@@ -459,7 +459,13 @@
     "campSource": {
      "title": "Himalayan Journal 36",
      "url": "https://www.himalayanclub.org/hj/36/13/twenty-eight-days-of-trisul/"
-    }
+    },
+    "via": [
+     [
+      50,
+      5.6
+     ]
+    ]
    },
    {
     "name": "South ridge",
@@ -605,7 +611,13 @@
     "campSource": {
      "title": "Bikat Adventures",
      "url": "https://bikatadventures.com/Home/Itinerary/Mt-Satopanth-Peak-Expedition"
-    }
+    },
+    "via": [
+     [
+      25,
+      5.4
+     ]
+    ]
    }
   ],
   "access": {
@@ -705,7 +717,13 @@
     "campSource": {
      "title": "Bikat Adventures",
      "url": "https://bikatadventures.com/Home/Blog/mt-nun-who-is-this-trek-meant-for"
-    }
+    },
+    "via": [
+     [
+      285,
+      4.9
+     ]
+    ]
    },
    {
     "name": "North-west face",
@@ -839,7 +857,13 @@
     "campSource": {
      "title": "American Alpine Journal, 1953",
      "url": "https://publications.americanalpineclub.org/articles/12195358102"
-    }
+    },
+    "via": [
+     [
+      45,
+      5.6
+     ]
+    ]
    }
   ],
   "access": {
@@ -1234,7 +1258,13 @@
     "campSource": {
      "title": "American Alpine Journal, 1980",
      "url": "https://publications.americanalpineclub.org/articles/12198063802"
-    }
+    },
+    "via": [
+     [
+      125,
+      5.7
+     ]
+    ]
    },
    {
     "name": "West side",
@@ -1338,7 +1368,13 @@
     "campSource": {
      "title": "Himalayan Journals 41 and 67",
      "url": "https://www.himalayanclub.org/hj/67/15/mamostong-kangri/"
-    }
+    },
+    "via": [
+     [
+      95,
+      5.6
+     ]
+    ]
    }
   ],
   "access": {
@@ -1692,7 +1728,13 @@
     "campSource": {
      "title": "SummitPost",
      "url": "https://summitpost.org/kun/959366"
-    }
+    },
+    "via": [
+     [
+      70,
+      5.4
+     ]
+    ]
    }
   ],
   "access": {
@@ -2347,7 +2389,13 @@
     "campSource": {
      "title": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Stok_Kangri"
-    }
+    },
+    "via": [
+     [
+      60,
+      4.4
+     ]
+    ]
    }
   ],
   "access": {
@@ -2417,7 +2465,7 @@
     "name": "From the Duhangan Col",
     "kind": "ridge",
     "bearing": 50,
-    "km": 2.2,
+    "km": 1.2,
     "first": "1952",
     "note": "The line of the first ascent, from the col between Deo Tibba and Indrasan. Records call it the north-west ridge. Expect crevasses, steep ice and falling rock.",
     "standard": true,
@@ -2438,7 +2486,13 @@
     "campSource": {
      "title": "Tour My India and Himalayan Dream Treks",
      "url": "https://tourmyindia.com/packages-tour-india/adventure-tour-packages/deo-tibba-peak-climbing.html"
-    }
+    },
+    "via": [
+     [
+      85,
+      2.8
+     ]
+    ]
    }
   ],
   "access": {
