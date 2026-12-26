@@ -21,7 +21,7 @@ function ramp(kind: Surface, low: number, high: number) {
   return ['interpolate', ['linear'], ['elevation'], ...stops] as unknown as MapLibre.ExpressionSpecification;
 }
 
-export default function PeakView({ peak, terrain, routes = [], lines = [], top }: { peak: Peak; terrain: Terrain; routes?: Route[]; lines?: [number, number][][]; top?: [number, number] | null; height?: number | null }) {
+export default function PeakView({ peak, terrain, routes = [], lines = [], top, camps = [] }: { peak: Peak; terrain: Terrain; routes?: Route[]; lines?: [number, number][][]; top?: [number, number] | null; height?: number | null; camps?: { name: string; height: number; at: [number, number] }[][] }) {
   const box = useRef<HTMLDivElement>(null), mapRef = useRef<MapLibre.Map | null>(null);
   const [surface, setSurface] = useState<Surface>('natural'), [hour, setHour] = useState(8), [scale, setScale] = useState(peak.height < 3000 ? 1.8 : 1), [ready, setReady] = useState(false), [turn, setTurn] = useState(false), [failed, setFailed] = useState(false), [hint, setHint] = useState(''), [show, setShow] = useState(true), [pick, setPick] = useState<number | null>(null);
   const low = peak.height < 3000, home = { center: top ?? [peak.lon, peak.lat] as [number, number], zoom: low ? 13 : 12, pitch: 66, bearing: lines.length ? ((routes.find(r => r.standard) ?? routes[0]).bearing + 160) % 360 : 20 };
@@ -82,6 +82,18 @@ export default function PeakView({ peak, terrain, routes = [], lines = [], top }
     for (const id of ['route', 'route-edge']) m.setLayoutProperty(id, 'visibility', show ? 'visible' : 'none');
     m.setPaintProperty('route', 'line-opacity', pick === null ? 1 : ['case', ['==', ['get', 'i'], pick], 1, 0.35]);
   }, [show, pick, ready]);
+  useEffect(() => { // camps of the chosen line, or of the usual one
+    const m = mapRef.current; if (!m || !ready || !show) return;
+    const usual = Math.max(0, routes.findIndex(r => r.standard)), i = pick ?? (camps[usual]?.length ? usual : camps.findIndex(c => c.length));
+    const tags = (camps[i] ?? []).map(c => {
+      const el = document.createElement('div'), s = document.createElement('span'); el.className = 'camp'; el.style.setProperty('--c', LINE[i % LINE.length]); s.textContent = `${c.name}, ${metres(c.height)}`; el.append(s);
+      return { s, at: c.at, mark: new maplibregl.Marker({ element: el, anchor: 'center', opacityWhenCovered: '0.15' }).setLngLat(c.at).addTo(m) };
+    });
+    // Names go left and right in turn, and hide when they would cover each other.
+    const place = () => { const used: number[][] = [], w = m.getContainer().clientWidth; tags.forEach((t, k) => { const p = m.project(t.at), l = t.s.offsetWidth, sides = k % 2 ? [-l - 12, 12] : [12, -l - 12]; const x = sides.find(x => { const b = [p.x + x, p.y - 13, p.x + x + l, p.y + 13]; return b[0] > 4 && b[2] < w - 4 && !used.some(u => b[0] < u[2] && b[2] > u[0] && b[1] < u[3] && b[3] > u[1]) && !!used.push(b); }); t.s.style.visibility = x === undefined ? 'hidden' : 'visible'; if (x !== undefined) t.s.style.translate = `${x}px -50%`; }); };
+    m.on('move', place); m.on('idle', place); place();
+    return () => { m.off('move', place); m.off('idle', place); tags.forEach(t => t.mark.remove()); };
+  }, [pick, show, ready, camps, routes]);
   useEffect(() => { // the list under the view asks for a route to be shown
     const on = (e: Event) => {
       const i = (e as CustomEvent<number>).detail, r = routes[i]; setPick(i); setShow(true); setTurn(false);
