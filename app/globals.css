@@ -56,3 +56,4 @@ em.check{color:#1257a4}em.trek,em.visit{color:#1f6b45}.guides .mid{margin:48px 0
 .search small{text-align:right}.panel>h1{overflow-wrap:break-word}
 .panel .small-rows b,.small-rows b{font:600 18px/1.3 Figtree,Arial,sans-serif;letter-spacing:0}.panel .local{margin:-10px 0 12px}
 .panel h1{font-size:clamp(38px,3.5vw,54px);hyphens:auto}
+.panel dl>div{gap:20px}.panel dt{flex:none}
