@@ -10044,9 +10044,9 @@
     20.6
    ]
   ],
-  "text": "The northern tip of the Western Ghats, with bamboo and teak forest.",
+  "text": "The northern end of the Sahyadri, in Dang district.",
   "facts": [
-   "Saputara is Gujarat’s only hill station."
+   "Saputara, a hill station at about 900 m, stands here."
   ],
   "area": 6400,
   "mean": 400,
@@ -10091,7 +10091,14 @@
   "districts": [
    "Nashik",
    "Valsad"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Saputara",
+    "url": "https://en.wikipedia.org/wiki/Saputara"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "selbari-satmala",
@@ -10114,7 +10121,9 @@
   ],
   "text": "Rows of flat-topped lava hills north of Nashik, many with forts.",
   "facts": [
-   "Salher, 1,567 m, is the second-highest peak in Maharashtra."
+   "Salher, 1,567 m, is the second-highest peak in Maharashtra and has the highest fort in the Sahyadri.",
+   "The Marathas beat the Mughals in the Battle of Salher in 1672.",
+   "Salher is one of the Maratha forts listed as a World Heritage Site in 2025."
   ],
   "area": 6700,
   "mean": 610,
@@ -10238,7 +10247,14 @@
    "Nashik",
    "Dang",
    "Dhule"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Salher",
+    "url": "https://en.wikipedia.org/wiki/Salher"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "kalsubai-range",
@@ -10265,7 +10281,8 @@
   ],
   "text": "The highest part of the Maharashtra Sahyadri.",
   "facts": [
-   "Kalsubai, 1,646 m, is the highest point in the state."
+   "Kalsubai, 1,646 m, is the highest peak in the state.",
+   "A wildlife sanctuary here carries the names of Kalsubai and Harishchandragad."
   ],
   "area": 15100,
   "mean": 530,
@@ -10426,7 +10443,14 @@
    "Pune",
    "Thane",
    "Palghar"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kalsubai",
+    "url": "https://en.wikipedia.org/wiki/Kalsubai"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "bhimashankar",
@@ -10449,8 +10473,8 @@
   ],
   "text": "The scarp above Mumbai and Pune.",
   "facts": [
-   "Bhor Ghat carries the railway and road between the two cities.",
-   "Many Maratha forts stand here."
+   "Bhor Ghat carries the railway and the main roads between Mumbai and Pune.",
+   "The railway through it opened in 1863 and has 28 tunnels."
   ],
   "area": 6300,
   "mean": 580,
@@ -10609,7 +10633,14 @@
    "Pune",
    "Raigad",
    "Thane"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Bhor Ghat",
+    "url": "https://en.wikipedia.org/wiki/Bhor_Ghat"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "matheran-konkan",
@@ -10632,7 +10663,8 @@
   ],
   "text": "Outlying hills between the Sahyadri and the sea.",
   "facts": [
-   "Matheran allows no cars."
+   "Matheran, at about 800 m, allows almost no motor vehicles.",
+   "A small hill railway, built in 1907, climbs to it from Neral."
   ],
   "area": 9900,
   "mean": 70,
@@ -10782,7 +10814,14 @@
    "Thane",
    "Mumbai",
    "Palghar"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Matheran",
+    "url": "https://en.wikipedia.org/wiki/Matheran"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "mahabaleshwar",
@@ -10803,10 +10842,10 @@
     17.65
    ]
   ],
-  "text": "High tablelands and deep valleys south of Pune.",
+  "text": "A high plateau with deep valleys on every side.",
   "facts": [
-   "The Krishna river begins at Mahabaleshwar.",
-   "Pratapgad and Raigad are nearby."
+   "The Krishna and Koyna rivers begin around Mahabaleshwar.",
+   "Shivaji Maharaj built Pratapgad fort nearby."
   ],
   "area": 9300,
   "mean": 430,
@@ -10966,7 +11005,14 @@
    "Raigad",
    "Ratnagiri",
    "Satara"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mahabaleshwar",
+    "url": "https://en.wikipedia.org/wiki/Mahabaleshwar"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "mahadeo-shambhu",
@@ -10987,9 +11033,9 @@
     17.6
    ]
   ],
-  "text": "Low, dry hills that branch east from the Sahyadri.",
+  "text": "Hills that branch off the Sahyadri and run east and south-east across Satara district.",
   "facts": [
-   "Shikhar Shingnapur temple stands on one of them."
+   "Shikhar Shingnapur, an old temple of Shiva, stands on one of them."
   ],
   "area": 11900,
   "mean": 700,
@@ -11098,7 +11144,14 @@
   "districts": [
    "Satara",
    "Pune"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Maharashtra Tourism: Satara",
+    "url": "https://maharashtratourism.gov.in/districts/satara/"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "kolhapur-sahyadri",
@@ -11125,7 +11178,7 @@
   ],
   "text": "Wet, forested scarp between Kolhapur and the Konkan coast.",
   "facts": [
-   "Amboli is one of the wettest places in Maharashtra."
+   "Amboli, at about 700 m, gets around 7 m of rain a year."
   ],
   "area": 20700,
   "mean": 450,
@@ -11186,7 +11239,14 @@
    "Satara",
    "Ratnagiri",
    "Sangli"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Amboli, Sindhudurg",
+    "url": "https://en.wikipedia.org/wiki/Amboli,_Sindhudurg"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "uttara-kannada",
@@ -11213,7 +11273,7 @@
   ],
   "text": "A lower, thickly forested part of the Ghats.",
   "facts": [
-   "Dudhsagar and Jog are among India’s best-known waterfalls."
+   "Dudhsagar, more than 300 m high, is one of India’s tallest waterfalls."
   ],
   "area": 17400,
   "mean": 430,
@@ -11356,7 +11416,14 @@
    "Sindhudurg",
    "Shivamogga",
    "Kolhapur"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Dudhsagar Falls",
+    "url": "https://en.wikipedia.org/wiki/Dudhsagar_Falls"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "agumbe-kudremukh",
@@ -11381,9 +11448,10 @@
     12.9
    ]
   ],
-  "text": "Rainforest and grassland on the wettest part of the Karnataka Ghats.",
+  "text": "Rainforest, shola woods and open grassland on the Karnataka Ghats.",
   "facts": [
-   "Kudremukh, 1,892 m, means “horse face”."
+   "Kudremukh means “horse face”, from the shape of one side of the mountain.",
+   "It is the second-highest peak in Karnataka, after Mullayyanagiri."
   ],
   "area": 13700,
   "mean": 460,
@@ -11517,7 +11585,14 @@
    "Hassan",
    "Uttara Kannada",
    "Davanagere"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kudremukh",
+    "url": "https://en.wikipedia.org/wiki/Kudremukh"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "baba-budan",
@@ -11538,10 +11613,11 @@
     13.55
    ]
   ],
-  "text": "A horseshoe of high hills near Chikkamagaluru.",
+  "text": "A crescent of high hills in Chikkamagaluru district.",
   "facts": [
-   "Mullayyanagiri, 1,925 m, is the highest point in Karnataka.",
-   "Coffee is said to have first been planted in India here."
+   "Mullayyanagiri is its highest peak.",
+   "By tradition, the Sufi saint Baba Budan brought coffee here from Yemen.",
+   "The cave shrine on the hill is a place of pilgrimage for Hindus and Muslims."
   ],
   "area": 8200,
   "mean": 820,
@@ -11564,14 +11640,6 @@
     "mullayyanagiri",
     75.7214,
     13.3909
-   ],
-   [
-    "g1262571",
-    "Mulainagiri",
-    1920,
-    0,
-    75.7214,
-    13.3894
    ],
    [
     "o1906512258",
@@ -11665,7 +11733,14 @@
    "Chikkamagaluru",
    "Hassan",
    "Shivamogga"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Baba Budangiri",
+    "url": "https://en.wikipedia.org/wiki/Baba_Budangiri"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "kodagu",
@@ -11688,7 +11763,7 @@
   ],
   "text": "Coffee hills where the Kaveri begins.",
   "facts": [
-   "Tadiandamol, 1,748 m, is the highest peak in Kodagu."
+   "Tadiandamol, 1,748 m, is one of the highest peaks in Karnataka."
   ],
   "area": 10000,
   "mean": 590,
@@ -11816,7 +11891,14 @@
    "Hassan",
    "Wayanad",
    "Mysuru"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Tadiandamol",
+    "url": "https://en.wikipedia.org/wiki/Tadiandamol"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "wayanad",
@@ -11839,7 +11921,8 @@
   ],
   "text": "A high plateau with a steep edge above the Kerala coast.",
   "facts": [
-   "Chembra and Vellarimala are its best-known peaks."
+   "Vavul Mala, 2,339 m, is the highest peak of the Western Ghats north of the Nilgiris. Its shape gives the Camel’s Hump its name.",
+   "Chembra and Vellarimala are other well-known peaks."
   ],
   "area": 7300,
   "mean": 410,
@@ -11966,7 +12049,14 @@
    "Mysuru",
    "Nilgiris",
    "Kannur"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Vavul Mala",
+    "url": "https://en.wikipedia.org/wiki/Vavul_Mala"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "nilgiri",
@@ -11989,8 +12079,8 @@
   ],
   "text": "A high block of grassland and shola forest where the two Ghats meet.",
   "facts": [
-   "Doddabetta, 2,636 m, is the highest point.",
-   "India’s first biosphere reserve was named here in 1986."
+   "Doddabetta is the highest point.",
+   "India’s first biosphere reserve was set up here in 1986."
   ],
   "area": 9200,
   "mean": 800,
@@ -12132,7 +12222,14 @@
    "Coimbatore",
    "Chamarajanagara",
    "Erode"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nilgiri Mountains",
+    "url": "https://en.wikipedia.org/wiki/Nilgiri_Mountains"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "br-hills",
@@ -12155,7 +12252,8 @@
   ],
   "text": "The hills that link the Western and Eastern Ghats.",
   "facts": [
-   "Elephants move between the two ranges through these forests."
+   "Animals, large elephant herds among them, move between the two ranges through these forests.",
+   "Home of the Soliga people."
   ],
   "area": 8100,
   "mean": 690,
@@ -12282,7 +12380,14 @@
    "Krishnagiri",
    "Mandya",
    "Salem"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Biligiriranga Hills",
+    "url": "https://en.wikipedia.org/wiki/Biligiriranga_Hills"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "anaimalai",
@@ -12305,7 +12410,8 @@
   ],
   "text": "The highest part of the Western Ghats, south of the Palakkad Gap.",
   "facts": [
-   "Anamudi, 2,695 m, is the highest point of south India."
+   "Anamudi, 2,695 m, is the highest point of south India.",
+   "The name means “elephant mountain”."
   ],
   "area": 10000,
   "mean": 460,
@@ -12437,7 +12543,14 @@
    "Thrissur",
    "Palakkad",
    "Tiruppur"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Anaimalai Hills",
+    "url": "https://en.wikipedia.org/wiki/Anaimalai_Hills"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "palani",
@@ -12460,7 +12573,8 @@
   ],
   "text": "A spur that runs east from the Anaimalai, with Kodaikanal on top.",
   "facts": [
-   "Vandaravu is its highest peak."
+   "Vandaravu is the highest peak.",
+   "Kodaikanal lies in a basin at about 2,195 m."
   ],
   "area": 5200,
   "mean": 670,
@@ -12491,14 +12605,6 @@
     0,
     77.2223,
     10.1775
-   ],
-   [
-    "g11571931",
-    "Jhanda Malai",
-    2527,
-    0,
-    77.221,
-    10.1768
    ],
    [
     "o9873935182",
@@ -12586,7 +12692,14 @@
    "Idukki",
    "Tiruppur",
    "Madurai"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Palani Hills",
+    "url": "https://en.wikipedia.org/wiki/Palani_Hills"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "cardamom",
@@ -12609,7 +12722,8 @@
   ],
   "text": "Spice gardens and forest around Thekkady.",
   "facts": [
-   "The Periyar tiger reserve and lake are here."
+   "The Periyar tiger reserve is here. Its lake was formed by the Mullaperiyar Dam in 1895.",
+   "Kottamala, 2,019 m, is the southernmost peak in India above 2,000 m."
   ],
   "area": 9900,
   "mean": 550,
@@ -12747,7 +12861,14 @@
    "Tenkasi",
    "Kottayam",
    "Madurai"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Periyar National Park",
+    "url": "https://en.wikipedia.org/wiki/Periyar_National_Park"
+   }
+  ],
+  "checked": "part"
  },
  {
   "slug": "agasthyamalai",
@@ -12770,8 +12891,8 @@
   ],
   "text": "The southern end of the Western Ghats.",
   "facts": [
-   "Agasthyakoodam, 1,868 m, is the main peak.",
-   "It has one of the richest collections of plants in India."
+   "Agasthyamala, 1,868 m, is the main peak.",
+   "It is known for medicinal plants, and became a UNESCO biosphere reserve in 2016."
   ],
   "area": 8400,
   "mean": 250,
@@ -12794,14 +12915,6 @@
     0,
     77.2458,
     8.616
-   ],
-   [
-    "g1279281",
-    "Agastya Malai",
-    1819,
-    0,
-    77.2443,
-    8.6145
    ],
    [
     "g11655303",
@@ -12898,7 +13011,14 @@
    "Thiruvananthapuram",
    "Pathanamthitta",
    "Tenkasi"
-  ]
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Agasthyamala",
+    "url": "https://en.wikipedia.org/wiki/Agasthyamala"
+   }
+  ],
+  "checked": "full"
  },
  {
   "slug": "similipal",

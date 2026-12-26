@@ -8,7 +8,7 @@ for p in ['data/subranges.json','data/subrange-blocks.json','public/local/areas.
     for a,b in NEW.items(): s=s.replace(f'"{a}"',f'"{b}"')
     f.write_text(s)
 f=R/'data/subranges.json';d=json.loads(f.read_text());S={x['slug']:x for x in d}
-W=lambda t:{'title':'Wikipedia: '+t,'url':'https://en.wikipedia.org/wiki/'+t.replace(' ','_')}
+W=lambda t:{"title":"Wikipedia: "+t,'url':'https://en.wikipedia.org/wiki/'+t.replace(' ','_')}
 def ck(slug,src,full,text=None,facts=None,name=None):
     x=S[slug];x['sources']=[W(t) if isinstance(t,str) else t for t in src];x['checked']='full' if full else 'part'
     if text:x['text']=text
@@ -49,7 +49,27 @@ ck('kumaon-hills',['Kausani','Binsar'],1,text='Lower hills around Almora and Bag
 ck('garhwal-hills',['Mussoorie'],1,facts=['Mussoorie stands in these hills at about 2,000 m, above the Doon valley.','Lal Tibba, about 2,275 m, is its highest point.'])
 ck('kangchenjunga-group',['Khangchendzonga National Park'],1,facts=['Kangchenjunga, 8,586 m, is the third-highest mountain in the world.','The national park became a World Heritage Site in 2016, for both its nature and its culture.'])
 ck('darjeeling-hills',['Darjeeling Himalayan Railway'],1,facts=['The Darjeeling Himalayan Railway became a World Heritage Site in 1999.','Ghum, on that line, is about 2,258 m high.'])
-TWICE={'Kanchanjangha','Leo Pargial',"P'ao-han-li Shan",'Chur'} # second names for a peak already listed
+# Western Ghats
+ck('dangs',['Saputara'],1,text='The northern end of the Sahyadri, in Dang district.',facts=['Saputara, a hill station at about 900 m, stands here.'])
+ck('selbari-satmala',['Salher'],0,facts=['Salher, 1,567 m, is the second-highest peak in Maharashtra and has the highest fort in the Sahyadri.','The Marathas beat the Mughals in the Battle of Salher in 1672.','Salher is one of the Maratha forts listed as a World Heritage Site in 2025.'])
+ck('kalsubai-range',['Kalsubai'],1,facts=['Kalsubai, 1,646 m, is the highest peak in the state.','A wildlife sanctuary here carries the names of Kalsubai and Harishchandragad.'])
+ck('bhimashankar',['Bhor Ghat'],0,facts=['Bhor Ghat carries the railway and the main roads between Mumbai and Pune.','The railway through it opened in 1863 and has 28 tunnels.'])
+ck('matheran-konkan',['Matheran'],0,facts=['Matheran, at about 800 m, allows almost no motor vehicles.','A small hill railway, built in 1907, climbs to it from Neral.'])
+ck('mahabaleshwar',['Mahabaleshwar'],1,text='A high plateau with deep valleys on every side.',facts=['The Krishna and Koyna rivers begin around Mahabaleshwar.','Shivaji Maharaj built Pratapgad fort nearby.'])
+ck('mahadeo-shambhu',[{'title':'Maharashtra Tourism: Satara','url':'https://maharashtratourism.gov.in/districts/satara/'}],0,text='Hills that branch off the Sahyadri and run east and south-east across Satara district.',facts=['Shikhar Shingnapur, an old temple of Shiva, stands on one of them.'])
+ck('kolhapur-sahyadri',['Amboli, Sindhudurg'],0,facts=['Amboli, at about 700 m, gets around 7 m of rain a year.'])
+ck('uttara-kannada',['Dudhsagar Falls'],0,facts=['Dudhsagar, more than 300 m high, is one of India’s tallest waterfalls.'])
+ck('agumbe-kudremukh',['Kudremukh'],0,text='Rainforest, shola woods and open grassland on the Karnataka Ghats.',facts=['Kudremukh means “horse face”, from the shape of one side of the mountain.','It is the second-highest peak in Karnataka, after Mullayyanagiri.'])
+ck('baba-budan',['Baba Budangiri'],1,text='A crescent of high hills in Chikkamagaluru district.',facts=['Mullayyanagiri is its highest peak.','By tradition, the Sufi saint Baba Budan brought coffee here from Yemen.','The cave shrine on the hill is a place of pilgrimage for Hindus and Muslims.'])
+ck('kodagu',['Tadiandamol'],0,facts=['Tadiandamol, 1,748 m, is one of the highest peaks in Karnataka.'])
+ck('wayanad',['Vavul Mala'],0,facts=['Vavul Mala, 2,339 m, is the highest peak of the Western Ghats north of the Nilgiris. Its shape gives the Camel’s Hump its name.','Chembra and Vellarimala are other well-known peaks.'])
+ck('nilgiri',['Nilgiri Mountains'],1,facts=['Doddabetta is the highest point.','India’s first biosphere reserve was set up here in 1986.'])
+ck('br-hills',['Biligiriranga Hills'],1,facts=['Animals, large elephant herds among them, move between the two ranges through these forests.','Home of the Soliga people.'])
+ck('anaimalai',['Anaimalai Hills'],1,facts=['Anamudi, 2,695 m, is the highest point of south India.','The name means “elephant mountain”.'])
+ck('palani',['Palani Hills'],1,facts=['Vandaravu is the highest peak.','Kodaikanal lies in a basin at about 2,195 m.'])
+ck('cardamom',['Periyar National Park'],0,facts=['The Periyar tiger reserve is here. Its lake was formed by the Mullaperiyar Dam in 1895.','Kottamala, 2,019 m, is the southernmost peak in India above 2,000 m.'])
+ck('agasthyamalai',['Agasthyamala'],1,facts=['Agasthyamala, 1,868 m, is the main peak.','It is known for medicinal plants, and became a UNESCO biosphere reserve in 2016.'])
+TWICE={'Mulainagiri','Agastya Malai','Jhanda Malai','Kanchanjangha','Leo Pargial',"P'ao-han-li Shan",'Chur'} # second names for a peak already listed
 for x in d: x['top']=[t for t in x['top'] if t[1] not in TWICE]
 f.write_text(json.dumps(d,ensure_ascii=False,indent=1));print(sum('checked' in x for x in d),'checked')
 # Map labels with the old names, and entries with no real name
