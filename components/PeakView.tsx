@@ -24,7 +24,9 @@ function ramp(kind: Surface, low: number, high: number) {
 export default function PeakView({ peak, terrain, routes = [], lines = [], top, camps = [] }: { peak: Peak; terrain: Terrain; routes?: Route[]; lines?: [number, number][][]; top?: [number, number] | null; height?: number | null; camps?: { name: string; height: number; at: [number, number] }[][] }) {
   const box = useRef<HTMLDivElement>(null), mapRef = useRef<MapLibre.Map | null>(null);
   const [surface, setSurface] = useState<Surface>('natural'), [hour, setHour] = useState(8), [scale, setScale] = useState(peak.height < 3000 ? 1.8 : 1), [ready, setReady] = useState(false), [turn, setTurn] = useState(false), [failed, setFailed] = useState(false), [hint, setHint] = useState(''), [show, setShow] = useState(true), [pick, setPick] = useState<number | null>(null);
-  const low = peak.height < 3000, home = { center: top ?? [peak.lon, peak.lat] as [number, number], zoom: low ? 13 : 12, pitch: 66, bearing: lines.length ? ((routes.find(r => r.standard) ?? routes[0]).bearing + 160) % 360 : 20 };
+  // Long lines need a view from further back, so their lower camps stay on the screen
+  const back = (l?: [number, number][]) => { if (!l?.length || !top) return 12; const km = Math.max(...l.map(p => Math.hypot((p[0] - top[0]) * 111.3 * Math.cos(top[1] * Math.PI / 180), (p[1] - top[1]) * 110.6))); return Math.max(11.2, Math.min(12, 12 - Math.log2(km / 3))); };
+  const low = peak.height < 3000, home = { center: top ?? [peak.lon, peak.lat] as [number, number], zoom: low ? 13 : back(lines[Math.max(0, routes.findIndex(r => r.standard))]), pitch: 66, bearing: lines.length ? ((routes.find(r => r.standard) ?? routes[0]).bearing + 160) % 360 : 20 };
 
   useEffect(() => {
     if (!canDraw()) { setFailed(true); return; }
@@ -98,7 +100,7 @@ export default function PeakView({ peak, terrain, routes = [], lines = [], top, 
     const on = (e: Event) => {
       const i = (e as CustomEvent<number>).detail, r = routes[i]; setPick(i); setShow(true); setTurn(false);
       box.current?.scrollIntoView({ block: 'start' });
-      mapRef.current?.easeTo({ ...home, bearing: (r.bearing + 180) % 360, zoom: 12, duration: 1800 });
+      mapRef.current?.easeTo({ ...home, bearing: (r.bearing + 180) % 360, zoom: back(lines[i]), duration: 1800 });
     };
     window.addEventListener('show-route', on); return () => window.removeEventListener('show-route', on);
     // eslint-disable-next-line react-hooks/exhaustive-deps
