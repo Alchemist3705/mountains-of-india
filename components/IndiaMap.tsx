@@ -43,7 +43,7 @@ const dots = (hs: Hill[]): GeoJSON.FeatureCollection => ({ type: 'FeatureCollect
 
 export default function IndiaMap({ range: fixed }: { range?: string }) {
   const box = useRef<HTMLDivElement>(null), mapRef = useRef<MapLibre.Map | null>(null), router = useRouter(), path = usePathname(), [flat, setFlat] = useState(false), [ready, setReady] = useState(false);
-  const range = fixed ?? path.match(/^\/range\/([^/]+)/)?.[1], sub = path.match(/^\/subrange\/([^/]+)/)?.[1], now = useRef(range), refresh = useRef(() => {}), { focus } = useAtlas(), wants = path.startsWith('/hill') || path.startsWith('/near') ? focus : null, block = useRef(false), lone = useRef<string | null>(null), [alone, setAlone] = useState(true);
+  const range = fixed ?? path.match(/^\/range\/([^/]+)/)?.[1], sub = path.match(/^\/subrange\/([^/]+)/)?.[1], now = useRef(range), refresh = useRef(() => {}), { focus } = useAtlas(), wants = path.startsWith('/hill') || path.startsWith('/near') ? focus : null, block = useRef(false), lone = useRef<string | null>(null), [alone, setAlone] = useState(true), [big, setBig] = useState(false);
 
   useEffect(() => {
     if (!canDraw()) { setFlat(true); return; }
@@ -52,7 +52,7 @@ export default function IndiaMap({ range: fixed }: { range?: string }) {
     serveAlone();
     const map = new maplibregl.Map({
       container: box.current!, attributionControl: { compact: true }, maxZoom: 14.5, maxPitch: 78, maxBounds: [[50, -8], [115, 46]],
-      bounds: [[68, 6.5], [97.5, 37.2]], fitBoundsOptions: { padding: 12 },
+      bounds: [[68, 6.5], [97.5, 37.2]], fitBoundsOptions: { padding: 4 },
       style: {
         version: 8,
         sources: {
@@ -134,7 +134,7 @@ export default function IndiaMap({ range: fixed }: { range?: string }) {
       const used: number[][] = [], z = map.getZoom(), r = now.current;
       for (const i of items) {
         const wanted = block.current ? i.kind === 'peak' && i.range === r && i.rank > 1e5 : !lone.current && z < SUBS + 0.2 && (i.kind === 'range' || i.rank > 1e5);
-        const p = map.project(i.at), w = i.el.offsetWidth, left = i.kind === 'peak' ? p.x - 9 : p.x - w / 2, b = [left, p.y - 13, left + w, p.y + 13];
+        const p = map.project(i.at), w = i.el.offsetWidth, left = i.kind === 'peak' ? p.x - 9 : p.x - w / 2, t = i.kind === 'range' ? i.el.offsetHeight / 2 - 5 : 13, b = [left, p.y - t, left + w, p.y + t];
         const show = wanted && !used.some(u => b[0] < u[2] + 4 && b[2] > u[0] - 4 && b[1] < u[3] && b[3] > u[1]);
         i.el.classList.toggle('off', !show); if (show) used.push(b);
       }
@@ -145,6 +145,13 @@ export default function IndiaMap({ range: fixed }: { range?: string }) {
     map.on('load', () => { setReady(true); declutter(); closer(); });
     return () => { mapRef.current = null; map.remove(); };
   }, [router]);
+
+  // The map can fill the screen. Opening a page brings its text back.
+  const fill = (on: boolean) => {
+    const map = mapRef.current, el = box.current, split = el?.closest('.split'); setBig(on); if (!map || !el || !split || split.classList.contains('full') === on) return;
+    const w = el.clientWidth, h = el.clientHeight; split.classList.toggle('full', on); map.resize(); map.setZoom(map.getZoom() + Math.log2((el.clientWidth * el.clientHeight) / (w * h)) / 2);
+  };
+  useEffect(() => { fill(false); }, [path, wants]);
 
   // Raise a chosen range out of the map. Coming closer swaps the raised block for real ground.
   useEffect(() => {
@@ -189,7 +196,7 @@ const cam = loneView(shape.coordinates.map(p => p[0] as [number, number][]), FRO
     else if (wants) {
       const el = document.createElement('div'); el.className = 'here'; mark = new maplibregl.Marker({ element: el, anchor: 'bottom', opacityWhenCovered: '1' }).setLngLat([wants.x, wants.y]).addTo(map);
       map.flyTo({ center: [wants.x, wants.y], zoom: wants.kind === 'hill' ? 12.6 : 11.4, pitch: 60, bearing: map.getBearing(), duration: still ? 0 : 2600, essential: true });
-    } else if (path === '/map/' && map.getZoom() > 8.5 === false) { map.fitBounds([[68, 6.5], [97.5, 37.2]], { padding: 12, pitch: 0, bearing: 0, duration: still ? 0 : 1200 }); }
+    } else if (path === '/map/' && map.getZoom() > 8.5 === false) { map.fitBounds([[68, 6.5], [97.5, 37.2]], { padding: 4, pitch: 0, bearing: 0, duration: still ? 0 : 1200 }); }
     void out; return () => { mark?.remove(); };
   }, [sub, wants, range, ready, path, alone]);
 
@@ -225,5 +232,6 @@ const cam = loneView(shape.coordinates.map(p => p[0] as [number, number][]), FRO
   if (flat && sub) return <StaticMap pins={subranges.find(s => s.slug === sub)!.top.slice(0, 8).map(t => ({ name: t[1], at: [t[4], t[5]] as [number, number], href: hillHref({ id: t[0], peak: t[3] }), end: true }))} />;
   if (flat) return <StaticMap pins={peaks.filter(p => range ? p.range === range : p.lead).map(p => ({ name: p.name, at: [p.lon, p.lat] as [number, number], href: `/peak/${p.slug}/`, end: true }))} whole={!range} shape={range ? shapeOf(range).coordinates : undefined} />;
   return <><div className="map" ref={box} role="region" aria-label="Map of India. Every range and peak shown is also in the list beside it." />
+    {ready && !fixed && <button className="fill" onClick={() => fill(!big)}><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={big ? 'M7 2v5H2M11 2v5h5M7 16v-5H2M11 16v-5h5' : 'M2 7V2h5M16 7V2h-5M2 11v5h5M16 11v5h-5'} /></svg>{big ? 'Show details' : 'Full map'}</button>}
     {ready && sub && !range && <div className="alone" role="group" aria-label="How to show this range"><button aria-pressed={alone} onClick={() => setAlone(true)}>On its own</button><button aria-pressed={!alone} onClick={() => setAlone(false)}>With neighbours</button></div>}</>;
 }
