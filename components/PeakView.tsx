@@ -60,10 +60,10 @@ export default function PeakView({ peak, terrain, routes = [], lines = [], top, 
       },
     });
     mapRef.current = map;
-    if (box.current!.clientWidth < 600) map.setPadding({ top: 170, bottom: 130, left: 0, right: 0 }); // keep the summit clear of the controls
+    if (box.current!.clientWidth < 600) { map.setPadding({ top: 0, bottom: 60, left: 0, right: 0 }); setTimeout(() => box.current?.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'), 6000); } // leave room for the lower camps, and fold the credits behind (i)
     map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'bottom-right');
     // One finger or the mouse moves the view. Two fingers zoom, turn and tilt.
-    const touched = (e: { originalEvent?: unknown }) => { if (e.originalEvent) { setTurn(false); setHint(''); } };
+    const touched = (e: { originalEvent?: unknown }) => { if (e.originalEvent) { setTurn(false); } };
     map.on('dragstart', touched); map.on('rotatestart', touched); map.on('zoomstart', touched); map.on('pitchstart', touched);
     const el = document.createElement('div'); el.className = 'summit'; el.title = `${peak.name}, ${metres(peak.height)}`;
     new maplibregl.Marker({ element: el, anchor: 'bottom' }).setLngLat(top ?? [peak.lon, peak.lat]).addTo(map);
@@ -116,18 +116,18 @@ export default function PeakView({ peak, terrain, routes = [], lines = [], top, 
 
   if (failed) return <><img src={`${BASE}/shots/${peak.slug}.jpg`} alt={`${peak.name} from the 3D terrain model${lines.length ? ', with its climbing lines' : ''}`} /><p className="note">{NO_3D}</p></>;
   return <>
-    <div className="map" ref={box} role="region" aria-label={`3D view of ${peak.name}`} />
-    {!ready && <p className="loading">Loading the mountain…</p>}
-    {show && lines.length > 0 && <div className="lines"><ul>{lines.map((_, i) => <li key={i}><button aria-pressed={pick === i} onClick={() => window.dispatchEvent(new CustomEvent('show-route', { detail: i }))}><i style={{ background: LINE[i % LINE.length] }} />{routes[i].name}</button></li>)}</ul><p>Approximate lines. Not for navigation.</p></div>}
-    {ready && hint && <p className="hint">{hint}</p>}
-    <a className="down" href="#about">Read the guide</a>
-    <div className="bar">
-      <div role="group" aria-label="Surface">{(['natural', 'contours', 'heights'] as const).map(s => <button key={s} aria-pressed={surface === s} onClick={() => setSurface(s)}>{s[0].toUpperCase() + s.slice(1)}</button>)}</div>
-      <label>Sunlight <input id="sun" type="range" min="7" max="17" step="0.5" value={hour} onChange={e => setHour(+e.target.value)} /><output>{Math.floor(hour)}:{hour % 1 ? '30' : '00'}</output></label>
-      <label>Vertical <input id="scale" type="range" min="1" max="2" step="0.1" value={scale} onChange={e => setScale(+e.target.value)} /><output>{scale.toFixed(1)}×</output></label>
-      {lines.length > 0 && <button aria-pressed={show} onClick={() => setShow(!show)}>Lines</button>}
-      <button aria-pressed={turn} onClick={() => setTurn(!turn)}>{turn ? 'Stop' : 'Turn'}</button>
-      <button onClick={() => { setPick(null); mapRef.current?.easeTo(home); }}>Reset</button>
+    <div className="view"><div className="map" ref={box} role="region" aria-label={`3D view of ${peak.name}`} />{!ready && <p className="loading">Loading the mountain…</p>}</div>
+    <div className="under">
+      {lines.length > 0 && <div className="lines" role="group" aria-label="Climbing lines">{lines.map((_, i) => <button key={i} aria-pressed={show && pick === i} onClick={() => window.dispatchEvent(new CustomEvent('show-route', { detail: i }))}><i style={{ background: LINE[i % LINE.length] }} />{routes[i].name}</button>)}</div>}
+      <div className="bar">
+        <div role="group" aria-label="Surface">{(['natural', 'contours', 'heights'] as const).map(s => <button key={s} aria-pressed={surface === s} onClick={() => setSurface(s)}>{s[0].toUpperCase() + s.slice(1)}</button>)}</div>
+        <label>Sunlight <input id="sun" type="range" min="7" max="17" step="0.5" value={hour} onChange={e => setHour(+e.target.value)} /><output>{Math.floor(hour)}:{hour % 1 ? '30' : '00'}</output></label>
+        <label>Vertical <input id="scale" type="range" min="1" max="2" step="0.1" value={scale} onChange={e => setScale(+e.target.value)} /><output>{scale.toFixed(1)}×</output></label>
+        <span>{lines.length > 0 && <button aria-pressed={show} onClick={() => setShow(!show)}>Lines</button>}
+          <button aria-pressed={turn} onClick={() => setTurn(!turn)}>{turn ? 'Stop' : 'Turn'}</button>
+          <button onClick={() => { setPick(null); mapRef.current?.easeTo(home); }}>Reset</button></span>
+      </div>
+      <p className="soft">{hint}{lines.length > 0 && ' Climbing lines are approximate and not for navigation.'}</p>
     </div>
   </>;
 }
