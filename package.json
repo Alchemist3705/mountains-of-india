@@ -1,0 +1,27 @@
+{
+  "name": "mountains-of-india",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "worker": "node -e \"require('fs').copyFileSync('node_modules/maplibre-gl/dist/maplibre-gl-worker.mjs','public/map/maplibre-worker.js')\"",
+    "dev": "npm run worker && next dev",
+    "build": "npm run worker && next build",
+    "preview": "npx serve out",
+    "terrain": "python3 scripts/build_terrain.py"
+  },
+  "dependencies": {
+    "@fontsource/cormorant": "^6.0.0",
+    "@fontsource/figtree": "^6.0.0",
+    "maplibre-contour": "^0.2.0",
+    "maplibre-gl": "^6.23.1",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2"
+  }
+}

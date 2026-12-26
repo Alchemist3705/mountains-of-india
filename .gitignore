@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+terrain-source/*.tif
+next-env.d.ts
+*.tsbuildinfo
+public/map/maplibre-worker.js
+public/terrain/*/
+__pycache__
