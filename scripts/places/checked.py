@@ -137,7 +137,7 @@ TWICE={'Blue Mountain','Phuljori Pahar','Jamirapat','Kala Dongar','Girnar Hills'
 for x in d: x['top']=[t for t in x['top'] if t[1] not in TWICE]
 f.write_text(json.dumps(d,ensure_ascii=False,indent=1));print(sum('checked' in x for x in d),'checked')
 # Map labels with the old names, and entries with no real name
-f=R/'public/local/hills.json';h=json.loads(f.read_text());BAD={'Abor Hills','Dafla Hills','Mikir Hills','Pass'};ODD={'g1257615','g1271169'} # second entries for Salher and Girnar, in the wrong place
+f=R/'public/local/hills.json';h=json.loads(f.read_text());BAD={'Abor Hills','Dafla Hills','Mikir Hills','Pass'};ODD={'g1257615','g1271169','o2371682461'} # second entries for Salher and Girnar, in the wrong place
 gone=[x[0] for x in h['hills'] if x[1] in BAD or x[0] in ODD]
 h['hills']=[x for x in h['hills'] if x[0] not in gone];f.write_text(json.dumps(h,ensure_ascii=False,separators=(',',':')))
 f=R/'data/subranges.json';d=json.loads(f.read_text())
