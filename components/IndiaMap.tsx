@@ -201,7 +201,7 @@ const cam = loneView(shape.coordinates.map(p => p[0] as [number, number][]), FRO
       marks = ([[a, `Start: ${start}`], [z, wants.trail.end ?? wants.name]] as const).map(([at, text], i) => { const el = document.createElement('div'), t = document.createElement('span'); el.className = `camp stop${i ? ' end' : ''}`; t.textContent = text; el.append(t); return new maplibregl.Marker({ element: el, opacityWhenCovered: '1' }).setLngLat(at).addTo(map); });
       map.on('idle', settle);
       const turn = (Math.atan2((z[0] - a[0]) * Math.cos((a[1] * Math.PI) / 180), z[1] - a[1]) * 180) / Math.PI, c = box.current!, cam = map.cameraForBounds([[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]], { bearing: turn, padding: { top: 60, bottom: 90, left: Math.min(80, c.clientWidth / 6), right: Math.min(80, c.clientWidth / 6) } });
-      map.flyTo({ ...cam, zoom: Math.min(wants.trail.metres < 2500 ? 14.5 : 13.8, (cam?.zoom ?? 12.5) - 0.3), pitch: 58, bearing: turn, duration: still ? 0 : 2600, essential: true });
+      map.flyTo({ ...cam, zoom: Math.min(wants.trail.metres < 2500 ? 14.5 : 13.8, (cam?.zoom ?? 12.5) - 0.3), pitch: 42, bearing: turn, duration: still ? 0 : 2600, essential: true });
     } else if (wants) {
       const el = document.createElement('div'); el.className = 'here'; mark = new maplibregl.Marker({ element: el, anchor: 'bottom', opacityWhenCovered: '1' }).setLngLat([wants.x, wants.y]).addTo(map);
       map.flyTo({ center: [wants.x, wants.y], zoom: wants.kind === 'hill' ? 12.6 : 11.4, pitch: 60, bearing: map.getBearing(), duration: still ? 0 : 2600, essential: true });
