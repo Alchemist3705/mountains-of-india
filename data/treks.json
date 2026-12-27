@@ -35,41 +35,6 @@
   ]
  },
  {
-  "slug": "kheerganga",
-  "name": "Kheerganga",
-  "state": "Himachal Pradesh",
-  "area": "Parvati Valley, beyond Kasol",
-  "x": 77.5094,
-  "y": 31.9917,
-  "height": 2960,
-  "level": "Moderate",
-  "time": "day",
-  "walk": "10 to 13 km each way from Barshaini, depending on the path",
-  "hours": "4 to 6 hours up",
-  "season": "Mid-March to June, and mid-September to mid-November",
-  "start": "Barshaini, Kullu, Himachal Pradesh",
-  "text": "A forest walk past waterfalls to a high meadow with a hot spring.",
-  "know": [
-   "It is a long day out and back, so start early in the morning.",
-   "The hot spring is a holy place. Follow the bathing rules posted there."
-  ],
-  "rules": "Travel guides say the forest department stopped overnight camping here in July 2024. Plan to return the same day, and register at Barshaini before you start.",
-  "sources": [
-   {
-    "title": "Discover with Dheeraj: Kheerganga",
-    "url": "https://discoverwithdheeraj.com/kheerganga-trek-travel-guide-beginners/"
-   },
-   {
-    "title": "Indiahikes: Kheerganga",
-    "url": "https://indiahikes.com/documented-trek/kheerganga-buni-buni-pass"
-   },
-   {
-    "title": "TravelTriangle: Kheerganga",
-    "url": "https://traveltriangle.com/blog/kheerganga-trek/"
-   }
-  ]
- },
- {
   "slug": "tungnath-chandrashila",
   "name": "Tungnath and Chandrashila",
   "state": "Uttarakhand",
@@ -101,6 +66,295 @@
    {
     "title": "Explurger: Chandrashila",
     "url": "https://blog.explurger.com/?p=11277"
+   }
+  ]
+ },
+ {
+  "slug": "lohagad",
+  "name": "Lohagad",
+  "state": "Maharashtra",
+  "area": "Sahyadri, near Lonavala",
+  "x": 73.4766,
+  "y": 18.7102,
+  "height": null,
+  "level": "Easy",
+  "time": "half",
+  "walk": "About 7 km each way from Malavli station, or a short climb from Lohagadwadi",
+  "hours": "About 4 hours in all, or more if you walk from the station",
+  "season": "All year. The steps are slippery in the monsoon",
+  "start": "Lohagadwadi, Pune, Maharashtra",
+  "text": "An easy fort walk that you can reach by local train. Most of the climb is on stone steps.",
+  "know": [
+   "Taxis can drop you at Lohagadwadi, right below the fort."
+  ],
+  "rules": "Check the opening hours and ticket at the fort gate.",
+  "sources": [
+   {
+    "title": "Thrillophilia: Lohagad",
+    "url": "https://www.thrillophilia.com/attractions/lohagad"
+   },
+   {
+    "title": "Explurger: Lohagad",
+    "url": "https://blog.explurger.com/lohagad-trek/"
+   }
+  ]
+ },
+ {
+  "slug": "skandagiri",
+  "name": "Skandagiri",
+  "state": "Karnataka",
+  "area": "Near Chikkaballapur, north of Bengaluru",
+  "x": 77.683,
+  "y": 13.4178,
+  "height": null,
+  "level": "Moderate",
+  "time": "half",
+  "walk": "About 8 km there and back",
+  "hours": "Most people are back by 9 or 10 in the morning",
+  "season": "Dry weather. The trail can close in heavy rain",
+  "start": "Kalavara, Chikkaballapur, Karnataka",
+  "text": "A sunrise walk to an old hill fort, known for the sea of cloud that sometimes fills the plain below.",
+  "know": [
+   "It is about 60 to 70 km from Bengaluru."
+  ],
+  "rules": "You must book online first, at aranyavihaara.karnataka.gov.in. The number of people is limited for each slot.",
+  "sources": [
+   {
+    "title": "Karnataka Tourism: Skandagiri",
+    "url": "https://www.karnatakatourism.org/skandagiri-trek/"
+   }
+  ]
+ },
+ {
+  "slug": "dolphins-nose",
+  "name": "Dolphin’s Nose",
+  "state": "Tamil Nadu",
+  "area": "Palani Hills, Kodaikanal",
+  "x": 77.4872,
+  "y": 10.209,
+  "height": 2056,
+  "level": "Easy",
+  "time": "half",
+  "walk": "About 1 km each way from Vattakanal",
+  "hours": "30 to 45 minutes down, and longer back up",
+  "season": "October to May",
+  "start": "Vattakanal, Kodaikanal, Tamil Nadu",
+  "text": "A flat rock that sticks out over a deep valley, reached by a short, steep forest path.",
+  "know": [
+   "There is no railing. Do not walk to the tip for a photo, above all when it is wet or windy.",
+   "The way back is uphill."
+  ],
+  "rules": "The longer trek beyond it, to Vellagavi and Kumbakkarai, needs a permit from the Trek Tamil Nadu website.",
+  "sources": [
+   {
+    "title": "Culture Trip: Vattakanal",
+    "url": "https://theculturetrip.com/asia/india/state-of-tamil-nadu/articles/a-guide-to-vattakanal-tamil-nadus-tranquil-hill-station"
+   },
+   {
+    "title": "Lonely Planet: Dolphin’s Nose",
+    "url": "https://www.lonelyplanet.com/india/tamil-nadu/kodaikanal-kodai/attractions/dolphins-nose/a/poi-sig/1608034/356504"
+   },
+   {
+    "title": "Indiahikes: Vattakanal to Vellagavi",
+    "url": "https://indiahikes.com/documented-trek/vattakanal-vellagavi-kumbakari-falls-trek-kodaikanal"
+   }
+  ]
+ },
+ {
+  "slug": "girnar",
+  "name": "Girnar",
+  "state": "Gujarat",
+  "area": "Junagadh",
+  "x": 70.5333,
+  "y": 21.5275,
+  "height": 1117,
+  "level": "Moderate, but many steps",
+  "time": "day",
+  "walk": "About 10,000 steps from Bhavnath to the Dattatreya temple",
+  "hours": "About 6 hours up, and 4 hours down",
+  "season": "November to February",
+  "start": "Bhavnath Taleti, Junagadh, Gujarat",
+  "text": "A sacred mountain for Hindus and Jains, climbed on stone steps past many temples.",
+  "know": [
+   "Start before dawn, because there is little shade.",
+   "A ropeway goes to the Ambaji temple, about halfway. From there it is still about 4,000 to 5,000 steps to Dattatreya."
+  ],
+  "rules": "Check the ropeway times and tickets before you go. It can stop in strong wind.",
+  "sources": [
+   {
+    "title": "Gujarat Tourism: Girnar Hill",
+    "url": "https://gujarattourism.com/saurashtra/junagadh/girnar-hill.html"
+   },
+   {
+    "title": "Explore with Ecokats: ropeway",
+    "url": "https://www.explorewithecokats.com/girnar-ropeway-asias-longest-ropeway/"
+   }
+  ]
+ },
+ {
+  "slug": "thajiwas-glacier",
+  "name": "Thajiwas Glacier",
+  "state": "Jammu and Kashmir",
+  "area": "Sonamarg",
+  "x": 75.27,
+  "y": 34.2912,
+  "height": 2800,
+  "level": "Easy",
+  "time": "half",
+  "walk": "3 to 4 km each way from Sonamarg",
+  "hours": "About 2 hours each way",
+  "season": "May to September",
+  "start": "Sonamarg, Ganderbal, Jammu and Kashmir",
+  "text": "A gentle walk from the meadows of Sonamarg towards a glacier, with snow patches even in summer.",
+  "know": [
+   "Ponies share the path. You do not need one, so say no politely if you want to walk.",
+   "Do not walk onto the glacier or under snow bridges."
+  ],
+  "rules": "No ticket is needed. Check local travel advice for Kashmir before you go, and carry your identity card.",
+  "sources": [
+   {
+    "title": "Trawell: Thajiwas",
+    "url": "https://trawell.in/jammu-kashmir/sonamarg/thajiwas-glacier"
+   },
+   {
+    "title": "Vargis Khan: Thajiwas",
+    "url": "https://vargiskhan.com/log/?p=36017"
+   }
+  ]
+ },
+ {
+  "slug": "double-decker-root-bridge",
+  "name": "Double decker root bridge",
+  "state": "Meghalaya",
+  "area": "Khasi Hills, near Cherrapunji (Sohra)",
+  "x": 91.6714,
+  "y": 25.251,
+  "height": null,
+  "level": "Moderate",
+  "time": "day",
+  "walk": "About 3 km each way from Tyrna, with about 3,500 steps",
+  "hours": "5 to 6 hours in all",
+  "season": "October to March, when the steps are dry",
+  "start": "Tyrna, East Khasi Hills, Meghalaya",
+  "text": "A bridge on two levels, grown from living tree roots by the Khasi people of Nongriat village.",
+  "know": [
+   "You walk down first and climb back up at the end, so save your strength.",
+   "Strong walkers can go on for about an hour more to Rainbow Falls."
+  ],
+  "rules": "One travel guide says a registered local guide has been compulsory since July 2025. Another says the bridge is usually closed on Sundays. There is a small entry fee, so carry cash.",
+  "sources": [
+   {
+    "title": "Meghalaya Tourism: Nongriat",
+    "url": "https://meghalayatourism.in/explore/destinations/by-interest/living-root-bridges/nongriat/"
+   },
+   {
+    "title": "Discover with Dheeraj: root bridges",
+    "url": "https://discoverwithdheeraj.com/meghalaya-living-root-bridges-trek-guide-2026/"
+   },
+   {
+    "title": "WanderOn: root bridge",
+    "url": "https://wanderon.in/blogs/double-decker-living-root-bridge"
+   }
+  ]
+ },
+ {
+  "slug": "dzukou-valley",
+  "name": "Dzukou Valley",
+  "state": "Nagaland",
+  "area": "Naga Hills, near Kohima",
+  "x": 94.0797,
+  "y": 25.5611,
+  "height": 2450,
+  "level": "Moderate",
+  "time": "days",
+  "walk": "About 8 km each way from the Viswema side",
+  "hours": "3 to 5 hours each way. Most people stay one night",
+  "season": "June to September for flowers. Drier months for clear views",
+  "start": "Viswema, Kohima, Nagaland",
+  "text": "A wide green valley of soft, rolling hills on the border of Nagaland and Manipur, known for its own lily.",
+  "know": [
+   "The path from Viswema is gentler. The one from Jakhama (Zakhama) is steeper.",
+   "There is a simple rest house in the valley. Carry warm clothes and take your rubbish back."
+  ],
+  "rules": "Indians from other states need an Inner Line Permit for Nagaland. There is a small entry fee at the start of the trail.",
+  "sources": [
+   {
+    "title": "Jessie on a Journey: Dzukou",
+    "url": "https://jessieonajourney.com/dzukou-valley-trek/"
+   },
+   {
+    "title": "Explurger: Dzukou",
+    "url": "https://blog.explurger.com/?p=7114"
+   },
+   {
+    "title": "Indiahikes: Dzukou",
+    "url": "https://indiahikes.com/documented-trek/dzukou-valley-and-japfu-peak-trek"
+   }
+  ]
+ },
+ {
+  "slug": "valley-of-flowers",
+  "name": "Valley of Flowers",
+  "state": "Uttarakhand",
+  "area": "Garhwal, Chamoli district",
+  "x": 79.5975,
+  "y": 30.7247,
+  "height": 3500,
+  "level": "Moderate",
+  "time": "days",
+  "walk": "About 10 km from Pulna to Ghangaria, then 4 km to the valley, each way",
+  "hours": "4 to 6 hours to Ghangaria, then 2 to 3 hours to the valley",
+  "season": "Mid-July to mid-August, for the flowers",
+  "start": "Pulna, Govindghat, Uttarakhand",
+  "text": "A high valley that fills with wild flowers in the rains. It is a World Heritage Site.",
+  "know": [
+   "You sleep at Ghangaria and visit the valley as a day walk.",
+   "It rains often in flower season. Carry a proper rain jacket, and check the road before you leave."
+  ],
+  "rules": "In 2026 the park was open from 1 June to 31 October. You need an entry permit, sold online or at Ghangaria. Camping inside the valley is not allowed.",
+  "sources": [
+   {
+    "title": "Outlook Traveller: 2026 season",
+    "url": "https://www.outlooktraveller.com/News/valley-of-flowers-national-park-opens-for-2026-season-in-uttarakhand"
+   },
+   {
+    "title": "Discover with Dheeraj: Valley of Flowers",
+    "url": "https://discoverwithdheeraj.com/valley-of-flowers-trek-travel-guide/"
+   }
+  ]
+ },
+ {
+  "slug": "kheerganga",
+  "name": "Kheerganga",
+  "state": "Himachal Pradesh",
+  "area": "Parvati Valley, beyond Kasol",
+  "x": 77.5094,
+  "y": 31.9917,
+  "height": 2960,
+  "level": "Moderate",
+  "time": "day",
+  "walk": "10 to 13 km each way from Barshaini, depending on the path",
+  "hours": "4 to 6 hours up",
+  "season": "Mid-March to June, and mid-September to mid-November",
+  "start": "Barshaini, Kullu, Himachal Pradesh",
+  "text": "A forest walk past waterfalls to a high meadow with a hot spring.",
+  "know": [
+   "It is a long day out and back, so start early in the morning.",
+   "The hot spring is a holy place. Follow the bathing rules posted there."
+  ],
+  "rules": "Travel guides say the forest department stopped overnight camping here in July 2024. Plan to return the same day, and register at Barshaini before you start.",
+  "sources": [
+   {
+    "title": "Discover with Dheeraj: Kheerganga",
+    "url": "https://discoverwithdheeraj.com/kheerganga-trek-travel-guide-beginners/"
+   },
+   {
+    "title": "Indiahikes: Kheerganga",
+    "url": "https://indiahikes.com/documented-trek/kheerganga-buni-buni-pass"
+   },
+   {
+    "title": "TravelTriangle: Kheerganga",
+    "url": "https://traveltriangle.com/blog/kheerganga-trek/"
    }
   ]
  },
@@ -271,62 +525,6 @@
   ]
  },
  {
-  "slug": "lohagad",
-  "name": "Lohagad",
-  "state": "Maharashtra",
-  "area": "Sahyadri, near Lonavala",
-  "x": 73.4766,
-  "y": 18.7102,
-  "height": null,
-  "level": "Easy",
-  "time": "half",
-  "walk": "About 7 km each way from Malavli station, or a short climb from Lohagadwadi",
-  "hours": "About 4 hours in all, or more if you walk from the station",
-  "season": "All year. The steps are slippery in the monsoon",
-  "start": "Lohagadwadi, Pune, Maharashtra",
-  "text": "An easy fort walk that you can reach by local train. Most of the climb is on stone steps.",
-  "know": [
-   "Taxis can drop you at Lohagadwadi, right below the fort."
-  ],
-  "rules": "Check the opening hours and ticket at the fort gate.",
-  "sources": [
-   {
-    "title": "Thrillophilia: Lohagad",
-    "url": "https://www.thrillophilia.com/attractions/lohagad"
-   },
-   {
-    "title": "Explurger: Lohagad",
-    "url": "https://blog.explurger.com/lohagad-trek/"
-   }
-  ]
- },
- {
-  "slug": "skandagiri",
-  "name": "Skandagiri",
-  "state": "Karnataka",
-  "area": "Near Chikkaballapur, north of Bengaluru",
-  "x": 77.683,
-  "y": 13.4178,
-  "height": null,
-  "level": "Moderate",
-  "time": "half",
-  "walk": "About 8 km there and back",
-  "hours": "Most people are back by 9 or 10 in the morning",
-  "season": "Dry weather. The trail can close in heavy rain",
-  "start": "Kalavara, Chikkaballapur, Karnataka",
-  "text": "A sunrise walk to an old hill fort, known for the sea of cloud that sometimes fills the plain below.",
-  "know": [
-   "It is about 60 to 70 km from Bengaluru."
-  ],
-  "rules": "You must book online first, at aranyavihaara.karnataka.gov.in. The number of people is limited for each slot.",
-  "sources": [
-   {
-    "title": "Karnataka Tourism: Skandagiri",
-    "url": "https://www.karnatakatourism.org/skandagiri-trek/"
-   }
-  ]
- },
- {
   "slug": "tadiandamol",
   "name": "Tadiandamol",
   "state": "Karnataka",
@@ -388,37 +586,229 @@
   ]
  },
  {
-  "slug": "double-decker-root-bridge",
-  "name": "Double decker root bridge",
+  "slug": "prashar-lake",
+  "name": "Prashar Lake",
+  "state": "Himachal Pradesh",
+  "area": "Mandi district",
+  "x": 77.1011,
+  "y": 31.7545,
+  "height": 2730,
+  "level": "Easy to moderate",
+  "time": "days",
+  "walk": "About 8 km each way from Bagi (Baggi) village",
+  "hours": "4 to 5 hours up, and 3 to 4 hours down",
+  "season": "April to June, and September to November. January and February for snow",
+  "start": "Bagi, Mandi, Himachal Pradesh",
+  "text": "A round lake with a floating island and an old wooden temple beside it.",
+  "know": [
+   "You can walk up and come back the next day. A road also reaches the lake.",
+   "There is more than one Baggi in Himachal. You want the one near Kataula, about 26 km from Mandi."
+  ],
+  "rules": "Ask in Bagi or at the temple where camping is allowed now.",
+  "sources": [
+   {
+    "title": "Discover with Dheeraj: Prashar Lake",
+    "url": "https://discoverwithdheeraj.com/prashar-lake-trek-comprehensive-guide/"
+   },
+   {
+    "title": "Indiahikes: Prashar Lake",
+    "url": "https://indiahikes.com/documented-trek/prashar-lake-trek"
+   }
+  ]
+ },
+ {
+  "slug": "barsey",
+  "name": "Barsey rhododendron walk",
+  "state": "Sikkim",
+  "area": "Singalila Ridge, West Sikkim",
+  "x": 88.118,
+  "y": 27.194,
+  "height": 3000,
+  "level": "Easy",
+  "time": "day",
+  "walk": "4 to 5 km each way from Hilley",
+  "hours": "About 1.5 to 3 hours each way",
+  "season": "March and April, when the rhododendrons bloom",
+  "start": "Hilley, West Sikkim, Sikkim",
+  "text": "A soft forest path through rhododendrons, with views of Kangchenjunga on clear days.",
+  "know": [
+   "There is a trekkers’ hut at Barsey if you want to stay the night."
+  ],
+  "rules": "Buy the sanctuary permit at the gate in Hilley. Foreigners also need a permit to enter Sikkim.",
+  "sources": [
+   {
+    "title": "Wikipedia: Varsey sanctuary",
+    "url": "https://en.wikipedia.org/wiki/Varsey_Rhododendron_Sanctuary"
+   },
+   {
+    "title": "Native Planet: Barsey",
+    "url": "https://www.nativeplanet.com/travel-guide/trek-through-the-pink-blossoms-at-the-barsey-rhododendron-sanctuary-003358.html"
+   },
+   {
+    "title": "Tale of 2 Backpackers: Barsey",
+    "url": "https://taleof2backpackers.com/barsey-rhododendron-sanctuary/"
+   }
+  ]
+ },
+ {
+  "slug": "david-scott-trail",
+  "name": "David Scott Trail",
   "state": "Meghalaya",
-  "area": "Khasi Hills, near Cherrapunji (Sohra)",
-  "x": 91.6714,
-  "y": 25.251,
+  "area": "Khasi Hills, near Shillong",
+  "x": 91.7576,
+  "y": 25.445,
+  "height": null,
+  "level": "Easy to moderate",
+  "time": "day",
+  "walk": "About 16 km one way, from Mawphlang to Lad Mawphlang",
+  "hours": "4 to 7 hours",
+  "season": "October to May",
+  "start": "Mawphlang, East Khasi Hills, Meghalaya",
+  "text": "Part of an old trade road from British times, over open hills and past streams and Khasi villages.",
+  "know": [
+   "It starts near the sacred grove at Mawphlang.",
+   "You finish in a different place, so arrange a car at the other end."
+  ],
+  "rules": "There are few signboards. Meghalaya Tourism recommends a local guide.",
+  "sources": [
+   {
+    "title": "Meghalaya Tourism: David Scott Trail",
+    "url": "https://meghalayatourism.in/explore/destinations/by-region/khasi-hills/david-scott-trail/"
+   },
+   {
+    "title": "Holidify: David Scott Trail",
+    "url": "https://www.holidify.com/places/shillong/david-scott-trail-sightseeing-3472.html"
+   }
+  ]
+ },
+ {
+  "slug": "parasnath-shikharji",
+  "name": "Parasnath (Shikharji)",
+  "state": "Jharkhand",
+  "area": "Giridih district",
+  "x": 86.1286,
+  "y": 23.9636,
+  "height": 1365,
+  "level": "Moderate, but long",
+  "time": "day",
+  "walk": "About 9 km each way from Madhuban. The full round of all the shrines is about 27 km",
+  "hours": "8 to 12 hours for the full round",
+  "season": "October to March",
+  "start": "Madhuban, Giridih, Jharkhand",
+  "text": "The highest hill in Jharkhand. It is one of the holiest places for Jains, and Santhals honour it as Marang Buru.",
+  "know": [
+   "Pilgrims start long before dawn. Carry a torch.",
+   "Much of the climb is on steps."
+  ],
+  "rules": "This is a place of worship. Do not carry meat, alcohol or tobacco, and dress and behave with respect.",
+  "sources": [
+   {
+    "title": "Siddhachalam: Shikharji Yatra",
+    "url": "https://www.siddhachalam.org/about/shikharji-at-siddhachalam/shikharji-yatra/"
+   },
+   {
+    "title": "Native Planet: Parasnath Hill",
+    "url": "https://www.nativeplanet.com/giridih/attractions/parasnath-hill/"
+   }
+  ]
+ },
+ {
+  "slug": "chauragarh",
+  "name": "Chauragarh",
+  "state": "Madhya Pradesh",
+  "area": "Satpura, Pachmarhi",
+  "x": 78.4405,
+  "y": 22.4148,
+  "height": 1319,
+  "level": "Moderate",
+  "time": "half",
+  "walk": "About 3.5 to 4 km each way from the Mahadeo side",
+  "hours": "About 5 hours there and back",
+  "season": "October to June",
+  "start": "Mahadeo Cave, Pachmarhi, Madhya Pradesh",
+  "text": "A forest path and about 1,300 steps lead to a hilltop Shiva temple, where pilgrims leave tridents.",
+  "know": [
+   "Monkeys live near the steps. Keep food inside your bag.",
+   "Start down by the middle of the afternoon, before it gets dark."
+  ],
+  "rules": "Very large crowds come at Mahashivaratri. Choose another week if you want a quiet walk.",
+  "sources": [
+   {
+    "title": "Lonely Planet: Chauragarh",
+    "url": "https://www.lonelyplanet.com/points-of-interest/chauragarh/1308191"
+   },
+   {
+    "title": "Outlook Traveller: Shivaratri Mela",
+    "url": "https://site.outlookindia.com/traveller/ot-getaway-guides/pachmarhi-shivaratri-mela/"
+   }
+  ]
+ },
+ {
+  "slug": "kumbhalgarh-ranakpur",
+  "name": "Kumbhalgarh to Ranakpur",
+  "state": "Rajasthan",
+  "area": "Aravalli Range",
+  "x": 73.5803,
+  "y": 25.1495,
+  "height": null,
+  "level": "Easy to moderate",
+  "time": "day",
+  "walk": "About 16 km one way, mostly downhill at first",
+  "hours": "4 to 5 hours",
+  "season": "Winter months. It is very hot in summer",
+  "start": "Kumbhalgarh Fort, Rajsamand, Rajasthan",
+  "text": "A forest walk between a great hill fort and the marble Jain temple at Ranakpur.",
+  "know": [
+   "You finish in a different place, so arrange a car at Ranakpur.",
+   "Leopards and sloth bears live in this forest. Stay with your guide."
+  ],
+  "rules": "The path goes through Kumbhalgarh Wildlife Sanctuary. You need an entry permit, and should go with a guide or forest guard.",
+  "sources": [
+   {
+    "title": "Thrillophilia: Kumbhalgarh to Ranakpur",
+    "url": "https://spicejet.thrillophilia.com/tours/kumbhalgarh-ranakpur-trekking-day-out-experience-grandeur-of-rajasthan"
+   },
+   {
+    "title": "Experience Travel Group: the walk",
+    "url": "https://www.experiencetravelgroup.com/india/exp/kumbhalgarh-to-ranakpur-trek"
+   },
+   {
+    "title": "Outlook Traveller: the sanctuary",
+    "url": "https://www.outlookindia.com/traveller/ot-getaway-guides/kumbhalgarh-wildlife-sanctuary/"
+   }
+  ]
+ },
+ {
+  "slug": "chembra-heart-lake",
+  "name": "Chembra heart lake",
+  "state": "Kerala",
+  "area": "Wayanad",
+  "x": 76.0828,
+  "y": 11.5473,
   "height": null,
   "level": "Moderate",
   "time": "day",
-  "walk": "About 3 km each way from Tyrna, with about 3,500 steps",
-  "hours": "5 to 6 hours in all",
-  "season": "October to March, when the steps are dry",
-  "start": "Tyrna, East Khasi Hills, Meghalaya",
-  "text": "A bridge on two levels, grown from living tree roots by the Khasi people of Nongriat village.",
+  "walk": "Guides give 4 to 4.5 km each way from the forest office",
+  "hours": "About 3 hours up",
+  "season": "September to February",
+  "start": "Chembra Peak forest office, Meppadi, Wayanad, Kerala",
+  "text": "A climb through tea gardens and grassland to a small lake shaped like a heart.",
   "know": [
-   "You walk down first and climb back up at the end, so save your strength.",
-   "Strong walkers can go on for about an hour more to Rainbow Falls."
+   "The summit of Chembra Peak, 2,100 m, is closed to visitors. Walks end at the lake."
   ],
-  "rules": "One travel guide says a registered local guide has been compulsory since July 2025. Another says the bridge is usually closed on Sundays. There is a small entry fee, so carry cash.",
+  "rules": "You need a permit and guide from the forest office at Meppadi. Only a limited number of people can go each day, so arrive early. The trail can close in the dry season because of fire, or in heavy rain.",
   "sources": [
    {
-    "title": "Meghalaya Tourism: Nongriat",
-    "url": "https://meghalayatourism.in/explore/destinations/by-interest/living-root-bridges/nongriat/"
+    "title": "TravelTriangle: Chembra",
+    "url": "https://traveltriangle.com/blog/chembra-peak-trek"
    },
    {
-    "title": "Discover with Dheeraj: root bridges",
-    "url": "https://discoverwithdheeraj.com/meghalaya-living-root-bridges-trek-guide-2026/"
+    "title": "Indiahikes: Chembra",
+    "url": "https://indiahikes.com/documented-trek/chembra-peak-trek"
    },
    {
-    "title": "WanderOn: root bridge",
-    "url": "https://wanderon.in/blogs/double-decker-living-root-bridge"
+    "title": "TrekGo: Chembra",
+    "url": "https://trekgo.in/blog/chembra-peak-trek-guide"
    }
   ]
  }

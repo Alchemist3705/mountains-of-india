@@ -5,7 +5,7 @@ import PeakList from '@/components/PeakList';
 import TrekList from '@/components/TrekList';
 import { climbing, isWalk } from '@/lib/climbing';
 import { BASE, peaks } from '@/lib/data';
-export const metadata: Metadata = { title: 'Easy treks', description: 'Short and easy treks in India for beginners, families and weekends: Triund, Kheerganga, Chandrashila, Rajmachi, Skandagiri and more.' };
+export const metadata: Metadata = { title: 'Easy treks', description: 'Short and easy treks in India for beginners, families and weekends: Triund, Kheerganga, Chandrashila, Valley of Flowers, Dzukou, Girnar and more.' };
 export default function Treks() {
   return <><Header /><main className="page"><h1>Easy treks</h1><p className="lede">You do not need to be a climber. These walks suit beginners with ordinary fitness.</p><TrekList />
     <h2 className="mid">Hilltops you can visit</h2><p className="lede">Reached by a path or a road. Each has its own page.</p><PeakList peaks={peaks.filter(p => isWalk(climbing[p.slug]) && p.slug !== 'saramati')} />
