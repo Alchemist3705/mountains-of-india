@@ -1,0 +1,425 @@
+[
+ {
+  "slug": "triund",
+  "name": "Triund",
+  "state": "Himachal Pradesh",
+  "area": "Dhauladhar, above McLeod Ganj",
+  "x": 76.355,
+  "y": 32.259,
+  "height": 2850,
+  "level": "Easy to moderate",
+  "time": "day",
+  "walk": "6 km each way from Galu Devi temple, or 9 km from McLeod Ganj",
+  "hours": "4 to 5 hours up, about 3 hours down",
+  "season": "March to June, and September to November",
+  "start": "Galu Devi Temple, Dharamkot, Himachal Pradesh",
+  "text": "A grassy ridge facing the snow wall of the Dhauladhar. For many people in north India, it is their first trek.",
+  "know": [
+   "The path is clear most of the way. The last part is steep.",
+   "You can go up and come back on the same day if you start early."
+  ],
+  "rules": "There is a forest check post near Galu Devi temple, where a small entry fee is reported. Camping rules have changed in recent years, so ask there before you plan a night on top.",
+  "sources": [
+   {
+    "title": "Discover with Dheeraj: Triund",
+    "url": "https://discoverwithdheeraj.com/how-to-plan-a-trip-to-triund-trek-over-weekend/"
+   },
+   {
+    "title": "Indiahikes: Triund",
+    "url": "https://indiahikes.com/documented-trek/triund-trek"
+   },
+   {
+    "title": "Travel Coffee: Triund",
+    "url": "https://travelcoffee.in/blog/triund-trek-from-mcleodganj"
+   }
+  ]
+ },
+ {
+  "slug": "kheerganga",
+  "name": "Kheerganga",
+  "state": "Himachal Pradesh",
+  "area": "Parvati Valley, beyond Kasol",
+  "x": 77.5094,
+  "y": 31.9917,
+  "height": 2960,
+  "level": "Moderate",
+  "time": "day",
+  "walk": "10 to 13 km each way from Barshaini, depending on the path",
+  "hours": "4 to 6 hours up",
+  "season": "Mid-March to June, and mid-September to mid-November",
+  "start": "Barshaini, Kullu, Himachal Pradesh",
+  "text": "A forest walk past waterfalls to a high meadow with a hot spring.",
+  "know": [
+   "It is a long day out and back, so start early in the morning.",
+   "The hot spring is a holy place. Follow the bathing rules posted there."
+  ],
+  "rules": "Travel guides say the forest department stopped overnight camping here in July 2024. Plan to return the same day, and register at Barshaini before you start.",
+  "sources": [
+   {
+    "title": "Discover with Dheeraj: Kheerganga",
+    "url": "https://discoverwithdheeraj.com/kheerganga-trek-travel-guide-beginners/"
+   },
+   {
+    "title": "Indiahikes: Kheerganga",
+    "url": "https://indiahikes.com/documented-trek/kheerganga-buni-buni-pass"
+   },
+   {
+    "title": "TravelTriangle: Kheerganga",
+    "url": "https://traveltriangle.com/blog/kheerganga-trek/"
+   }
+  ]
+ },
+ {
+  "slug": "tungnath-chandrashila",
+  "name": "Tungnath and Chandrashila",
+  "state": "Uttarakhand",
+  "area": "Garhwal, above Chopta",
+  "x": 79.22,
+  "y": 30.4836,
+  "height": null,
+  "level": "Easy to moderate",
+  "time": "day",
+  "walk": "5 km each way from Chopta: 3.5 km to the temple, then 1.5 km to the top",
+  "hours": "About 3 hours to the temple, then 1 hour to the top",
+  "season": "April to June, and September to November",
+  "start": "Chopta, Rudraprayag, Uttarakhand",
+  "text": "A stone path climbs to Tungnath, known as the highest Shiva temple in the world. A steeper path goes on to the summit of Chandrashila.",
+  "know": [
+   "Guides give the height of Chandrashila as anything from 3,690 m to 4,000 m.",
+   "In winter snow can close the road to Chopta. The upper path is then icy and needs proper gear."
+  ],
+  "rules": "The temple opens in April or May and closes for the winter around early November. Check the dates before you travel.",
+  "sources": [
+   {
+    "title": "Wikipedia: Chandrashila",
+    "url": "https://en.wikipedia.org/wiki/Chandrashila"
+   },
+   {
+    "title": "Indiahikes: Tungnath",
+    "url": "https://indiahikes.com/blog/the-complete-guide-to-tungnath-temple-history-trek-distance-weather--opening-dates"
+   },
+   {
+    "title": "Explurger: Chandrashila",
+    "url": "https://blog.explurger.com/?p=11277"
+   }
+  ]
+ },
+ {
+  "slug": "nag-tibba",
+  "name": "Nag Tibba",
+  "state": "Uttarakhand",
+  "area": "Garhwal, near Mussoorie",
+  "x": 78.1515,
+  "y": 30.5865,
+  "height": 3022,
+  "level": "Easy to moderate",
+  "time": "days",
+  "walk": "About 16 km there and back from Pantwari",
+  "hours": "Usually 2 days, with one night in a tent",
+  "season": "March and April are popular",
+  "start": "Pantwari, Tehri Garhwal, Uttarakhand",
+  "text": "A short climb to a real summit, often chosen as a first night out in the Himalaya. The hill is named after the serpent god Nag Devta.",
+  "know": [
+   "It is one of the shortest two-day treks in Uttarakhand."
+  ],
+  "rules": "Ask the forest office or your guide about the current entry fee and camping rules.",
+  "sources": [
+   {
+    "title": "Explurger: treks for beginners",
+    "url": "https://blog.explurger.com/himalayan-treks-for-beginners/"
+   },
+   {
+    "title": "Trek The Himalayas: beginner treks",
+    "url": "https://trekthehimalayas.com/beginner-treks-in-india"
+   },
+   {
+    "title": "Indian Holiday: Uttarakhand trails",
+    "url": "https://www.indianholiday.com/blog/shepherd-trails-in-uttarakhand/"
+   }
+  ]
+ },
+ {
+  "slug": "dayara-bugyal",
+  "name": "Dayara Bugyal",
+  "state": "Uttarakhand",
+  "area": "Garhwal, near Uttarkashi",
+  "x": 78.5437,
+  "y": 30.8362,
+  "height": 3650,
+  "level": "Easy to moderate",
+  "time": "days",
+  "walk": "18 to 22 km there and back",
+  "hours": "3 to 6 days, depending on the plan",
+  "season": "Summer and autumn. Expect snow in winter",
+  "start": "Raithal, Uttarkashi, Uttarakhand",
+  "text": "Forest gives way to a wide, high meadow with open views of snow peaks.",
+  "know": [
+   "You can start from Raithal or from Barsu.",
+   "The climb is gradual, but the top is high enough to give you a headache. Go up slowly."
+  ],
+  "rules": "Meadows like this one are protected. Ask locally where camping is allowed.",
+  "sources": [
+   {
+    "title": "Explurger: treks for beginners",
+    "url": "https://blog.explurger.com/himalayan-treks-for-beginners/"
+   },
+   {
+    "title": "Indian Holiday: Uttarakhand trails",
+    "url": "https://www.indianholiday.com/blog/shepherd-trails-in-uttarakhand/"
+   }
+  ]
+ },
+ {
+  "slug": "kedarkantha",
+  "name": "Kedarkantha",
+  "state": "Uttarakhand",
+  "area": "Garhwal, above Sankri",
+  "x": 78.1719,
+  "y": 31.023,
+  "height": 3810,
+  "level": "Moderate",
+  "time": "days",
+  "walk": "20 to 23 km there and back from Sankri",
+  "hours": "5 to 6 days, with the drive",
+  "season": "December to April, for snow",
+  "start": "Sankri, Uttarkashi, Uttarakhand",
+  "text": "A snow trek to a summit that beginners can reach with a guide.",
+  "know": [
+   "Easy does not mean effortless. Expect snow, ice and very cold nights.",
+   "Rent proper boots and warm clothes if you do not own them."
+  ],
+  "rules": "The trail is in Govind Pashu Vihar National Park. Ask about the entry fee and permit at Sankri, and go with a guide in winter.",
+  "sources": [
+   {
+    "title": "Indian Holiday: Uttarakhand trails",
+    "url": "https://www.indianholiday.com/blog/shepherd-trails-in-uttarakhand/"
+   },
+   {
+    "title": "Explurger: treks for beginners",
+    "url": "https://blog.explurger.com/himalayan-treks-for-beginners/"
+   },
+   {
+    "title": "Tour My India: treks for beginners",
+    "url": "https://www.tourmyindia.com/blog/best-himalayan-treks-beginners/"
+   }
+  ]
+ },
+ {
+  "slug": "harishchandragad",
+  "name": "Harishchandragad",
+  "state": "Maharashtra",
+  "area": "Sahyadri, Ahilyanagar district",
+  "x": 73.7758,
+  "y": 19.3883,
+  "height": 1422,
+  "level": "Easy from Pachnai",
+  "time": "day",
+  "walk": "3 to 5 km each way from Pachnai",
+  "hours": "2 to 3 hours up",
+  "season": "August to February",
+  "start": "Pachnai, Ahilyanagar, Maharashtra",
+  "text": "An old hill fort with a Shiva temple, rock-cut caves and Konkan Kada, a huge overhanging cliff.",
+  "know": [
+   "Pachnai is the easiest way up. The path from Khireshwar is longer, and Nalichi Vaat is only for experienced climbers.",
+   "Stay well back from the edge of Konkan Kada, above all in rain, wind or fog."
+  ],
+  "rules": "Indiahikes says no forest permit is needed. Ask in the village about camping.",
+  "sources": [
+   {
+    "title": "Wikipedia: Harishchandragad",
+    "url": "https://en.wikipedia.org/wiki/Harishchandragad"
+   },
+   {
+    "title": "Indiahikes: Harishchandragad",
+    "url": "https://www.indiahikes.com/documented-trek/harishchandragad-trek"
+   },
+   {
+    "title": "Outlook Traveller: Harishchandragad",
+    "url": "https://www.outlooktraveller.com/amp/story/destinations/india/harishchandragad-trek-where-adventure-meets-ancient-history"
+   }
+  ]
+ },
+ {
+  "slug": "rajmachi",
+  "name": "Rajmachi",
+  "state": "Maharashtra",
+  "area": "Sahyadri, between Lonavala and Karjat",
+  "x": 73.3975,
+  "y": 18.8264,
+  "height": 830,
+  "level": "Easy to moderate",
+  "time": "day",
+  "walk": "5 km each way from Kondivade, or 12 km each way from Lonavala",
+  "hours": "One day from Kondivade. Many people take two days from Lonavala",
+  "season": "June to September, for green hills and waterfalls",
+  "start": "Kondivade, Karjat, Maharashtra",
+  "text": "A hill fort in the Sahyadri, with a small village just below it.",
+  "know": [
+   "The Lonavala path is long but gentle. The Kondivade path is short and steep.",
+   "Streams rise fast in the monsoon. Do not cross one in flood."
+  ],
+  "rules": "Homestays are available in the village below the fort. Book ahead for monsoon weekends.",
+  "sources": [
+   {
+    "title": "Indiahikes: Rajmachi",
+    "url": "https://indiahikes.com/documented-trek/rajmachi-trek"
+   },
+   {
+    "title": "Culture Trip: Rajmachi",
+    "url": "https://theculturetrip.com/asia/india/articles/rajmachi-fort-india-nature-lovers-paradise"
+   }
+  ]
+ },
+ {
+  "slug": "lohagad",
+  "name": "Lohagad",
+  "state": "Maharashtra",
+  "area": "Sahyadri, near Lonavala",
+  "x": 73.4766,
+  "y": 18.7102,
+  "height": null,
+  "level": "Easy",
+  "time": "half",
+  "walk": "About 10 km there and back from Malavli station, or a short climb from Lohagadwadi",
+  "hours": "About 4 hours in all",
+  "season": "All year. The steps are slippery in the monsoon",
+  "start": "Lohagadwadi, Pune, Maharashtra",
+  "text": "An easy fort walk that you can reach by local train. Most of the climb is on stone steps.",
+  "know": [
+   "Taxis can drop you at Lohagadwadi, right below the fort."
+  ],
+  "rules": "Check the opening hours and ticket at the fort gate.",
+  "sources": [
+   {
+    "title": "Thrillophilia: Lohagad",
+    "url": "https://www.thrillophilia.com/attractions/lohagad"
+   },
+   {
+    "title": "Explurger: Lohagad",
+    "url": "https://blog.explurger.com/lohagad-trek/"
+   }
+  ]
+ },
+ {
+  "slug": "skandagiri",
+  "name": "Skandagiri",
+  "state": "Karnataka",
+  "area": "Near Chikkaballapur, north of Bengaluru",
+  "x": 77.683,
+  "y": 13.4178,
+  "height": null,
+  "level": "Moderate",
+  "time": "half",
+  "walk": "About 8 km there and back",
+  "hours": "Most people are back by 9 or 10 in the morning",
+  "season": "Best in dry weather. The trail can close in heavy rain",
+  "start": "Kalavara, Chikkaballapur, Karnataka",
+  "text": "A sunrise walk to an old hill fort, known for the sea of cloud that sometimes fills the plain below.",
+  "know": [
+   "It is about 60 to 70 km from Bengaluru."
+  ],
+  "rules": "You must book online first, at aranyavihaara.karnataka.gov.in. The number of people is limited for each slot.",
+  "sources": [
+   {
+    "title": "Karnataka Tourism: Skandagiri",
+    "url": "https://www.karnatakatourism.org/skandagiri-trek/"
+   }
+  ]
+ },
+ {
+  "slug": "tadiandamol",
+  "name": "Tadiandamol",
+  "state": "Karnataka",
+  "area": "Kodagu (Coorg)",
+  "x": 75.6088,
+  "y": 12.2176,
+  "height": 1748,
+  "level": "Easy to moderate",
+  "time": "day",
+  "walk": "About 15 km there and back",
+  "hours": "A full day",
+  "season": "Avoid the heavy monsoon",
+  "start": "Kakkabe, Kodagu, Karnataka",
+  "text": "The highest peak in Kodagu, reached through forest and open grassland.",
+  "know": [
+   "Carry water and food. Mist can hide the path on the grassland."
+  ],
+  "rules": "Check Karnataka’s trek booking site, aranyavihaara.karnataka.gov.in, before you go. Several trails in the state now need a booking.",
+  "sources": [
+   {
+    "title": "Digit: treks in Karnataka",
+    "url": "https://www.godigit.com/explore/trekking/trekking-places-in-karnataka"
+   },
+   {
+    "title": "Thrillophilia: treks near Bengaluru",
+    "url": "https://www.thrillophilia.com/cities/bangalore/tags/trekking"
+   }
+  ]
+ },
+ {
+  "slug": "kudremukh",
+  "name": "Kudremukh",
+  "state": "Karnataka",
+  "area": "Western Ghats, Chikkamagaluru district",
+  "x": 75.2748,
+  "y": 13.1256,
+  "height": 1892,
+  "level": "Moderate, but long",
+  "time": "day",
+  "walk": "About 22 km there and back from Mullodi",
+  "hours": "A full, long day",
+  "season": "After the monsoon",
+  "start": "Mullodi, Kalasa, Chikkamagaluru, Karnataka",
+  "text": "Rolling green hills and stream crossings. The name means “horse face”, after the shape of the peak.",
+  "know": [
+   "This is the longest day walk on our list. Do an easier one first.",
+   "Leeches are common in wet months."
+  ],
+  "rules": "The trail is in a national park, so you need permission before you go. Book through the Karnataka forest department.",
+  "sources": [
+   {
+    "title": "Explurger: Kudremukh",
+    "url": "https://blog.explurger.com/?p=8908"
+   },
+   {
+    "title": "Indiahikes: Karnataka permits",
+    "url": "https://indiahikes.com/karnataka-treks-permit-process"
+   }
+  ]
+ },
+ {
+  "slug": "double-decker-root-bridge",
+  "name": "Double decker root bridge",
+  "state": "Meghalaya",
+  "area": "Khasi Hills, near Cherrapunji (Sohra)",
+  "x": 91.6714,
+  "y": 25.251,
+  "height": null,
+  "level": "Moderate",
+  "time": "day",
+  "walk": "About 3 km each way from Tyrna, with about 3,500 steps",
+  "hours": "5 to 6 hours in all",
+  "season": "October to March, when the steps are dry",
+  "start": "Tyrna, East Khasi Hills, Meghalaya",
+  "text": "A bridge on two levels, grown from living tree roots by the Khasi people of Nongriat village.",
+  "know": [
+   "You walk down first and climb back up at the end, so save your strength.",
+   "Strong walkers can go on for about an hour more to Rainbow Falls."
+  ],
+  "rules": "One travel guide says a registered local guide has been compulsory since July 2025. Another says the bridge is usually closed on Sundays. There is a small entry fee, so carry cash.",
+  "sources": [
+   {
+    "title": "Meghalaya Tourism: Nongriat",
+    "url": "https://meghalayatourism.in/explore/destinations/by-interest/living-root-bridges/nongriat/"
+   },
+   {
+    "title": "Discover with Dheeraj: root bridges",
+    "url": "https://discoverwithdheeraj.com/meghalaya-living-root-bridges-trek-guide-2026/"
+   },
+   {
+    "title": "WanderOn: root bridge",
+    "url": "https://wanderon.in/blogs/double-decker-living-root-bridge"
+   }
+  ]
+ }
+]

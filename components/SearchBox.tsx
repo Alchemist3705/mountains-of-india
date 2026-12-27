@@ -4,6 +4,7 @@ import { useRouter } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { metres, ranges, search } from '@/lib/data';
 import { hillHref, hills, nearHref, places, plain } from '@/lib/local';
+import { treks } from '@/lib/treks';
 import { subranges } from '@/lib/subranges';
 type Hit = { href: string; name: string; note: string };
 /** Finds ranges, peaks, small hills, towns and villages. */
@@ -19,6 +20,7 @@ export default function SearchBox() {
     return () => clearTimeout(wait);
   }, [text]);
   const found: Hit[] = text ? [
+    ...treks.filter(t => t.name.toLowerCase().includes(text)).slice(0, 3).map(t => ({ href: `/trek/${t.slug}/`, name: t.name, note: 'Trek' })),
     ...ranges.filter(r => `${r.name} ${r.where}`.toLowerCase().includes(text)).slice(0, 3).map(r => ({ href: `/range/${r.slug}/`, name: r.name, note: 'Range' })),
     ...subranges.filter(r => r.name.toLowerCase().includes(text)).slice(0, 3).map(r => ({ href: `/subrange/${r.slug}/`, name: r.name, note: r.states })),
     ...search(q).slice(0, 4).map(p => ({ href: `/peak/${p.slug}/`, name: p.name, note: metres(p.height) })),

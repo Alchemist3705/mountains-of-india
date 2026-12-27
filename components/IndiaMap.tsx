@@ -43,7 +43,7 @@ const dots = (hs: Hill[]): GeoJSON.FeatureCollection => ({ type: 'FeatureCollect
 
 export default function IndiaMap({ range: fixed }: { range?: string }) {
   const box = useRef<HTMLDivElement>(null), mapRef = useRef<MapLibre.Map | null>(null), router = useRouter(), path = usePathname(), [flat, setFlat] = useState(false), [ready, setReady] = useState(false);
-  const range = fixed ?? path.match(/^\/range\/([^/]+)/)?.[1], sub = path.match(/^\/subrange\/([^/]+)/)?.[1], now = useRef(range), refresh = useRef(() => {}), { focus } = useAtlas(), wants = path.startsWith('/hill') || path.startsWith('/near') ? focus : null, block = useRef(false), lone = useRef<string | null>(null), [alone, setAlone] = useState(true), [big, setBig] = useState(false);
+  const range = fixed ?? path.match(/^\/range\/([^/]+)/)?.[1], sub = path.match(/^\/subrange\/([^/]+)/)?.[1], now = useRef(range), refresh = useRef(() => {}), { focus } = useAtlas(), wants = path.startsWith('/hill') || path.startsWith('/near') || path.startsWith('/trek/') ? focus : null, block = useRef(false), lone = useRef<string | null>(null), [alone, setAlone] = useState(true), [big, setBig] = useState(false);
 
   useEffect(() => {
     if (!canDraw()) { setFlat(true); return; }
