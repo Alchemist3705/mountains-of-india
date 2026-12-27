@@ -18,3 +18,5 @@ export const LINE = ['#d3341f', '#1257c4', '#8a2bb0', '#0b7a5b'];
 export const compass = (b: number) => ['north', 'north-east', 'east', 'south-east', 'south', 'south-west', 'west', 'north-west'][Math.round(b / 45) % 8];
 const MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 export const day = (d: string) => { const [y, m, n] = d.split('-'); return [n && +n, m && MONTH[+m - 1], y].filter(Boolean).join(' '); };
+/** Closed peaks, and those in military areas. The site does not offer to arrange climbs there. */
+export const notOpen = (slug: string) => climbing[slug]?.status === 'closed' || /not open for ordinary climbing/.test(climbing[slug]?.statusText ?? '');
