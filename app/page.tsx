@@ -23,7 +23,7 @@ export default function Home() {
       <h2 className="mid">Plan a climb</h2>
       <ul className="rows cols">{list(p => ['open', 'check'].includes(climbing[p.slug].status))}</ul>
       <p><Link href="/peaks/" className="more">See all {peaks.length} peaks</Link></p>
-      <h2 className="mid">Hilltops you can visit</h2><ul className="rows cols">{list(p => isWalk(climbing[p.slug]))}</ul>
+      <h2 className="mid">Hilltops you can visit</h2><ul className="rows cols">{list(p => isWalk(climbing[p.slug]) && p.slug !== 'saramati')}</ul>
       <p><Link href="/permits/" className="more">How permits work</Link></p></section>
     <section className="pad two"><div><h2 className="big">Ten ranges, from snow to rainforest</h2><RangeList /><p><Link href="/map/" className="more">Open the map</Link> <Link href="/ranges/" className="more">See all {subranges.length} smaller ranges</Link></p></div><ReliefMap /></section>
     <section className="feature"><img src={`${BASE}/art/ridge.jpg`} alt="Artwork: snow ridges and rock faces in low sunlight" loading="lazy" />
