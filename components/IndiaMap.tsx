@@ -189,15 +189,24 @@ const cam = loneView(shape.coordinates.map(p => p[0] as [number, number][]), FRO
   // Fly to a part of a range, a hill or a village
   useEffect(() => {
     const map = mapRef.current; if (!map || !ready || range) return; now.current = undefined;
-    const still = matchMedia('(prefers-reduced-motion: reduce)').matches, s = subranges.find(x => x.slug === sub), out = map.getSource('outside') as MapLibre.GeoJSONSource; let mark: MapLibre.Marker | null = null;
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches, s = subranges.find(x => x.slug === sub), out = map.getSource('outside') as MapLibre.GeoJSONSource; let mark: MapLibre.Marker | null = null, marks: MapLibre.Marker[] = []; const settle = () => marks.forEach(m => m.setLngLat(m.getLngLat())); // back onto the ground once its tiles are in
     map.setPaintProperty('subs-edge', 'line-width', s ? ['case', ['==', ['get', 'slug'], s.slug], 3.2, 0.8] : 1.4); map.setPaintProperty('subs-edge', 'line-color', s ? ['case', ['==', ['get', 'slug'], s.slug], '#c8502b', '#1f3350'] : '#1f3350');
     if (s && alone) return; // raised by itself below
     if (s) { const w = s.bounds; map.fitBounds([[w[0], w[1]], [w[2], w[3]]], { padding: 46, pitch: 48, bearing: 0, maxZoom: 10.5, duration: still ? 0 : 2200 }); }
-    else if (wants) {
+    else if (wants?.trail) { // the walking path, seen from its start
+      const { line, start } = wants.trail, a = line[0], z = line[line.length - 1], xs = line.map(p => p[0]), ys = line.map(p => p[1]);
+      map.addSource('trail', { type: 'geojson', data: { type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: line } } });
+      const look = { 'line-join': 'round' as const, 'line-cap': 'round' as const };
+      map.addLayer({ id: 'trail-edge', type: 'line', source: 'trail', layout: look, paint: { 'line-color': '#fff', 'line-width': 8 } }, 'places'); map.addLayer({ id: 'trail', type: 'line', source: 'trail', layout: look, paint: { 'line-color': '#d3341f', 'line-width': 4 } }, 'places');
+      marks = ([[a, `Start: ${start}`], [z, wants.trail.end ?? wants.name]] as const).map(([at, text], i) => { const el = document.createElement('div'), t = document.createElement('span'); el.className = `camp stop${i ? ' end' : ''}`; t.textContent = text; el.append(t); return new maplibregl.Marker({ element: el, opacityWhenCovered: '1' }).setLngLat(at).addTo(map); });
+      map.on('idle', settle);
+      const turn = (Math.atan2((z[0] - a[0]) * Math.cos((a[1] * Math.PI) / 180), z[1] - a[1]) * 180) / Math.PI, c = box.current!, cam = map.cameraForBounds([[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]], { bearing: turn, padding: { top: 60, bottom: 90, left: Math.min(80, c.clientWidth / 6), right: Math.min(80, c.clientWidth / 6) } });
+      map.flyTo({ ...cam, zoom: Math.min(13.8, (cam?.zoom ?? 12.5) - 0.3), pitch: 58, bearing: turn, duration: still ? 0 : 2600, essential: true });
+    } else if (wants) {
       const el = document.createElement('div'); el.className = 'here'; mark = new maplibregl.Marker({ element: el, anchor: 'bottom', opacityWhenCovered: '1' }).setLngLat([wants.x, wants.y]).addTo(map);
       map.flyTo({ center: [wants.x, wants.y], zoom: wants.kind === 'hill' ? 12.6 : 11.4, pitch: 60, bearing: map.getBearing(), duration: still ? 0 : 2600, essential: true });
     } else if (path === '/map/' && map.getZoom() > 8.5 === false) { map.fitBounds([[68, 6.5], [97.5, 37.2]], { padding: 4, pitch: 0, bearing: 0, duration: still ? 0 : 1200 }); }
-    void out; return () => { mark?.remove(); };
+    void out; return () => { mark?.remove(); marks.forEach(m => m.remove()); map.off('idle', settle); if (!mapRef.current) return; for (const l of ['trail', 'trail-edge']) if (map.getLayer(l)) map.removeLayer(l); if (map.getSource('trail')) map.removeSource('trail'); };
   }, [sub, wants, range, ready, path, alone]);
 
   // Lift one small range off the map by itself. Its neighbours stay flat and pale around it.
@@ -228,6 +237,7 @@ const cam = loneView(shape.coordinates.map(p => p[0] as [number, number][]), FRO
     };
   }, [sub, range, ready, alone]);
 
+  if (flat && wants?.trail) return <StaticMap trail={wants.trail.line} pins={[{ name: `Start: ${wants.trail.start}`, at: wants.trail.line[0] }, { name: wants.name, at: wants.trail.line[wants.trail.line.length - 1], end: true }]} />;
   if (flat && wants) return <StaticMap pins={[{ name: wants.name, at: [wants.x, wants.y], end: true }]} />;
   if (flat && sub) return <StaticMap pins={subranges.find(s => s.slug === sub)!.top.slice(0, 8).map(t => ({ name: t[1], at: [t[4], t[5]] as [number, number], href: hillHref({ id: t[0], peak: t[3] }), end: true }))} />;
   if (flat) return <StaticMap pins={peaks.filter(p => range ? p.range === range : p.lead).map(p => ({ name: p.name, at: [p.lon, p.lat] as [number, number], href: `/peak/${p.slug}/`, end: true }))} whole={!range} shape={range ? shapeOf(range).coordinates : undefined} />;

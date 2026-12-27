@@ -280,8 +280,8 @@
   "height": null,
   "level": "Easy",
   "time": "half",
-  "walk": "About 10 km there and back from Malavli station, or a short climb from Lohagadwadi",
-  "hours": "About 4 hours in all",
+  "walk": "About 7 km each way from Malavli station, or a short climb from Lohagadwadi",
+  "hours": "About 4 hours in all, or more if you walk from the station",
   "season": "All year. The steps are slippery in the monsoon",
   "start": "Lohagadwadi, Pune, Maharashtra",
   "text": "An easy fort walk that you can reach by local train. Most of the climb is on stone steps.",
@@ -312,7 +312,7 @@
   "time": "half",
   "walk": "About 8 km there and back",
   "hours": "Most people are back by 9 or 10 in the morning",
-  "season": "Best in dry weather. The trail can close in heavy rain",
+  "season": "Dry weather. The trail can close in heavy rain",
   "start": "Kalavara, Chikkaballapur, Karnataka",
   "text": "A sunrise walk to an old hill fort, known for the sea of cloud that sometimes fills the plain below.",
   "know": [
@@ -338,7 +338,7 @@
   "time": "day",
   "walk": "About 15 km there and back",
   "hours": "A full day",
-  "season": "Avoid the heavy monsoon",
+  "season": "Any dry month. Avoid the heavy monsoon",
   "start": "Kakkabe, Kodagu, Karnataka",
   "text": "The highest peak in Kodagu, reached through forest and open grassland.",
   "know": [
