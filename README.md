@@ -63,4 +63,4 @@ The converter compares each model with the listed height and position, and print
 
 The workflow also puts the site on Cloudflare Pages once the repository has the secrets `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` (permission: Cloudflare Pages, Edit).
 
-The site lives at https://mountains-of-india.pages.dev. The first address on GitHub Pages forwards there (`app/layout.tsx`).
+The site lives at https://themountainsofindia.com (name registered at BigRock, DNS on Cloudflare). The pages.dev, www and GitHub Pages addresses forward there (`app/layout.tsx`).

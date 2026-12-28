@@ -56,7 +56,7 @@ jobs:
           api="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects"
           auth="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
           curl -sf -H "$auth" "$api/$PROJECT" > /tmp/project.json || curl -sf -X POST -H "$auth" -H 'Content-Type: application/json' "$api" -d "{\"name\":\"$PROJECT\",\"production_branch\":\"main\"}" > /tmp/project.json || { echo "::error::Cloudflare refused the key. Check that it has the Cloudflare Pages Edit permission and that the account ID is right."; exit 1; }
-          site="https://$(jq -r .result.subdomain /tmp/project.json)"
+          site="https://themountainsofindia.com" # the project's own address, mountains-of-india.pages.dev, forwards here
           rm -rf out .next
           env -u CLOUDFLARE_API_TOKEN NEXT_PUBLIC_BASE_PATH= NEXT_PUBLIC_SITE_URL="$site" npm run build
           n=$(find out -type f | wc -l); echo "$n files"; [ "$n" -lt 20000 ] || { echo "::error::Too many files for the free Cloudflare plan"; exit 1; }
