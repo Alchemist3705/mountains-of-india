@@ -199,14 +199,14 @@ const cam = loneView(shape.coordinates.map(p => p[0] as [number, number][]), FRO
       const look = { 'line-join': 'round' as const, 'line-cap': 'round' as const };
       map.addLayer({ id: 'trail-edge', type: 'line', source: 'trail', layout: look, paint: { 'line-color': '#fff', 'line-width': 8 } }, 'places'); map.addLayer({ id: 'trail', type: 'line', source: 'trail', layout: look, paint: { 'line-color': '#d3341f', 'line-width': 4 } }, 'places');
       marks = ([[a, `Start: ${start}`], [z, wants.trail.end ?? wants.name]] as const).map(([at, text], i) => { const el = document.createElement('div'), t = document.createElement('span'); el.className = `camp stop${i ? ' end' : ''}`; t.textContent = text; el.append(t); return new maplibregl.Marker({ element: el, opacityWhenCovered: '1' }).setLngLat(at).addTo(map); });
-      map.on('idle', settle);
+      map.on('idle', settle); let turns = 0; const tick = setInterval(() => { settle(); if (++turns > 60 || !marks.length || !mapRef.current) clearInterval(tick); }, 400);
       const turn = (Math.atan2((z[0] - a[0]) * Math.cos((a[1] * Math.PI) / 180), z[1] - a[1]) * 180) / Math.PI, c = box.current!, cam = map.cameraForBounds([[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]], { bearing: turn, padding: { top: 60, bottom: 90, left: Math.min(80, c.clientWidth / 6), right: Math.min(80, c.clientWidth / 6) } });
       map.flyTo({ ...cam, zoom: Math.min(wants.trail.metres < 2500 ? 14.5 : 13.8, (cam?.zoom ?? 12.5) - 0.3), pitch: 42, bearing: turn, duration: still ? 0 : 2600, essential: true });
     } else if (wants) {
       const el = document.createElement('div'); el.className = 'here'; mark = new maplibregl.Marker({ element: el, anchor: 'bottom', opacityWhenCovered: '1' }).setLngLat([wants.x, wants.y]).addTo(map);
       map.flyTo({ center: [wants.x, wants.y], zoom: wants.kind === 'hill' ? 12.6 : 11.4, pitch: 60, bearing: map.getBearing(), duration: still ? 0 : 2600, essential: true });
     } else if (path === '/map/' && map.getZoom() > 8.5 === false) { map.fitBounds([[68, 6.5], [97.5, 37.2]], { padding: 4, pitch: 0, bearing: 0, duration: still ? 0 : 1200 }); }
-    void out; return () => { mark?.remove(); marks.forEach(m => m.remove()); map.off('idle', settle); if (!mapRef.current) return; for (const l of ['trail', 'trail-edge']) if (map.getLayer(l)) map.removeLayer(l); if (map.getSource('trail')) map.removeSource('trail'); };
+    void out; return () => { mark?.remove(); marks.forEach(m => m.remove()); marks = []; map.off('idle', settle); if (!mapRef.current) return; for (const l of ['trail', 'trail-edge']) if (map.getLayer(l)) map.removeLayer(l); if (map.getSource('trail')) map.removeSource('trail'); };
   }, [sub, wants, range, ready, path, alone]);
 
   // Lift one small range off the map by itself. Its neighbours stay flat and pale around it.
